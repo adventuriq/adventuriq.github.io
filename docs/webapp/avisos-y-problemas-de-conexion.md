@@ -79,7 +79,18 @@ Si la respuesta no se ha podido enviar, o el Reto exige una [Llave](../aventuras
 
 Cuando hay una versión nueva aparece el aviso **«Hay una versión nueva de la app»** con el botón **Actualizar**. Nunca aparece en mitad de un Reto.
 
+1. Pulsa **Actualizar** (necesitas conexión).
+2. Aparece **«Actualizando la app…»** mientras se descarga la versión nueva. Puede tardar unos segundos según la conexión.
+3. La app se vuelve a abrir sola, ya en la versión nueva.
+
 <!-- 📸 CAPTURA PENDIENTE: /img/webapp-avisos-version-nueva.png — Aviso «Hay una versión nueva de la app» con el botón Actualizar -->
+<!-- 📸 CAPTURA PENDIENTE: /img/webapp-avisos-actualizando.png — Aviso «Actualizando la app…» tras pulsar Actualizar -->
+
+Si la descarga no termina (por ejemplo, se corta la conexión), la app se recarga igualmente al cabo de un minuto como mucho, y el aviso volverá a salir más tarde.
+
+:::tip Si tras actualizar no ves las novedades
+Cierra la app y vuelve a abrirla.
+:::
 
 ## 🔑 Entrar con Google
 

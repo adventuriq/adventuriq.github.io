@@ -76,13 +76,13 @@ En horizontal, la imagen del Reto queda a un lado y, al otro, el enunciado, las 
 
 ### Resultado, objetos y finales
 
-Las pantallas de resultado, de objetos conseguidos, de «¡Misión Completada!» y de «¡Aventura completada!» muestran de fondo la imagen del Reto, la Misión o la Aventura correspondiente.
+Las pantallas de resultado, de objetos conseguidos, de «¡Misión Completada!» y de «¡Aventura completada!» muestran de fondo la imagen del Reto, la Misión o la Aventura correspondiente. En «¡Misión Completada!» aparece además, a la izquierda, la [imagen de listado de la Misión](../misiones/contenido-imagenes.md#cómo-lo-ve-el-player-).
 
 Cuando consigues **varios objetos a la vez**, **Continuar** pasa al siguiente objeto y solo sale al llegar al último: los ves todos.
 
 ![Pantalla de resultado en horizontal, con la imagen del Reto de fondo: a la izquierda el Reto y si la respuesta es correcta, y a la derecha los puntos, el progreso en la Misión y el botón Continuar](/img/webapp-horizontal-resultado.png)
 <!-- 📸 CAPTURA PENDIENTE: /img/webapp-horizontal-objetos-continuar.png — Objeto conseguido con indicador 1/N y Continuar -->
-<!-- 📸 CAPTURA PENDIENTE: /img/webapp-horizontal-mision-completada.png — «¡Misión Completada!» con la imagen de la Misión de fondo -->
+<!-- 📸 CAPTURA PENDIENTE: /img/webapp-horizontal-mision-completada.png — «¡Misión Completada!» con la imagen de listado a la izquierda y la imagen de cabecera de fondo -->
 
 ## 📒 La Bitácora en horizontal
 

@@ -130,6 +130,7 @@ Cada Objeto Digital se muestra como una tarjeta con:
 - **Fecha y hora** de obtención.
 - **Reto de origen**: el Reto que otorgó este objeto.
 - **Etiquetas** asociadas al objeto.
+- **«Regalo de …»**, si el Player lo recibió de otro Player (ver [Regalos](#regalos)).
 
 ### Vista previa
 
@@ -158,6 +159,23 @@ La eliminación borra únicamente **esa unidad concreta** del Objeto: si el Play
 Eliminar un Objeto es **irreversible** desde la interfaz (no hay "deshacer"). La eliminación **no modifica la puntuación** del Player ni el ranking — solo retira el Objeto de su inventario.
 :::
 
+### Regalos {#regalos}
+
+Si en la Aventura está activado **Permitir regalar Objetos**, debajo de los Objetos aparece el bloque **Regalos**, con todo lo que ese Player ha regalado y recibido en la Aventura. Se ve aunque el Player ya no tenga ningún Objeto (por ejemplo, si los ha regalado todos), y se conserva aunque después se reinicie su partida.
+
+![Pestaña Objetos del Detalle del Player: un Objeto con la etiqueta Regalo de y, debajo, el bloque Regalos con un regalo recibido y otro hecho](/img/gamifier/metricas/detalle-player-regalos.png)
+
+| Columna | Qué muestra |
+|---|---|
+| **Fecha** | Cuándo se hizo el regalo. |
+| **Objeto** | El Objeto Digital, con su **Código** si es un premio con código único. |
+| **Movimiento** | «Lo regaló a» o «Lo recibió de». |
+| **Jugador/a** | El otro Player. |
+| **Desde** | Si se regaló desde la **Aventura** (Baúl o Llavero) o desde el **Perfil** (Mis Objetos). |
+| **Cómo lo eligió** | **Buscador** (de la lista de Players) o **QR**. |
+
+Más sobre esta función en [Regalar Objetos Digitales](../aventuras/regalar-objetos-digitales.md).
+
 :::tip
 Usa la pestaña Objetos para verificar que un Player recibió correctamente los Objetos Digitales configurados en tus Retos. Es especialmente útil si un participante reporta que le falta algún objeto.
 :::
@@ -169,3 +187,4 @@ Usa la pestaña Objetos para verificar que un Player recibió correctamente los 
 - Configurar Objetos Digitales en una Aventura: [Objetos Digitales de la Aventura](../aventuras/objetos-digitales.md).
 - Configurar Objetos Digitales por Misión: [Objetos Digitales de Misión](../misiones/objetos-digitales.md).
 - Configurar Objetos Digitales por Reto: [Objetos Digitales de Reto](../retos/objetos-digitales.md).
+- Regalos entre Players: [Regalar Objetos Digitales](../aventuras/regalar-objetos-digitales.md).

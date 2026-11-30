@@ -23,6 +23,10 @@ Con el móvil tumbado, en una tableta o en un ordenador, el acceso a la Bitácor
 
 ![Bitácora en horizontal: menú lateral a la izquierda, franja del Player arriba con avatar, nombre, posición, Retos realizados y puntos, y debajo las secciones Baúl y Galería](/img/webapp-horizontal-bitacora.png)
 
+:::note En las Aventuras que se juegan Reto a Reto
+Si el Game Master ha elegido [Reto a Reto](./mapas-poi.md#reto-a-reto), no hay barra de navegación: el Player abre la Bitácora con el botón **Bitácora** del detalle del Reto o de la pantalla de resultado, y vuelve al juego con el botón grande **«Seguir jugando»**. Al terminar la Aventura, la Bitácora muestra **«¡Has completado la Aventura!»**.
+:::
+
 ## Anatomía de la Bitácora
 
 La Bitácora se compone de **zonas fijas** que siempre están presentes y **zonas condicionales** que aparecen según la configuración del Game Master y el estado de la Aventura.
@@ -86,6 +90,8 @@ El Baúl muestra los **Objetos Digitales** que el Player ha obtenido como recomp
 :::note El Baúl no guarda las Llaves
 Los Objetos Digitales de tipo **Llave** no van al Baúl: tienen su propio espacio, el **Llavero**. Ver más abajo.
 :::
+
+Si el Game Master ha activado **Permitir regalar Objetos**, la ficha de cada Objeto tiene un botón **Regalar** para dárselo a otro Player de la Aventura, y los Objetos recibidos llevan la leyenda «Te lo regaló …». Ver [Regalar Objetos Digitales](./regalar-objetos-digitales.md).
 
 Si el Player todavía no tiene Objetos Digitales, la pestaña **Todos** muestra «Objetos del Baúl — No hay nada por aquí.». En la pestaña de una **etiqueta** vacía, el aviso nombra la etiqueta:
 
@@ -155,7 +161,7 @@ El tipo de Reto Nube de Palabras está documentado en detalle en [☁️ Nube de
 
 Cuando la Aventura usa [Llaves Digitales](./llaves-digitales.md) para bloquear alguna Misión o Reto, aparece el cuadrante **Llavero**. Es donde se guardan las llaves que el Player va consiguiendo — no van al Baúl.
 
-Cada llave se muestra con su imagen, la fecha en que la consiguió, un indicador de si comparte acceso con el Clan y la **lista de qué abre**, con el estado de cada puerta (✓ abierta o bloqueada). Al tocar una llave se abre su ficha completa, igual que un Objeto del Baúl.
+Cada llave se muestra con su imagen, la fecha en que la consiguió, un indicador de si comparte acceso con el Clan y la **lista de qué abre**, con el estado de cada puerta (✓ abierta o bloqueada). Al tocar una llave se abre su ficha completa, igual que un Objeto del Baúl, también con el botón **Regalar** si la Aventura lo permite.
 
 El Llavero no aparece en Aventuras que no usan llaves.
 

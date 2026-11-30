@@ -17,6 +17,10 @@ Esta página combina la **vista del Game Master** (configuración en el Gamifier
 
 Si no se configura ninguna condición específica, la Aventura finaliza cuando el Player ha completado **todas las Misiones** que la componen. Este es el comportamiento estándar y el más habitual.
 
+:::info Las Misiones en borrador no cuentan
+Con **«todas las Misiones»** (también la de por defecto) y con **«un número de Misiones»**, solo cuentan las Misiones **activas**. Una Misión en borrador, que el Player no ve, ya no impide que la Aventura termine.
+:::
+
 ## Las 6 condiciones disponibles 👑
 
 La Aventura puede finalizar automáticamente según **seis tipos de condiciones**. Se puede programar más de una condición simultáneamente.
@@ -64,7 +68,7 @@ Cuando se cumple alguna condición de finalización, ocurre la siguiente secuenc
 
 1. La Aventura se marca como **finalizada** para ese Player.
 2. Se entregan los [Objetos Digitales de Aventura](./objetos-digitales.md) cuyas Condiciones de Obtención se cumplan.
-3. En la [Bitácora](./bitacora.md), aparece el cuadrante **"Final Aventura"** con una pantalla de celebración, confeti y el Mensaje Final configurado por el GM.
+3. Se muestra la pantalla de celebración, con confeti y el Mensaje Final configurado por el GM, y en la [Bitácora](./bitacora.md) aparece el cuadrante **"Final Aventura"** para volver a verla. La celebración sale siempre al terminar la Aventura, aunque ese navegador ya la hubiera mostrado antes (por ejemplo, con el progreso reiniciado u otra cuenta); al volver a entrar en una Aventura ya terminada no se repite.
 4. Si el GM ha activado la opción "El Player puede volver a jugar", aparece también el cuadrante **"Volver a Jugar"** que permite reiniciar la Aventura desde cero.
 
 ![Pantalla de celebración del Final de Aventura — trofeo, mensaje configurado por el GM, imagen y confeti](/img/webapp-bitacora-final-aventura-mensaje.png)

@@ -83,7 +83,7 @@ Puedes hacer que una Misión se abra **directamente en su mapa**, en lugar de en
 - Las Misiones que ya existían siguen abriéndose en **Retos** hasta que elijas **Mapa**.
 :::
 
-Esta opción es **independiente** de la equivalente de la Aventura ([«Al entrar en la Aventura, abrir»](../aventuras/mapas-poi.md#mapa-del-player)): una Aventura que se abre en Misiones puede tener Misiones que se abren en su mapa, y al revés. **Duplicar** la Misión o la Aventura y **exportar/importar** la Aventura conservan la opción.
+Esta opción es **independiente** de la equivalente de la Aventura ([«Al entrar en la Aventura, abrir»](../aventuras/mapas-poi.md#mapa-del-player)): una Aventura que se abre en Misiones puede tener Misiones que se abren en su mapa, y al revés. La excepción es [Reto a Reto](../aventuras/mapas-poi.md#reto-a-reto): si la Aventura se juega así, se juega Reto a Reto aunque la Misión esté en **Mapa**. **Duplicar** la Misión o la Aventura y **exportar/importar** la Aventura conservan la opción.
 
 ### Cómo lo juega el Player 🎮
 

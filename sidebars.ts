@@ -25,6 +25,7 @@ const sidebars: SidebarsConfig = {
         'aventuras/bitacora',
         'aventuras/objetos-digitales',
         'aventuras/llaves-digitales',
+        'aventuras/regalar-objetos-digitales',
         'aventuras/condiciones-finalizacion',
         'aventuras/votaciones',
         'aventuras/equipos-clanes',

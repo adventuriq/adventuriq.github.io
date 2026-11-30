@@ -1,8 +1,8 @@
 ---
 sidebar_position: 10
 title: 🗺️ Mapas y Puntos de Interés
-description: Configuración del mapa y los Puntos de Interés (POI) de una Aventura en AdventuriQ — geolocalización, mapa ilustrado, mapa imagen, premios en el mapa, jugar desde el mapa y «Cómo llegar».
-keywords: [aventura, mapa, geolocalización, google maps, mapa ilustrado, mapa imagen, poi, punto de interés, cómo llegar, ruta, navegación, objetos digitales, gamifier, webapp, adventuriq]
+description: Configuración del mapa y los Puntos de Interés (POI) de una Aventura en AdventuriQ — geolocalización, mapa ilustrado, mapa imagen, premios en el mapa, jugar desde el mapa, «Cómo llegar» y el modo Reto a Reto.
+keywords: [aventura, mapa, geolocalización, google maps, mapa ilustrado, mapa imagen, poi, punto de interés, cómo llegar, ruta, navegación, objetos digitales, reto a reto, calendario, gamifier, webapp, adventuriq]
 ---
 
 # 🗺️ Mapas y Puntos de Interés
@@ -95,7 +95,7 @@ Usa los POI para señalar puntos de referencia, servicios (baños, cafetería, p
 
 ## Mapa del Player 👑 {#mapa-del-player}
 
-En la ficha de la Aventura, dentro de **Opciones de la Aventura**, el bloque **«Mapa del Player»** decide cómo ve el Player el mapa geoposicionado y qué puede hacer desde él.
+En la ficha de la Aventura, dentro de **Opciones de la Aventura**, el bloque **«Mapa del Player»** decide cómo ve el Player el mapa geoposicionado, qué puede hacer desde él y qué ve nada más entrar en la Aventura.
 
 ![Bloque Mapa del Player en las Opciones de la Aventura: Estilo del mapa con Ilustrado de noche marcado, el interruptor Con los colores de la marca activado, Premios en el mapa con Cubo sorpresa marcado y Al entrar en la Aventura, abrir con Misiones marcado](/img/gamifier-aventura-mapa-del-player.png)
 
@@ -104,7 +104,7 @@ En la ficha de la Aventura, dentro de **Opciones de la Aventura**, el bloque **�
 | **Estilo del mapa** | **Ilustrado de día** (por defecto), **Ilustrado de noche** o **Clásico** | El mapa ilustrado es un mapa dibujado, con la cámara inclinada, edificios en relieve y los puntos de los Retos como medallones con su imagen. El clásico es el mapa de Google de siempre. |
 | **Con los colores de la marca** | Interruptor, apagado por defecto. Solo aparece con un estilo ilustrado | El suelo, los edificios y las calles toman un tono del color de la marca, y las avenidas, el color de acento. El agua y los parques no cambian. |
 | **Premios en el mapa** | **No mostrar** (por defecto), **Cubo sorpresa** u **Objeto a la vista** | Qué ve el Player sobre el punto de un Reto que da Objetos Digitales: nada, un cubo con «?» que no desvela el Objeto, o una miniatura del Objeto. Vale para toda la Aventura. |
-| **Al entrar en la Aventura, abrir** | **Misiones** (por defecto) o **Mapa** | La primera pantalla que ve el Player al entrar. Si la Aventura no tiene mapa, se abre en Misiones. Cada Misión tiene su propia opción, independiente de esta: [Abrir la Misión en su mapa](../misiones/mapas.md#abrir-la-mision-en-su-mapa). |
+| **Al entrar en la Aventura, abrir** | **Misiones** (por defecto), **Mapa** o **Reto a Reto** | La primera pantalla que ve el Player al entrar. Si la Aventura no tiene mapa, **Mapa** se abre en Misiones. **Reto a Reto** lleva al Player de un Reto al siguiente sin listados: ver [Reto a Reto](#reto-a-reto). Cada Misión tiene su propia opción, independiente de esta: [Abrir la Misión en su mapa](../misiones/mapas.md#abrir-la-mision-en-su-mapa). |
 
 :::info El mapa ilustrado de día es ahora el mapa por defecto
 Todas las Aventuras usan el estilo **Ilustrado de día** mientras no elijas otro, también las que creaste antes de que existiera esta opción. Si prefieres el mapa de Google de siempre, elige **Clásico**.
@@ -129,6 +129,62 @@ En la ficha de cada Reto, en el apartado **Opciones y disponibilidad**, la opci�
 :::tip 👑 Con marcas muy claras
 Con colores de marca muy claros (amarillos, por ejemplo), el mapa ilustrado de noche con los colores de la marca puede verse poco natural. En ese caso conviene dejar el interruptor apagado.
 :::
+
+## ⏭️ Reto a Reto {#reto-a-reto}
+
+En una Aventura con **una sola Misión**, puedes hacer que el Player vaya directamente de un Reto al siguiente, sin pasar por el listado de Misiones, la portada de la Misión ni el listado de Retos. Es ideal para recorridos lineales y para calendarios (un Reto al día).
+
+### Activarlo 👑
+
+1. Ve a **Aventuras** y abre la ficha de la Aventura.
+2. En el índice lateral, pulsa **Opciones de la Aventura** y baja hasta el bloque **«Mapa del Player»**.
+3. En **«Al entrar en la Aventura, abrir»**, elige **Reto a Reto**.
+4. Pulsa **Guardar Aventura**.
+
+![Bloque Al entrar en la Aventura, abrir con Reto a Reto seleccionado y su explicación debajo](/img/gamifier-aventura-abrir-reto-a-reto.png)
+
+**Reto a Reto** solo se puede elegir si la Aventura tiene **una única Misión activa**; las Misiones en borrador no cuentan. Si no se cumple, la opción aparece desactivada con el aviso «“Reto a Reto” solo se puede elegir si la Aventura tiene una única Misión activa (que no esté en borrador). Ahora tiene N.».
+
+![La opción Reto a Reto desactivada en una Aventura con cuatro Misiones activas, con el aviso del requisito](/img/gamifier-aventura-reto-a-reto-no-disponible.png)
+
+Si la eliges y después la Aventura pasa a tener más de una Misión activa, el Gamifier te avisa de que, mientras sea así, el Player ve el listado de Misiones de siempre. La opción no se pierde: vuelve a funcionar en cuanto quede una sola Misión activa.
+
+### Cómo lo juega el Player 🎮
+
+1. Entra en la Aventura y pulsa **Adelante** en su portada: va directamente al **primer Reto pendiente**, según el orden de la Misión.
+2. Juega el Reto. Tras el resultado (y los Objetos Digitales, si los hay) se abre **el siguiente** Reto pendiente.
+3. En cualquier momento puede pulsar **Bitácora**, en el detalle del Reto o en la pantalla de resultado, para ver sus puntos, el Baúl, la Galería o la Clasificación. El botón **«Seguir jugando»** le devuelve al juego.
+4. Al terminar el último Reto ve el final de la Misión (sus Objetos Digitales, si los hay) y, si con eso termina la Aventura, la pantalla de **final de Aventura**. Después, la Bitácora con **«¡Has completado la Aventura!»**.
+
+![Detalle del primer Reto en Reto a Reto, con el botón Bitácora arriba a la derecha y Adelante abajo](/img/webapp-reto-a-reto-detalle.png)
+
+![Bitácora del modo Reto a Reto: Retos realizados, puntos, Baúl y Galería, y el botón Seguir jugando abajo](/img/webapp-reto-a-reto-bitacora.png)
+
+![Bitácora al terminar la Aventura en Reto a Reto: Retos realizados, puntos, posición, la pastilla Final Aventura y el texto Has completado la Aventura](/img/webapp-reto-a-reto-fin.png)
+
+- Los Retos que todavía no puede jugar (le falta la [Llave Digital](./llaves-digitales.md) o están fuera de sus fechas) **se saltan** y pasa al siguiente que sí pueda jugar. Si solo le quedan Retos así, se queda en la Bitácora con el aviso «Los Retos que te quedan aún no se pueden jugar: necesitan una Llave que todavía no tienes o no están disponibles en este momento.».
+- Si vuelve a entrar en una Aventura que ya ha terminado, va directamente a la Bitácora.
+
+### Retos que se abren más adelante (calendarios)
+
+Con Reto a Reto puedes montar una Aventura «por días», como un calendario de Adviento con un Reto al día. No hay nada nuevo que configurar: en cada Reto usa la **visibilidad** y las **fechas de juego** que ya existen (apartado **Opciones y disponibilidad** del Reto). Por ejemplo, desactiva **El Reto es visible** y elige la fecha a partir de la cual se verá; o desactiva **El Reto es jugable** y elige desde y hasta cuándo se puede jugar.
+
+![Opciones y disponibilidad de un Reto con El Reto es visible desactivado y la fecha a partir de la cual será visible: 05/12/2026 a las 12:00 AM](/img/gamifier-reto-visible-desde-fecha.png)
+
+Cuando el Player ha jugado todos los Retos disponibles y el siguiente se abre en una fecha futura, la Bitácora se lo dice: **«Ya has jugado los Retos disponibles. El siguiente se abre el 2 de diciembre.»** Si el Reto se abre a una hora concreta, la incluye («…el 2 de diciembre a las 10:00»). El botón **«Seguir jugando»** se mantiene: al volver otro día, lleva directamente al Reto que se haya abierto.
+
+<!-- 📸 CAPTURA PENDIENTE: /img/webapp-reto-a-reto-siguiente-fecha.png — Bitácora del modo con «Ya has jugado los Retos disponibles. El siguiente se abre el …» y Seguir jugando -->
+
+- La fecha anunciada es la del Reto pendiente que se abra antes. Si un Reto se ve desde un día pero no se puede jugar hasta otro posterior, cuenta el día en que ya se puede jugar.
+- La fecha sale en el idioma de la app del Player y en la hora de su dispositivo.
+- Si lo que queda no se abrirá solo con esperar (necesita una Llave que el Player no tiene, o su plazo de juego ya terminó), se ve el aviso general de Retos que aún no se pueden jugar.
+
+### Cosas que conviene saber
+
+- **Modo Arena.** En una partida en directo manda el moderador: la Aventura se juega como siempre.
+- **Reto a Reto manda sobre el mapa de la Misión.** Aunque la Misión esté configurada para [abrirse en su mapa](../misiones/mapas.md#abrir-la-mision-en-su-mapa), se juega Reto a Reto.
+- **Retos que se pueden repetir** (Ruleta de la Fortuna, Nube de Palabras): cuentan como hechos en cuanto se juegan una vez y Reto a Reto no vuelve a abrirlos.
+- **Duplicar** la Aventura y **exportar/importar** la Aventura conservan la opción.
 
 ## Relación con los mapas de Misión
 
@@ -229,4 +285,5 @@ El punto tiene que estar en **España (incluidas Canarias), Andorra o Portugal**
 - Mapas a nivel de Misión: [Mapas de Misión](../misiones/mapas.md).
 - Configuración general de la Aventura: [Configuración de una Aventura](./configuracion.md).
 - Premio en el mapa de un Reto concreto: [Bloqueos y Mapa del Reto](../retos/bloqueos-mapa.md#premio-en-el-mapa).
+- La Bitácora del Player: [Bitácora del Player](./bitacora.md).
 - El mapa con el móvil tumbado: [La Webapp en horizontal](../webapp/webapp-en-horizontal.md).

@@ -93,6 +93,7 @@ Con la portada a pantalla completa, el vídeo ocupa toda la pantalla y arranca s
 
 - El vídeo **intenta arrancar con sonido**. Si el navegador lo bloquea, arranca en silencio y el Player lo activa con el botón del **altavoz** (arriba a la derecha).
 - Con los **controles** de abajo a la izquierda se puede volver a reproducir, pausar, detener o ir al final.
+- El vídeo **solo arranca cuando su pantalla está a la vista**: si el Player recarga la página dentro de la Aventura, no se oye el vídeo de una portada que haya quedado por detrás.
 - El vídeo se reproduce **una vez, sin repetirse**, y se queda en el último fotograma. Al terminar, el botón **Adelante se ilumina** para indicar que ya puede continuar.
 
 ![Vídeo de portada terminado: el botón Adelante iluminado para continuar](/img/webapp-video-portada-boton-iluminado.png)

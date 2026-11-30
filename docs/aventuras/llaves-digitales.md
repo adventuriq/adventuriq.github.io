@@ -155,6 +155,7 @@ Cada llave muestra su imagen, cuándo la consiguió, si comparte acceso con el C
 - **Al duplicar una Aventura** los bloqueos se copian apuntando a las Llaves de la copia, también cuando la Llave es un Objeto Digital a nivel de Aventura.
 - **El bloqueo se valida en el servidor**: el Player no puede saltárselo manipulando la aplicación.
 - Los invitados de [Jugar sin registro](./jugar-sin-registro.md) funcionan igual que los Players registrados.
+- **Las Llaves se pueden regalar** si activas **Permitir regalar Objetos** en la Aventura. Quien regala una Llave conserva lo que ya abrió con ella, y quien la recibe puede abrir contenido y volver a regalarla: una misma Llave puede ir abriendo puertas a varios Players en cadena. Ver [Regalar Objetos Digitales](./regalar-objetos-digitales.md#llaves-digitales).
 - **Las Llaves también funcionan sin conexión.** Un Player que juega una Aventura descargada consigue la Llave, ve aparecer lo que estaba oculto y lo abre sin cobertura; la apertura se envía al sincronizar. Más en [Jugar sin conexión](../webapp/jugar-sin-conexion.md).
 :::
 

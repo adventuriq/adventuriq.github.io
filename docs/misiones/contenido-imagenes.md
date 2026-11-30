@@ -13,7 +13,7 @@ Cada Misión tiene dos imágenes que definen su identidad visual en la Webapp: l
 
 | Imagen | Tamaño recomendado | Dónde aparece |
 |---|---|---|
-| **Imagen en el listado** | 100 × 100 px | Miniatura que se muestra junto al nombre de la Misión en el listado de Misiones de la Webapp. |
+| **Imagen en el listado** | 100 × 100 px | Miniatura que se muestra junto al nombre de la Misión en el listado de Misiones de la Webapp y en la pantalla de **«¡Misión Completada!»**. |
 | **Imagen en la cabecera del detalle de la Misión** | 1200 × 640 px | Banner que se muestra en la parte superior cuando el Player entra en la Misión. |
 
 Formatos permitidos: JPEG, PNG, GIF. Cada imagen se sube mediante el botón **Nueva imagen** o se selecciona desde la **Media Library** (biblioteca de medios de la Aventura). El botón **Eliminar imagen** permite retirar una imagen existente.
@@ -51,6 +51,14 @@ El campo **Tipo de Fondo para el listado** controla el estilo visual del fondo d
 ## Cómo lo ve el Player 🎮
 
 En la Webapp, el Player ve el **listado de Misiones** al entrar en una Aventura. Cada Misión aparece como una tarjeta con su imagen de listado (100×100), su título y el fondo del color configurado. Al pulsar sobre una Misión, se abre su detalle con la imagen de cabecera (1200×640) en la parte superior, seguida de la descripción y el listado de Retos.
+
+Al terminar la Misión, la pantalla de **«¡Misión Completada!»** muestra la **imagen de listado** de esa Misión (con una pequeña animación de entrada), seguida del título, el texto de enhorabuena, los puntos (si la Aventura los muestra) y el botón **Continuar**. Así la celebración respeta la ambientación de cada Misión. Si la Misión no tiene imagen de listado se usa su imagen de cabecera y, si tampoco tiene, el cohete de siempre.
+
+![Pantalla ¡Misión Completada! en la Webapp con la imagen de listado de la Misión arriba, el texto de enhorabuena, la barra de progreso con los puntos y el botón Continuar](/img/webapp-mision-completada-imagen.png)
+
+:::tip 👑 Centra el motivo de la imagen de listado
+En «¡Misión Completada!» la imagen se muestra cuadrada y recortada para llenar el hueco: conviene que el motivo principal esté centrado.
+:::
 
 La imagen de cabecera se usa además **de fondo**: en la portada de la Misión, dentro de la Misión (en el listado de Retos) y en sus pantallas de objetos y de «¡Misión Completada!». En horizontal, el listado muestra cada Misión como una tarjeta grande con su imagen de cabecera y, si la portada tiene descripción, la imagen se ve entera en un panel junto al texto. Ver [La Webapp en horizontal](../webapp/webapp-en-horizontal.md).
 

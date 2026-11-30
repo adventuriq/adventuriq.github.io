@@ -70,6 +70,10 @@ El Player selecciona el idioma con el que quiere jugar desde **Perfil → Prefer
 
 Si la Aventura no está traducida al idioma del Player, **todo** el contenido (Aventura, Misiones, Retos, incluidos sus títulos y descripciones) se muestra de forma coherente en el **idioma por defecto** de la Aventura (el que se eligió al crearla).
 
+**El mapa también sigue el idioma del Player.** Cada Reto tiene un único punto en el mapa (de la Aventura o de una Misión, ilustrado o clásico) y, al tocarlo, su ficha muestra el título y la descripción del Reto en el idioma del Player. Si un Reto concreto no tiene traducción a ese idioma, su punto no desaparece: se muestra con el texto de otro idioma que sí tenga.
+
+<!-- 📸 CAPTURA PENDIENTE: /img/webapp-mapa-ficha-reto-idioma.png — Mapa con la ficha de un Reto abierta, con el texto en el idioma del Player -->
+
 :::caution El idioma se decide por Aventura, no elemento a elemento
 Si la Aventura está traducida a un idioma pero alguna Misión o algún Reto concreto se quedó sin traducir, ese elemento puede aparecer sin texto. Completa las traducciones de todos los elementos antes de publicar o no ofrezcas ese idioma en la Aventura.
 :::

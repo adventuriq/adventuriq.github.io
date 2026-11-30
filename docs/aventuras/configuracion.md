@@ -217,13 +217,14 @@ Este apartado contiene los interruptores que controlan qué ve el Player en su e
 | **Volver a jugar** | El Player no podrá reiniciar la Aventura |
 | **Activar envío de emails** | Controla las notificaciones por correo |
 | **Activar Nube de Palabras en la bitácora** | Muestra u oculta la Nube de Palabras en la Bitácora |
+| **Permitir regalar Objetos** | Apagado por defecto. Si se activa, cada Player puede regalar sus Objetos Digitales (Llaves incluidas) a otro Player de la Aventura — ver [Regalar Objetos Digitales](regalar-objetos-digitales.md) |
 | **Jugar sin registro (nickname)** | Si se activa, los Players que lleguen por el enlace directo entran solo con un nickname, sin crear cuenta — ver [Jugar sin registro (nickname)](jugar-sin-registro.md) |
 
 :::tip
 Combina estos toggles para crear diferentes [dinámicas de juego](/conceptos-basicos#-dinámicas-de-juego): competitiva (todo visible), auto-competitiva (Puntos sí, Ranking no), o exploratoria (sin puntos, solo Objetos Digitales).
 :::
 
-En este mismo apartado está el bloque **«Mapa del Player»**, donde eliges el estilo del mapa (ilustrado de día, ilustrado de noche o clásico), si los premios se enseñan sobre los puntos del mapa y si la Aventura se abre en Misiones o en el Mapa. Lo tienes explicado en [Mapa del Player](mapas-poi.md#mapa-del-player).
+En este mismo apartado está el bloque **«Mapa del Player»**, donde eliges el estilo del mapa (ilustrado de día, ilustrado de noche o clásico), si los premios se enseñan sobre los puntos del mapa y si la Aventura se abre en Misiones, en el Mapa o [Reto a Reto](mapas-poi.md#reto-a-reto). Lo tienes explicado en [Mapa del Player](mapas-poi.md#mapa-del-player).
 
 > Ver detalle en [Opciones de la Aventura](visibilidad-controles.md).
 
