@@ -86,7 +86,7 @@ El primer apartado de la ficha, **Datos generales**, recoge los campos básicos 
 | Campo | Descripción |
 |---|---|
 | **Empieza / Acaba** | Fechas y horas que delimitan cuándo la Aventura es jugable. Fuera de este intervalo, los Players no pueden acceder. |
-| **Estado** | **Published** (jugable por Players) o **Draft** (solo jugable por Game Masters y Game Designers asignados). Al cambiarlo, la Aventura **se guarda sola** (con el resto del formulario) y una ventana confirma el resultado. También se puede cambiar desde el listado de Aventuras. Ver [Publicar una Aventura](publicar-aventura). |
+| **Estado** | **Published** (jugable por Players) o **Draft** (solo jugable por Game Masters y Game Designers asignados). Al cambiarlo, la Aventura **se guarda sola** (con el resto del formulario) y una ventana confirma el resultado. También se puede cambiar desde el listado de Aventuras. Ver [Publicar una Aventura](publicar-aventura.md). |
 | **Idioma por defecto** | Idioma principal de la Aventura. Se pueden añadir hasta 9 traducciones adicionales (10 idiomas en total). |
 | **Zona Horaria** | Zona horaria que aplica a las fechas de la Aventura. |
 | **Licencia de Aventura** | Apartado propio con la Licencia activa (tipo, fecha de compra y caducidad), los Tokens restantes, el **Espacio** ocupado frente al límite de la Licencia, los **Boosters** aplicados y los botones **Asignar licencia**, **Aplicar booster** e **Ir a la Tienda**. Ver [Ampliar el espacio con Boosters](#-ampliar-el-espacio-con-boosters). |
@@ -174,7 +174,7 @@ Desde esta sección puedes:
 - Descargar un **código QR** que los Players pueden escanear para unirse directamente.
 - Activar un **bloqueo por código de acceso** alfanumérico para restringir el acceso.
 
-> Ver detalle en [Acceso a la Aventura](game-pin-bloqueos).
+> Ver detalle en [Acceso a la Aventura](game-pin-bloqueos.md).
 
 ## 🖼️ Imágenes de la Aventura
 
@@ -190,7 +190,7 @@ Formatos permitidos: JPEG, PNG, GIF.
 
 Junto a las imágenes está el bloque del **vídeo de portada**: puedes subir tu propio vídeo por idioma (en lugar de enlazar uno de YouTube) y mostrarlo a pantalla completa.
 
-> Ver detalle en [Imágenes de la Aventura](imagenes) y en [Vídeo de portada](video-portada).
+> Ver detalle en [Imágenes de la Aventura](imagenes.md) y en [Vídeo de portada](video-portada.md).
 
 ## 🌍 Idiomas y traducciones
 
@@ -198,7 +198,7 @@ AdventuriQ soporta hasta **10 idiomas simultáneos** por Aventura. El idioma por
 
 Los campos traducibles incluyen: Título, Resumen, Descripción visible, Descripción extendida y Mensaje final de la Aventura. Todos admiten formato enriquecido (negritas, colores, iFrames, listas).
 
-> Ver detalle en [Idiomas y traducciones](idiomas-traducciones).
+> Ver detalle en [Idiomas y traducciones](idiomas-traducciones.md).
 
 ## 👁️ Opciones de la Aventura
 
@@ -225,7 +225,7 @@ Combina estos toggles para crear diferentes [dinámicas de juego](/conceptos-bas
 
 En este mismo apartado está el bloque **«Mapa del Player»**, donde eliges el estilo del mapa (ilustrado de día, ilustrado de noche o clásico), si los premios se enseñan sobre los puntos del mapa y si la Aventura se abre en Misiones o en el Mapa. Lo tienes explicado en [Mapa del Player](mapas-poi.md#mapa-del-player).
 
-> Ver detalle en [Opciones de la Aventura](visibilidad-controles).
+> Ver detalle en [Opciones de la Aventura](visibilidad-controles.md).
 
 ## 🗺️ Mapas y geolocalización
 
@@ -241,7 +241,7 @@ Los Retos geoposicionados de las Misiones pueden heredar sus coordenadas y pinta
 
 En la Webapp, el mapa geoposicionado se muestra por defecto como **mapa ilustrado de día**. Puedes cambiarlo en el bloque **«Mapa del Player»** de las Opciones de la Aventura.
 
-> Ver detalle en [Mapas y Puntos de Interés](mapas-poi).
+> Ver detalle en [Mapas y Puntos de Interés](mapas-poi.md).
 
 ## 🏁 Condiciones de finalización
 
@@ -256,7 +256,7 @@ La Aventura finaliza automáticamente para cada Player cuando se cumple alguna d
 
 Se pueden programar **múltiples condiciones simultáneamente**. La primera que se cumpla finaliza la Aventura para ese Player.
 
-> Ver detalle en [Condiciones de finalización](condiciones-finalizacion).
+> Ver detalle en [Condiciones de finalización](condiciones-finalizacion.md).
 
 ## 👥 Modo de juego y Equipos
 
@@ -273,7 +273,7 @@ Las Aventuras pueden jugarse en dos modos:
 El modo Por Equipos y los Clanes son completamente opcionales. Solo aplican si el diseño de tu Aventura lo requiere. Consulta la [sección de Clanes en Conceptos Básicos](/conceptos-basicos#-clanes-opcional) para más contexto.
 :::
 
-> Ver detalle en [Equipos (Clanes)](equipos-clanes).
+> Ver detalle en [Equipos (Clanes)](equipos-clanes.md).
 
 ## 🎮 Así lo verá el Player
 
@@ -293,17 +293,17 @@ Cada aspecto de la configuración tiene su página dedicada con explicación det
 
 | Sección | Qué encontrarás |
 |---|---|
-| [Publicación y fechas](publicacion-fechas) | Estado Draft/Published, automatización temporal |
-| [Acceso a la Aventura](game-pin-bloqueos) | GamePIN, enlace directo, QR, bloqueos por código |
-| [Jugar sin registro (nickname)](jugar-sin-registro) | Acceso por nickname, sin crear cuenta |
-| [Opciones de la Aventura](visibilidad-controles) | Toggles de visibilidad para la Bitácora del Player |
-| [Imágenes](imagenes) | Imagen de listado, cabecera y logo del patrocinador |
-| [Vídeo de portada](video-portada) | Vídeo propio por idioma y portada a pantalla completa |
-| [Idiomas y traducciones](idiomas-traducciones) | Contenido multiidioma y campos traducibles |
-| [Contenido y descripción](contenido-descripcion) | Textos enriquecidos de la Aventura |
-| [Condiciones de finalización](condiciones-finalizacion) | Las 6 condiciones de fin de Aventura |
-| [Mapas y POI](mapas-poi) | Geolocalización, mapas imagen y Puntos de Interés |
-| [Equipos (Clanes)](equipos-clanes) | Modo Individual vs Por Equipos |
-| [Retos de la Aventura](retos-aventura) | Listado y gestión de Retos |
-| [Objetos Digitales](objetos-digitales) | Recompensas al completar la Aventura |
-| [Votaciones](votaciones) | Sistema de votaciones entre Players |
+| [Publicación y fechas](publicacion-fechas.md) | Estado Draft/Published, automatización temporal |
+| [Acceso a la Aventura](game-pin-bloqueos.md) | GamePIN, enlace directo, QR, bloqueos por código |
+| [Jugar sin registro (nickname)](jugar-sin-registro.md) | Acceso por nickname, sin crear cuenta |
+| [Opciones de la Aventura](visibilidad-controles.md) | Toggles de visibilidad para la Bitácora del Player |
+| [Imágenes](imagenes.md) | Imagen de listado, cabecera y logo del patrocinador |
+| [Vídeo de portada](video-portada.md) | Vídeo propio por idioma y portada a pantalla completa |
+| [Idiomas y traducciones](idiomas-traducciones.md) | Contenido multiidioma y campos traducibles |
+| [Contenido y descripción](contenido-descripcion.md) | Textos enriquecidos de la Aventura |
+| [Condiciones de finalización](condiciones-finalizacion.md) | Las 6 condiciones de fin de Aventura |
+| [Mapas y POI](mapas-poi.md) | Geolocalización, mapas imagen y Puntos de Interés |
+| [Equipos (Clanes)](equipos-clanes.md) | Modo Individual vs Por Equipos |
+| [Retos de la Aventura](retos-aventura.md) | Listado y gestión de Retos |
+| [Objetos Digitales](objetos-digitales.md) | Recompensas al completar la Aventura |
+| [Votaciones](votaciones.md) | Sistema de votaciones entre Players |

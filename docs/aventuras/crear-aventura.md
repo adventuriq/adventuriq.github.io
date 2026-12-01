@@ -53,7 +53,7 @@ Consulta los precios de cada tipo de licencia y el funcionamiento de los Tokens 
 :::
 
 :::note
-La licencia queda vinculada a la Aventura en el momento de crearla. Puedes ver qué licencia tiene asignada cada Aventura desde su ficha, en el apartado **Licencia de Aventura**. Si más adelante necesitas cambiarla, pulsa allí **Asignar licencia**: se abre el selector de Licencias con filtro por tipo, orden y buscador (ver [Asignar una Licencia](configuracion#-asignar-una-licencia)).
+La licencia queda vinculada a la Aventura en el momento de crearla. Puedes ver qué licencia tiene asignada cada Aventura desde su ficha, en el apartado **Licencia de Aventura**. Si más adelante necesitas cambiarla, pulsa allí **Asignar licencia**: se abre el selector de Licencias con filtro por tipo, orden y buscador (ver [Asignar una Licencia](configuracion.md#-asignar-una-licencia)).
 :::
 
 ### 🌍 Con Plan Mundo: emitir la Licencia al crear la Aventura
