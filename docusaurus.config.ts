@@ -8,6 +8,7 @@ const config: Config = {
   favicon: 'img/favicon.ico',
   url: 'https://docs.adventuriq.com',
   baseUrl: '/',
+  trailingSlash: true,
   organizationName: 'adventuriq',
   projectName: 'adventuriq.github.io',
   onBrokenLinks: 'warn',
@@ -83,20 +84,6 @@ const config: Config = {
       attributes: {
         property: 'og:type',
         content: 'website',
-      },
-    },
-    {
-      tagName: 'meta',
-      attributes: {
-        property: 'og:url',
-        content: 'https://www.adventuriq.com/docs/',
-      },
-    },
-    {
-      tagName: 'link',
-      attributes: {
-        rel: 'canonical',
-        href: 'https://www.adventuriq.com/docs/',
       },
     },
   ],

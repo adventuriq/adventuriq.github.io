@@ -48,7 +48,7 @@ AdventuriQ ofrece cuatro tipos de Licencia por Aventura, según el **modo de jue
 
 Además de estas cuatro, existe la **[Licencia Parking](#-licencia-parking-aparcar-una-aventura)** (mensual o anual), que no sirve para jugar sino para **conservar** una Aventura que no se está usando, a un coste menor.
 
-La elección entre **Individual y Equipo** se hace en el momento de [crear la Aventura](aventuras/crear-aventura) y determina si los Players compiten solo a nivel individual o también agrupados en equipos (clanes). Con una Licencia de Equipo, además del ranking individual, se generan rankings por equipo y del jugador dentro de su equipo.
+La elección entre **Individual y Equipo** se hace en el momento de [crear la Aventura](aventuras/crear-aventura.md) y determina si los Players compiten solo a nivel individual o también agrupados en equipos (clanes). Con una Licencia de Equipo, además del ranking individual, se generan rankings por equipo y del jugador dentro de su equipo.
 
 :::tip 🕐 La caducidad empieza cuando publicas, no cuando compras
 Puedes comprar tu Licencia hoy y tomarte los días o semanas que necesites para construir tu Aventura. El contador solo empieza a correr en el momento en que **publicas la Aventura** y los Players pueden empezar a jugarla. Sin prisas, sin presión temporal durante la creación.
@@ -74,7 +74,7 @@ Si no vas a jugarla durante un tiempo pero quieres conservarla tal cual (con el 
 AdventuriQ te avisa por correo con antelación antes de la caducidad, para que puedas renovar sin interrupciones (ver [Avisos por correo](#-avisos-por-correo)).
 :::
 
-La Licencia se gestiona desde la [configuración de la Aventura](aventuras/configuracion) en el Gamifier.
+La Licencia se gestiona desde la [configuración de la Aventura](aventuras/configuracion.md) en el Gamifier.
 
 :::tip ¿Cómo elegir tu Licencia?
 - **Individual** si cada Player compite por separado. **Equipo** si quieres que los Players jueguen agrupados en equipos (clanes) con ranking por equipo.
@@ -363,7 +363,7 @@ No — el precio es plano: 1 € por Token independientemente de la cantidad. Si
 Si tu Aventura va a estar activa 1-3 meses, la Licencia Mensual te da máxima flexibilidad. A partir del cuarto mes, la Licencia Anual empieza a ser más rentable y te ahorra la gestión de renovaciones. Si vas a tener muchos Players, considera los [planes anuales](#-alternativa-planes-anuales).
 
 **¿Cuál es la diferencia entre Licencia Individual y de Equipo?**
-La Licencia Individual genera solo un ranking de jugadores. La Licencia de Equipo añade rankings por equipo y del jugador dentro de su equipo, e incluye la gestión de equipos (clanes) desde el Gamifier. La elección se hace al [crear la Aventura](aventuras/crear-aventura) y determina el modo de juego.
+La Licencia Individual genera solo un ranking de jugadores. La Licencia de Equipo añade rankings por equipo y del jugador dentro de su equipo, e incluye la gestión de equipos (clanes) desde el Gamifier. La elección se hace al [crear la Aventura](aventuras/crear-aventura.md) y determina el modo de juego.
 
 **¿Qué pasa si mi Licencia caduca?**
 La Aventura deja de ser accesible para los Players hasta que se active una nueva Licencia. La configuración y el contenido se mantienen intactos — solo tienes que activar una Licencia nueva para que vuelva a ser jugable. AdventuriQ te avisa por correo con antelación antes de que esto ocurra (ver [Avisos por correo](#-avisos-por-correo)).
@@ -407,7 +407,7 @@ El espacio ocupado se puede consultar en la cabecera de la Biblioteca de Medios 
 
 | Siguiente paso | Qué encontrarás |
 |---|---|
-| [Crear una Aventura](aventuras/crear-aventura) | Cómo crear tu primera Aventura paso a paso |
+| [Crear una Aventura](aventuras/crear-aventura.md) | Cómo crear tu primera Aventura paso a paso |
 | [Token de acceso único](tokens-acceso-unico.md) | Monetiza tus Aventuras con códigos de acceso individual |
 | [Biblioteca de Medios](gamifier/biblioteca-de-medios.md) | Gestor de archivos multimedia y control de espacio |
 | [¿Qué es AdventuriQ?](/) | Volver a la portada del manual |
