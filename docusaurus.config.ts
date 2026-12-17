@@ -2,9 +2,14 @@ import {themes as prismThemes} from 'prism-react-renderer';
 import type {Config} from '@docusaurus/types';
 import type * as Preset from '@docusaurus/preset-classic';
 
+// Idioma que se está compilando: Docusaurus carga esta configuración una vez por idioma.
+const isEn = process.env.DOCUSAURUS_CURRENT_LOCALE === 'en';
+
 const config: Config = {
   title: 'AdventuriQ Docs',
-  tagline: 'Todo lo que necesitas para crear y jugar Aventuras',
+  tagline: isEn
+    ? 'Everything you need to create and play Adventures'
+    : 'Todo lo que necesitas para crear y jugar Aventuras',
   favicon: 'img/favicon.ico',
   url: 'https://docs.adventuriq.com',
   baseUrl: '/',
@@ -20,7 +25,11 @@ const config: Config = {
   },
   i18n: {
     defaultLocale: 'es',
-    locales: ['es'],
+    locales: ['es', 'en'],
+    localeConfigs: {
+      es: { label: 'Español', htmlLang: 'es-ES' },
+      en: { label: 'English', htmlLang: 'en' },
+    },
   },
   themes: [
     '@docusaurus/theme-mermaid',
@@ -29,7 +38,7 @@ const config: Config = {
       /** @type {import("@easyops-cn/docusaurus-search-local").PluginOptions} */
       ({
         hashed: true,
-        language: ["es"],
+        language: ["es", "en"],
       }),
     ],
   ],
@@ -62,21 +71,27 @@ const config: Config = {
       tagName: 'meta',
       attributes: {
         name: 'description',
-        content: 'Documentación oficial de AdventuriQ Gamifier. Aprende a crear aventuras gamificadas, misiones, retos y recompensas para turismo, RRHH, educación y eventos.',
+        content: isEn
+          ? 'Official AdventuriQ documentation. Learn how to build gamified Adventures, Missions, Challenges and Digital Objects for tourism, HR, education and events.'
+          : 'Documentación oficial de AdventuriQ Gamifier. Aprende a crear aventuras gamificadas, misiones, retos y recompensas para turismo, RRHH, educación y eventos.',
       },
     },
     {
       tagName: 'meta',
       attributes: {
         property: 'og:title',
-        content: 'AdventuriQ Docs - Manual de Usuario del Gamifier',
+        content: isEn
+          ? 'AdventuriQ Docs - User Manual'
+          : 'AdventuriQ Docs - Manual de Usuario del Gamifier',
       },
     },
     {
       tagName: 'meta',
       attributes: {
         property: 'og:description',
-        content: 'Guía completa para crear experiencias gamificadas con AdventuriQ. Aventuras, misiones, retos, tokens y más.',
+        content: isEn
+          ? 'The complete guide to building gamified experiences with AdventuriQ. Adventures, Missions, Challenges, Tokens and more.'
+          : 'Guía completa para crear experiencias gamificadas con AdventuriQ. Aventuras, misiones, retos, tokens y más.',
       },
     },
     {
@@ -126,6 +141,10 @@ const config: Config = {
           label: 'GitHub',
           position: 'right',
         },
+        {
+          type: 'localeDropdown',
+          position: 'right',
+        },
       ],
     },
     footer: {
@@ -155,7 +174,9 @@ const config: Config = {
           ],
         },
       ],
-      copyright: `Copyright © ${new Date().getFullYear()} AdventuriQ. Todos los derechos reservados.`,
+      copyright: isEn
+        ? `Copyright © ${new Date().getFullYear()} AdventuriQ. All rights reserved.`
+        : `Copyright © ${new Date().getFullYear()} AdventuriQ. Todos los derechos reservados.`,
     },
     colorMode: {
       defaultMode: 'light',

@@ -1,0 +1,42 @@
+{
+  "link.title.Producto": {
+    "message": "Product",
+    "description": "The title of the footer links column with title=Producto in the footer"
+  },
+  "link.title.Manual": {
+    "message": "Manual",
+    "description": "The title of the footer links column with title=Manual in the footer"
+  },
+  "link.title.Contacto": {
+    "message": "Contact",
+    "description": "The title of the footer links column with title=Contacto in the footer"
+  },
+  "link.item.label.Web oficial": {
+    "message": "Official website",
+    "description": "The label of footer link with label=Web oficial linking to https://www.adventuriq.com"
+  },
+  "link.item.label.Webapp": {
+    "message": "Webapp",
+    "description": "The label of footer link with label=Webapp linking to /"
+  },
+  "link.item.label.Precios": {
+    "message": "Pricing",
+    "description": "The label of footer link with label=Precios linking to https://www.adventuriq.com/precios"
+  },
+  "link.item.label.Primeros pasos": {
+    "message": "Getting started",
+    "description": "The label of footer link with label=Primeros pasos linking to /"
+  },
+  "link.item.label.Gamifier": {
+    "message": "Gamifier",
+    "description": "The label of footer link with label=Gamifier linking to /"
+  },
+  "link.item.label.LinkedIn": {
+    "message": "LinkedIn",
+    "description": "The label of footer link with label=LinkedIn linking to https://www.linkedin.com/company/adventuriq"
+  },
+  "link.item.label.Contacto": {
+    "message": "Contact",
+    "description": "The label of footer link with label=Contacto linking to https://www.adventuriq.com/contacta"
+  }
+}

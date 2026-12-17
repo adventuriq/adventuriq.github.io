@@ -1,0 +1,5729 @@
+{
+"aventura": {
+"Adventure": 27
+},
+"aventuras": {
+"Adventures": 7
+},
+"lista de aventuras": {
+"Adventures List": 1
+},
+"nueva aventura": {
+"New Adventure": 4
+},
+"manual de usuario": {
+"User manual": 1
+},
+"novedad": {
+"New": 1
+},
+"admin": {
+"Admin": 1
+},
+"usuarios": {
+"Users": 4
+},
+"listado usuarios": {
+"Users List": 1
+},
+"mis game designers (gd)": {
+"My Game Designers (GD)": 1
+},
+"listado gd": {
+"GD List": 1
+},
+"total participantes": {
+"TOTAL PLAYERS": 1
+},
+"menu": {
+"Menu": 1
+},
+"cerrar sesión": {
+"Close session": 1
+},
+"mi perfil": {
+"My profile": 1
+},
+"mi app": {
+"My App": 3
+},
+"iniciar sesión en el portal de creación y diseño de aventuras gamificadas": {
+"Log in to the portal for creating and designing Gamified Adventures": 1
+},
+"me he olvidado de la contraseña": {
+"I forgot my password": 1
+},
+"idioma": {
+"Language": 4
+},
+"restaurar contraseña: introduce la dirección de e-mail con la que te diste de alta": {
+"Reset password: enter the email address you registered with.": 1
+},
+"restaurar": {
+"Reset": 1
+},
+"acceder": {
+"Log in": 1,
+"Access": 7
+},
+"como jugador no tienes acceso a la plataforma": {
+"As a player, you do not have access to the platform.": 1
+},
+"selecciona game designer": {
+"Select Game Designer": 1
+},
+"seleccionar": {
+"Select": 8
+},
+"cancelar": {
+"Cancel": 16
+},
+"inicio": {
+"Home": 19,
+"Start:": 1,
+"Start": 2
+},
+"perfil": {
+"Profile": 3
+},
+"tu #id": {
+"Your #ID:": 1
+},
+"nickname": {
+"Nickname": 7
+},
+"nombre": {
+"Name": 5,
+"Filename": 1
+},
+"e-mail": {
+"E-mail": 4,
+"e-mail": 3
+},
+"contraseña": {
+"Password": 3
+},
+"role": {
+"Role": 2
+},
+"guardar cambios": {
+"Save changes": 8
+},
+"info": {
+"Info": 1
+},
+"aventuras activas": {
+"Active Adventures:": 1,
+"Active Adventures": 1
+},
+"aventuras borradas": {
+"Deleted Adventures:": 1
+},
+"tokens restantes": {
+"Remaining Tokens:": 1
+},
+"total espacio en disco usado (mb) en aventuras activas": {
+"Total Disk Space Used (MB) in Active Adventures:": 1
+},
+"total espacio en disco usado (mb) en aventuras borradas": {
+"Total Disk Space Used (MB) in Deleted Adventures:": 1
+},
+"total espacio en disco usado (mb)": {
+"Total Disk Space Used (MB):": 1
+},
+"últimos players": {
+"Latest Players": 1
+},
+"histórico licencias": {
+"License History": 1
+},
+"histórico tokens": {
+"Token History": 1
+},
+"fecha compra": {
+"Purchase Date:": 1
+},
+"caduca": {
+"Expires:": 1,
+"Expires": 3
+},
+"aventura asignada": {
+"Assigned Adventure:": 1
+},
+"cantidad": {
+"Quantity:": 1,
+"Quantity": 1
+},
+"pedido web": {
+"Web Order": 1
+},
+"disponible": {
+"Available": 2
+},
+"perfil de usuario": {
+"User Profile": 1
+},
+"api key — venta externa de tokens": {
+"API Key — External Token Sales": 1
+},
+"con esta clave, tu tienda online (woocommerce, shopify, zapier...) puede entregar automáticamente un token de acceso por email a cada comprador de tus aventuras. la clave es secreta: compártela solo con tu integración": {
+"With this key, your online store (WooCommerce, Shopify, Zapier...) can automatically deliver an access token by email to each buyer of your Adventures. The key is secret: share it only with your integration.": 1
+},
+"todavía no has generado tu api key de venta externa": {
+"You have not generated your external sales API key yet.": 1
+},
+"generar api key": {
+"Generate API key": 1
+},
+"clave": {
+"Key": 1
+},
+"copiar": {
+"Copy": 2
+},
+"¡copiada!": {
+"Copied!": 1
+},
+"estado": {
+"Status": 8
+},
+"activa": {
+"Active": 1
+},
+"revocada": {
+"Revoked": 1
+},
+"último uso": {
+"Last used:": 1
+},
+"regenerar": {
+"Regenerate": 1
+},
+"se creará una clave nueva y la anterior dejará de funcionar. tendrás que actualizarla en tu tienda. ¿continuar?": {
+"A new key will be created and the previous one will stop working. You will need to update it in your store. Continue?": 1
+},
+"revocar": {
+"Revoke": 1
+},
+"la clave dejará de funcionar y tu tienda no podrá dispensar tokens hasta que la regeneres. ¿continuar?": {
+"The key will stop working and your store will not be able to dispense tokens until you regenerate it. Continue?": 1
+},
+"integración: al confirmarse una compra, tu tienda debe llamar a este endpoint. la api asigna un token libre (o genera uno nuevo si tienes saldo), lo vincula al email del comprador y le envía el correo con el enlace de juego. 'pedido_ref' evita duplicados si el aviso se reintenta": {
+"Integration: when a purchase is confirmed, your store must call this endpoint. The API assigns a free token (or generates a new one if you have balance), locks it to the buyer's email and sends them the email with the play link. 'pedido_ref' avoids duplicates if the notification is retried.": 1
+},
+"vigente": {
+"Active": 1
+},
+"caducada": {
+"Expired": 1
+},
+"resumen": {
+"Overview": 1,
+"Summary": 1
+},
+"historial": {
+"History": 1
+},
+"cuenta": {
+"Account": 1
+},
+"exento de tokens": {
+"Token-exempt": 1
+},
+"sin tokens": {
+"No tokens left": 1
+},
+"saldo bajo": {
+"Low balance": 1
+},
+"plan luna": {
+"Luna Plan": 1
+},
+"plan mundo": {
+"Mundo Plan": 1
+},
+"{{n}} en modo live": {
+"{{n}} in live mode": 1
+},
+"desde {{fecha}}": {
+"Since {{fecha}}": 1
+},
+"tokens disponibles": {
+"Tokens available": 1
+},
+"aventuras creadas": {
+"Adventures created": 1
+},
+"players únicos": {
+"Unique Players": 1
+},
+"no se ha podido cargar el resumen del perfil. recarga la página para intentarlo de nuevo": {
+"The profile overview could not be loaded. Reload the page to try again.": 1
+},
+"tokens": {
+"Tokens": 2
+},
+"saldo disponible para nuevos players": {
+"Balance available for new Players": 1
+},
+"los administradores no consumen tokens": {
+"Administrators don't use tokens": 1
+},
+"comprados": {
+"Purchased": 1
+},
+"última compra": {
+"Last purchase": 1
+},
+"accesos de players": {
+"Player access": 2
+},
+"últimos 30 días": {
+"last 30 days": 1
+},
+"frente a los 30 días anteriores": {
+"vs the previous 30 days": 1
+},
+"accesos totales": {
+"Total accesses": 1
+},
+"espacio en disco": {
+"Disk space": 1
+},
+"usado": {
+"used": 1,
+"Used": 1
+},
+"de {{cuota}} disponibles": {
+"of {{cuota}} available": 1
+},
+"usado en aventuras activas": {
+"Used by active Adventures": 1
+},
+"en aventuras borradas": {
+"In deleted Adventures": 1
+},
+"total": {
+"Total": 2
+},
+"licencias": {
+"Licenses": 1
+},
+"en uso": {
+"in use": 1
+},
+"todavía no hay licencias de aventura": {
+"No Adventure Licenses yet.": 1
+},
+"próxima caducidad": {
+"Next expiry": 1
+},
+"primer acceso de cada player a tus aventuras, por mes": {
+"Each Player's first access to your Adventures, per month": 1
+},
+"últimos 12 meses": {
+"Last 12 months": 1
+},
+"media mensual": {
+"Monthly average": 1
+},
+"mejor mes": {
+"Best month": 1
+},
+"licencias por estado": {
+"Licenses by status": 1
+},
+"la caducidad de las licencias no se aplica a los administradores": {
+"License expiry doesn't apply to Administrators.": 1
+},
+"aventuras con más players": {
+"Adventures with most Players": 1
+},
+"top 5 por accesos": {
+"Top 5 by access": 1
+},
+"publicada": {
+"Published": 4
+},
+"no publicada": {
+"Not published": 1
+},
+"cuota compartida del plan mundo": {
+"shared Mundo Plan quota": 1
+},
+"accesos": {
+"accesses": 1
+},
+"todavía no hay aventuras": {
+"No Adventures yet.": 1
+},
+"primer acceso a una aventura": {
+"First access to an Adventure": 1
+},
+"todavía no ha accedido ningún player": {
+"No Player has joined yet.": 1
+},
+"licencia": {
+"License": 2
+},
+"comprada": {
+"Purchased": 1
+},
+"sin estrenar": {
+"Not started": 1
+},
+"sin licencia": {
+"No License": 1,
+"NO LICENSE": 1,
+"No license": 1
+},
+"espacio": {
+"Space": 1,
+"Storage": 1
+},
+"fecha": {
+"Date": 5
+},
+"todavía no hay compras de tokens": {
+"No token purchases yet.": 1
+},
+"las compras son solo una parte del saldo: en «movimientos de tokens» tienes cada suma y cada resta, también los ajustes del equipo de adventuriq": {
+"Purchases are only part of the balance: “Token movements” lists every addition and deduction, including adjustments by the AdventuriQ team.": 1
+},
+"recargar tokens": {
+"Top up tokens": 1
+},
+"cada player que entra por primera vez en una de tus aventuras consume un token": {
+"Each Player who joins one of your Adventures for the first time uses one token.": 1
+},
+"comprar tokens": {
+"Buy tokens": 1,
+"Buy Tokens": 1
+},
+"datos de la cuenta": {
+"Account details": 1
+},
+"déjala en blanco para mantener la actual": {
+"Leave it blank to keep your current password.": 1
+},
+"ene,feb,mar,abr,may,jun,jul,ago,sep,oct,nov,dic": {
+"Jan,Feb,Mar,Apr,May,Jun,Jul,Aug,Sep,Oct,Nov,Dec": 1
+},
+"enero,febrero,marzo,abril,mayo,junio,julio,agosto,septiembre,octubre,noviembre,diciembre": {
+"January,February,March,April,May,June,July,August,September,October,November,December": 1
+},
+"ahora": {
+"now": 1
+},
+"hace {{n}} min": {
+"{{n}} min ago": 1
+},
+"hace {{n}} h": {
+"{{n}} h ago": 1
+},
+"hace {{n}} d": {
+"{{n}} d ago": 1
+},
+"no te quedan tokens: no podrás publicar aventuras y las publicadas pueden despublicarse automáticamente (salvo las de un plan luna o mundo)": {
+"You have no tokens left: you can't publish Adventures and published ones may be unpublished automatically (except those under a Luna or Mundo Plan).": 1
+},
+"te quedan solo {{n}} tokens": {
+"You only have {{n}} tokens left.": 1
+},
+"la licencia de «{{titulo}}» caduca el {{fecha}}": {
+"The License for “{{titulo}}” expires on {{fecha}}.": 1
+},
+"tus aventuras activas ocupan el {{pct}}% del espacio disponible": {
+"Your active Adventures use {{pct}}% of the available space.": 1
+},
+"«{{titulo}}» ocupa el {{pct}}% del espacio de su licencia": {
+"“{{titulo}}” uses {{pct}}% of its License's space.": 1
+},
+"sin accesos de players en los últimos 12 meses": {
+"No Player access in the last 12 months": 1
+},
+"sin preferencia": {
+"No preference": 1
+},
+"idioma en el que se mostrarán los contenidos de las aventuras al jugar en la webapp, en cualquier dispositivo. sin preferencia, se usa el idioma del dispositivo": {
+"Language used for Adventure content when playing in the Webapp, on any device. With no preference, the device's language is used.": 1
+},
+"cambiar": {
+"Change": 3
+},
+"elige tu idioma": {
+"Choose your language": 1
+},
+"buscar idioma": {
+"Search language...": 2
+},
+"ningún idioma coincide con la búsqueda": {
+"No language matches your search.": 1,
+"No language matches the search.": 1
+},
+"cerrar": {
+"Close": 6
+},
+"tus aventuras": {
+"Your Adventures": 1
+},
+"{{n}} activas": {
+"{{n}} active": 1
+},
+"buscar aventura": {
+"Search Adventure...": 1,
+"Search adventure...": 1
+},
+"ordenar por": {
+"Sort by": 2
+},
+"más accesos": {
+"Most accesses": 1
+},
+"más players únicos": {
+"Most unique Players": 1
+},
+"más activas (30 días)": {
+"Most active (30 days)": 1
+},
+"último acceso": {
+"Latest access": 1
+},
+"más espacio": {
+"Most space": 1
+},
+"título (a-z)": {
+"Title (A-Z)": 1
+},
+"en 30 d": {
+"in 30 d": 1
+},
+"sin accesos todavía": {
+"No accesses yet": 1
+},
+"ninguna aventura coincide con la búsqueda": {
+"No Adventure matches your search.": 1
+},
+"players de tus aventuras": {
+"Players in your Adventures": 1
+},
+"{{n}} accesos en total": {
+"{{n}} accesses in total": 1
+},
+"cargando": {
+"Loading...": 1,
+"Loading…": 1
+},
+"cargar más": {
+"Load more": 1
+},
+"has llegado al primer acceso": {
+"You've reached the first access.": 1
+},
+"movimientos de tokens": {
+"Token movements": 1
+},
+"movimientos de licencias": {
+"License movements": 1
+},
+"{{n}} movimientos": {
+"{{n}} movements": 1
+},
+"todavía no hay movimientos": {
+"No movements yet.": 1
+},
+"reconstruido": {
+"reconstructed": 1
+},
+"movimiento anterior a la puesta en marcha del registro, reconstruido a partir de los datos guardados": {
+"Movement prior to the start of the log, reconstructed from the stored data.": 1
+},
+"saldo": {
+"balance": 1
+},
+"compra de tokens": {
+"Token purchase": 1
+},
+"pedido #{{n}}": {
+"Order #{{n}}": 1
+},
+"ajuste del equipo de adventuriq": {
+"Adjustment by the AdventuriQ team": 1
+},
+"por {{quien}}": {
+"by {{quien}}": 1
+},
+"acceso de un player": {
+"A Player joined": 1
+},
+"canje de un token de acceso": {
+"Access token redeemed": 1
+},
+"saldo de origen no registrado": {
+"Balance with no recorded origin": 1
+},
+"tokens de licencias del modelo antiguo o ajustes anteriores al registro de movimientos": {
+"Tokens from old-model licenses or adjustments made before the movement log existed.": 1
+},
+"caduca el {{fecha}}": {
+"expires on {{fecha}}": 1
+},
+"licencia de game designer": {
+"Game Designer License": 1
+},
+"licencia comprada": {
+"License purchased": 1
+},
+"licencia dada de alta": {
+"License created": 1
+},
+"licencia añadida por adventuriq": {
+"License added by AdventuriQ": 1
+},
+"licencia del plan luna": {
+"Luna Plan license": 1
+},
+"licencia del plan mundo": {
+"Mundo Plan license": 1
+},
+"licencia creada al importar game designers": {
+"License created when importing Game Designers": 1
+},
+"licencia asignada": {
+"License assigned": 1
+},
+"licencia liberada": {
+"License released": 1
+},
+"empieza la vigencia": {
+"Validity starts": 1
+},
+"caducidad modificada": {
+"Expiry date changed": 1
+},
+"licencia modificada por adventuriq": {
+"License changed by AdventuriQ": 1
+},
+"licencia desactivada": {
+"License deactivated": 1
+},
+"licencia eliminada por adventuriq": {
+"License deleted by AdventuriQ": 1
+},
+"último acceso al gamifier: {{fecha}} ({{relativo}})": {
+"Last Gamifier access: {{fecha}} ({{relativo}})": 1
+},
+"último acceso al gamifier: sin registros": {
+"Last Gamifier access: no records": 1
+},
+"última vez que abrió el gamifier, con la sesión ya iniciada o haciendo login. se registra desde el 6 de noviembre de 2026": {
+"Last time they opened the Gamifier, either already signed in or by logging in. Recorded since 6 November 2026.": 1
+},
+"cambiar foto": {
+"Change photo": 1
+},
+"la foto debe ser una imagen jpg, png o gif de 8 mb como máximo": {
+"The photo must be a JPG, PNG or GIF image of 8 MB at most.": 1
+},
+"foto actualizada": {
+"Photo updated.": 1
+},
+"no se ha podido cambiar la foto. inténtalo de nuevo": {
+"The photo could not be changed. Please try again.": 1
+},
+"nuevo usuario": {
+"New user": 1,
+"New User": 1
+},
+"podrás añadir la foto cuando el usuario esté creado": {
+"You can add the photo once the user has been created.": 1
+},
+"pulsa la cámara para cambiar la foto. se recorta en cuadrado automáticamente": {
+"Click the camera to change the photo. It is cropped to a square automatically.": 1
+},
+"datos técnicos": {
+"Technical data": 1
+},
+"credencial del usuario para las integraciones. no la compartas": {
+"User credential for integrations. Do not share it.": 1
+},
+"mostrar": {
+"Show": 1
+},
+"ocultar": {
+"Hide": 1
+},
+"copiado al portapapeles": {
+"Copied to the clipboard.": 1
+},
+"ver perfil": {
+"View profile": 1
+},
+"elige un rol": {
+"Choose a role…": 1
+},
+"tu plan {{plan}} caduca el {{fecha}}": {
+"Your {{plan}} Plan expires on {{fecha}}.": 1
+},
+"la licencia de game designer de {{nombre}} caduca el {{fecha}}": {
+"{{nombre}}'s Game Designer license expires on {{fecha}}.": 1
+},
+"una licencia de game designer sin asignar caduca el {{fecha}}": {
+"An unassigned Game Designer license expires on {{fecha}}.": 1
+},
+"tienes {{n}} booster(s) sin aplicar. aplícalos a la licencia de una aventura desde su ficha": {
+"You have {{n}} Booster(s) not applied yet. Apply them to an Adventure license from its page.": 1
+},
+"copias de seguridad": {
+"Backups": 1
+},
+"copias en zip de tus aventuras: las que exportas tú y las que guardamos antes de borrar una aventura inactiva. con «importar» en el listado de aventuras puedes volver a crearlas": {
+"ZIP copies of your Adventures: the ones you export and the ones we save before deleting an inactive Adventure. With «Import» in the Adventure list you can create them again.": 1
+},
+"origen": {
+"Origin": 1,
+"Source": 3
+},
+"exportada": {
+"Exported": 1
+},
+"borrada por inactividad": {
+"Deleted for inactivity": 1
+},
+"borrada": {
+"Deleted": 1
+},
+"tamaño": {
+"Size": 3
+},
+"disponible hasta": {
+"Available until": 1
+},
+"archivos": {
+"files": 2,
+"Files": 1
+},
+"descargar": {
+"Download": 2
+},
+"todavía no tienes copias de seguridad. aquí aparecerán las aventuras que exportes y las que guardemos antes de borrar una aventura inactiva": {
+"You have no backups yet. The Adventures you export and the ones we save before deleting an inactive Adventure will appear here.": 1
+},
+"clasificación": {
+"Ranking": 4,
+"Leaderboard": 1
+},
+"recorrido del usuario": {
+"User's Journey:": 1
+},
+"total retos realizados": {
+"Total Challenges Completed:": 1
+},
+"tiempo de realización": {
+"Completion Time:": 1
+},
+"fin": {
+"End:": 1
+},
+"reto realizado en": {
+"Challenge completed in:": 1
+},
+"finalizada": {
+"Completed": 1
+},
+"en juego": {
+"In Progress": 1,
+"In play": 1
+},
+"editar puntuación": {
+"Edit score": 1
+},
+"introduce la nueva puntuación": {
+"Enter the new score:": 1
+},
+"guardar": {
+"Save": 8
+},
+"por favor, introduce un número válido": {
+"Please enter a valid number": 1
+},
+"puntuación actualizada": {
+"Score updated": 1
+},
+"la puntuación se ha actualizado correctamente": {
+"The score has been updated successfully": 1
+},
+"error": {
+"Error": 3
+},
+"no se ha podido actualizar la puntuación": {
+"Could not update the score": 1
+},
+"eliminar prueba del recorrido": {
+"Delete challenge from journey": 1
+},
+"¿estás seguro de que quieres eliminar esta prueba del recorrido del usuario?": {
+"Are you sure you want to delete this challenge from the user's journey?": 1
+},
+"eliminar": {
+"Delete": 8,
+"Remove": 1
+},
+"prueba eliminada": {
+"Challenge deleted": 1
+},
+"la prueba se ha eliminado correctamente del recorrido": {
+"The challenge has been successfully deleted from the journey": 1
+},
+"no se ha podido eliminar la prueba del recorrido": {
+"Could not delete the challenge from the journey": 1
+},
+"recorrido": {
+"Journey": 1,
+"Itinerary": 1,
+"Route": 1
+},
+"objetos": {
+"Objects": 5,
+"Items": 2
+},
+"puntos totales": {
+"Total points": 1
+},
+"buscar objetos por nombre, descripción o etiqueta": {
+"Search objects by name, description or tag…": 1
+},
+"agrupar por": {
+"Group by": 1
+},
+"etiqueta": {
+"Tag": 1
+},
+"misión": {
+"Mission": 18
+},
+"sin etiqueta": {
+"No tag": 1
+},
+"objetos de la aventura": {
+"Adventure-level objects": 1,
+"Adventure items": 1
+},
+"todas": {
+"All": 2
+},
+"este jugador todavía no ha obtenido ningún objeto en esta aventura": {
+"This player has not obtained any objects in this Adventure yet.": 1
+},
+"cargando objetos": {
+"Loading objects…": 1
+},
+"obtenido el": {
+"Obtained on": 1
+},
+"reto": {
+"Challenge": 12
+},
+"vista previa": {
+"Preview": 2
+},
+"código único": {
+"Unique code": 1
+},
+"respuesta del jugador": {
+"Player's answer": 1
+},
+"pregunta": {
+"Question": 1
+},
+"respuesta correcta": {
+"Correct answer": 1
+},
+"acertó": {
+"Correct": 1
+},
+"falló": {
+"Wrong": 1
+},
+"elegida": {
+"Chosen": 1
+},
+"foto/vídeo compartido": {
+"Shared photo/video": 1
+},
+"palabra aportada": {
+"Submitted word": 1
+},
+"premio obtenido": {
+"Prize won": 1
+},
+"puntos obtenidos": {
+"Points won": 1
+},
+"intentos": {
+"Attempts": 1
+},
+"giro": {
+"Spin": 1
+},
+"historial de giros": {
+"Spin history": 1
+},
+"el texto introducido por el jugador no se registró en esta partida": {
+"The player's typed text was not recorded in this game.": 1
+},
+"sin detalle adicional": {
+"No additional detail": 1
+},
+"eliminar objeto": {
+"Delete object": 3,
+"Delete item": 3,
+"Delete Item": 2
+},
+"¿eliminar objeto?": {
+"Delete object?": 1
+},
+"vas a eliminar «{{nombre}}» de este jugador. esta acción quedará registrada y no se puede deshacer": {
+"You are about to remove \"{{nombre}}\" from this player. This action will be logged and cannot be undone.": 1
+},
+"objeto eliminado": {
+"Object deleted": 1
+},
+"no se ha podido eliminar el objeto. inténtalo de nuevo": {
+"The object could not be deleted. Please try again.": 1
+},
+"regalo de {{nombre}}": {
+"Gift from {{nombre}}": 1
+},
+"regalos": {
+"Gifts": 1
+},
+"objeto": {
+"Item": 9,
+"Object": 1
+},
+"movimiento": {
+"Movement": 1
+},
+"jugador/a": {
+"Player": 1
+},
+"desde": {
+"From": 1
+},
+"cómo lo eligió": {
+"How they were chosen": 1
+},
+"lo regaló a": {
+"Gave it to": 1
+},
+"lo recibió de": {
+"Received it from": 1
+},
+"buscador": {
+"Search": 1
+},
+"qr": {
+"QR": 1
+},
+"código": {
+"Code": 1
+},
+"listado de usuarios": {
+"User List": 1
+},
+"total usuarios": {
+"Total users:": 1
+},
+"sincronizar": {
+"Sync": 3
+},
+"todos": {
+"All": 3
+},
+"solo admins": {
+"Only Admins": 1
+},
+"solo gestores de evento": {
+"Only Event Managers": 1
+},
+"solo participantes": {
+"Only Participants": 1
+},
+"todos + ult. aventura asociada": {
+"All + Last Associated Adventure": 1
+},
+"filtros": {
+"Filters:": 1,
+"Filters": 4
+},
+"utilice el asterisco (*) como comodín en los filtros. p.e.: **ete**": {
+"Use the asterisk (*) as a wildcard in filters. E.g.: **ete**.": 1
+},
+"user id": {
+"User Id": 4
+},
+"acciones": {
+"Actions": 13
+},
+"avatar": {
+"Avatar": 5
+},
+"fecha alta": {
+"Registration Date": 2
+},
+"ult. login": {
+"Last Login": 2
+},
+"ult. avent. jugada": {
+"Last Adventure Played": 1
+},
+"ult. avent. asoc": {
+"Last Associated Adventure": 1
+},
+"id": {
+"Id": 5,
+"ID": 3
+},
+"título": {
+"Title": 13
+},
+"descripción": {
+"Description": 14
+},
+"pregunta / respuesta": {
+"Question / Answer": 3
+},
+"reto en el que se enuncia una pregunta, y el participante debe de seleccionar la/s respuesta/s correcta/s de entre un conjunto de respuestas posibles": {
+"Challenge where a question is posed, and the participant must select the correct answer(s) from a set of possible responses.": 1
+},
+"crear": {
+"Create": 3
+},
+"respuesta libre": {
+"Open Response": 2,
+"Open response": 1
+},
+"se enuncia una pregunta y el jugador debe de contestar dentro de una caja de texto. se puede dar puntos simplemente por contestar, pero se debe de contrastar a posteriori la respuesta. se envía un mail al jugador, con un código único generado por la plataforma, y el texto de su respuesta": {
+"A question is posed, and the player must answer in a text box. Points can be awarded simply for responding, but the answer must be reviewed later. An email is sent to the player with a unique code generated by the platform and also with the text of their response.": 1
+},
+"subir foto": {
+"Upload Photo": 3
+},
+"el participante debe de tomar una foto (selfie, pruebas pintar caras, ponerse un disfraz, ponerse un traje de seguridad, hacer una pirámide humana, etc) y se comparte automáticamente en la galería de fotos de la propia aventura. la galería de fotos es accesible por tod@s l@s players": {
+"The participant must take a photo (Selfie, face painting challenges, wearing a costume, putting on safety gear, creating a human pyramid, etc.), which is automatically shared in the photo gallery of the Adventure. The photo gallery is accessible to all players.": 1
+},
+"preguntas encadenadas": {
+"Linked Questions": 4,
+"Linked Questions Updated": 1,
+"Chained Questions": 1
+},
+"lista de \"n\" pruebas de tipo pregunta/respuesta, en la que se enuncian preguntas, y el participante debe de seleccionar una o varias respuestas correctas posibles": {
+"A list of 'n' Question/Answer challenges, where questions are posed, and the participant must select one or more possible correct answers.": 1
+},
+"llamada a la acción": {
+"Call to Action": 2
+},
+"se enuncia una propuesta de acción que no se valida automáticamente. permite automatizar la propuesta de acción hacia el jugador o jugadora (dirígete a la salida norte y consigue un globo de color rojo, pregunta el nombre a algún miembro de otro equipo, etc)": {
+"An action proposal is posed that is NOT automatically validated. It allows automating the action proposal for the player (go to the North exit and get a red balloon, ask a member of another team for their name, etc.).": 1
+},
+"respuesta exacta": {
+"Exact Answer": 3
+},
+"palabra o frase que el jugador/a debe de contestar exactamente como está escrita": {
+"A word or phrase that the player must answer exactly as written.": 1
+},
+"pregunta / respuesta con audio": {
+"Question / Answer with Audio": 2
+},
+"variante del reto pregunta/respuesta donde en lugar de una imagen de cabecera se reproduce un audio (estilo spotify). se pueden subir audios en diferentes idiomas": {
+"A variant of the Question/Answer challenge where instead of a header image, an audio file is played (Spotify-style). Audio files can be uploaded in different languages.": 1
+},
+"pregunta / respuesta con video": {
+"Question / Answer with Video": 2
+},
+"variante del reto pregunta/respuesta donde en lugar de una imagen de cabecera se reproduce un video. se pueden subir videos en diferentes idiomas": {
+"A variant of the Question/Answer challenge where instead of a header image, a video file is played. Video files can be uploaded in different languages.": 2
+},
+"ruleta de la fortuna": {
+"Fortune Wheel": 2
+},
+"el jugador gira una ruleta y obtiene puntos o premios según la porción en la que caiga. configura las porciones con iconos, colores, puntos y objetos digitales": {
+"The player spins a wheel and wins points or prizes depending on the slice they land on. Configure slices with icons, colors, points and digital objects.": 2
+},
+"nube de palabras": {
+"Word Cloud": 2
+},
+"los jugadores responden con una sola palabra a una pregunta. las respuestas se visualizan en tiempo real como una nube de palabras desde la bitácora, donde las palabras más repetidas aparecen más grandes": {
+"Players respond with a single word to a question. Responses are displayed in real-time as a word cloud from the logbook, where the most repeated words appear larger.": 1
+},
+"realidad aumentada": {
+"Augmented Reality": 2
+},
+"el jugador apunta con la cámara del móvil a una imagen del decorado y aparece un objeto 3d en realidad aumentada (sin instalar app). debajo se muestran opciones de respuesta; al acertar, el objeto reproduce una animación. sube un modelo glb y una imagen marcador": {
+"The player points their phone camera at an image in the set and a 3D object appears in augmented reality (no app install). Answer options are shown below it; on a correct answer the object plays an animation. Upload a GLB model and a marker image.": 1
+},
+"elige el tipo de reto": {
+"Choose the Challenge type": 1
+},
+"cada tipo tiene su propia mecánica; después podrás configurarlo en su ficha": {
+"Each type has its own mechanics; you can configure it afterwards in its details page.": 1
+},
+"buscar tipo de reto": {
+"Search Challenge type…": 1
+},
+"familia": {
+"Family": 1
+},
+"preguntas": {
+"Questions": 1
+},
+"participación": {
+"Participation": 2
+},
+"experiencias": {
+"Experiences": 1
+},
+"clan": {
+"Clan": 2
+},
+"nombre del clan": {
+"Clan Name": 1
+},
+"descripción del clan": {
+"Clan Description": 1
+},
+"guardar clan": {
+"Save Clan": 1
+},
+"eliminar clan": {
+"Delete Clan": 2
+},
+"¿seguro que quieres eliminar este clan? se desvincularán los miembros del clan. esta acción no se puede deshacer": {
+"Are you sure you want to delete this Clan? Clan members will be unlinked. This action cannot be undone.": 1
+},
+"sí": {
+"Yes": 5
+},
+"no": {
+"No": 3
+},
+"cancelado": {
+"Cancelled": 18
+},
+"acción cancelada por el usuario": {
+"Action cancelled by the user.": 3
+},
+"eliminado": {
+"Deleted": 12
+},
+"el clan se ha eliminado correctamente": {
+"The Clan has been successfully deleted.": 1
+},
+"crear clan": {
+"Create Clan": 1
+},
+"miembros del clan": {
+"Clan Members": 1
+},
+"total miembros": {
+"Total Members": 1
+},
+"sincronizar clan": {
+"Synchronize Clan": 1
+},
+"solo se pueden añadir a este clan aquellos usuarios que hayan añadido esta aventura en su app mediante su game pin o su qr": {
+"Only users who have added this Adventure in their App using their Game PIN or QR can be added to this Clan.": 1
+},
+"añadir miembro": {
+"Add Member": 1
+},
+"utilice el asterisco (*) como comodín en los filtros. p.e.: *ete*": {
+"Use the asterisk (*) as a wildcard in filters. e.g.: *ete*.": 2,
+"Use the asterisk (*) as a wildcard in filters. E.g.: *ete*.": 1
+},
+"nuevo clan": {
+"New Clan": 2
+},
+"quitar miembro": {
+"Remove Member": 1
+},
+"listado de miembros del clan": {
+"List of Clan Members": 1
+},
+"clan actualizado": {
+"Clan Updated": 1
+},
+"clan #{{id}} actualizado correctamente": {
+"Clan #{{id}} updated successfully": 1
+},
+"datos del clan": {
+"Clan details": 1
+},
+"logo": {
+"Logo": 1
+},
+"refrescar listado": {
+"Refresh List": 1
+},
+"visualizar en el muro": {
+"Display on the wall": 1
+},
+"visible para": {
+"Visible to": 1
+},
+"cumplimente los datos concretos de la mecánica de este reto": {
+"Fill in the specific details of this Challenge's mechanics.": 3,
+"Fill in the specific details of the challenge's mechanics.": 1
+},
+"puntos si responde": {
+"Points if answered": 2
+},
+"puntos si no responde": {
+"Points if not answered": 2
+},
+"imagen en la cabecera (1200x640)": {
+"Header image (1200x640):": 3
+},
+"nueva imagen": {
+"New image": 14
+},
+"eliminar imagen": {
+"Delete image": 15
+},
+"subir imagen": {
+"Upload image": 14
+},
+"cambiar imagen": {
+"Change image": 11
+},
+"eliminar mecánica respuesta libre": {
+"Delete Open Response mechanics": 1
+},
+"traducciones": {
+"Translations": 8
+},
+"nueva traducción": {
+"New Translation": 6,
+"New translation": 4
+},
+"eliminar traducción": {
+"Delete translation": 16,
+"Delete Translation": 2
+},
+"enunciado de la pregunta": {
+"Question statement": 2
+},
+"nuevo reto": {
+"New challenge": 4,
+"New Challenge": 2
+},
+"¿eliminar la traducción: {{locale}}?": {
+"Delete translation: {{locale}}?": 5
+},
+"sí, eliminar": {
+"Yes, delete": 17,
+"Yes, remove": 1
+},
+"la traducción se ha eliminado correctamente": {
+"The translation has been deleted successfully.": 8
+},
+"se ha cancelado la eliminación de la traducción": {
+"Translation deletion has been cancelled.": 6,
+"The translation deletion has been cancelled.": 1
+},
+"solo hay una traducción. no se puede eliminar": {
+"There is only one translation. It cannot be deleted.": 8
+},
+"reto actualizado": {
+"Challenge Updated": 6
+},
+"reto #{{pruebaid}} actualizado correctamente": {
+"Challenge #{{pruebaid}} updated successfully": 6
+},
+"crear respuesta libre": {
+"Create Open Response": 1
+},
+"no hay ningún idioma definido para este reto. debe de crear un idioma y escribir al menos un enunciado de pregunta para este reto": {
+"No language is defined for this Challenge. You must create a language and enter at least one question statement for this Challenge.": 2
+},
+"reto respuesta libre #{{id}} creado correctamente": {
+"Open Response Challenge #{{id}} created successfully": 1
+},
+"eliminar respuesta libre": {
+"Delete Open Response": 1
+},
+"¿eliminar la respuesta libre #{{id}}?": {
+"Delete Open Response #{{id}}?": 1
+},
+"imagen actualizada": {
+"Image Updated": 9
+},
+"imagen actualizada correctamente": {
+"Image updated successfully.": 9
+},
+"nombre de archivo no válido": {
+"Invalid File Name": 10,
+"Invalid file name": 2
+},
+"imagen no guardada. el nombre del archivo solo puede contener letras y números sin espacios": {
+"Image NOT saved. The file name may only contain letters and numbers WITHOUT spaces.": 10
+},
+"imagen en el listado": {
+"List image": 4
+},
+"imagen en la cabecera": {
+"Header image": 3
+},
+"imagen del logo": {
+"Logo image": 1
+},
+"imagen creada": {
+"Image Created": 2
+},
+"imagen creada correctamente": {
+"Image created successfully.": 2
+},
+"nuevo": {
+"New": 1
+},
+"nuevo objeto": {
+"New item": 1,
+"New object": 1,
+"New Item": 2
+},
+"crear objeto": {
+"Create item": 1,
+"Create Item": 1
+},
+"cumplimente los datos básicos del objeto. una vez creado, podrás rellenar el resto de información concreta para este tipo de objeto": {
+"Fill in the basic details of the item. Once created, you can complete the rest of the specific information for this type of item.": 1
+},
+"debes seleccionar un reto relacionado con este objeto": {
+"You must select a Challenge related to this item": 1
+},
+"tipo de objeto": {
+"Type of Item": 1,
+"Type of item": 1
+},
+"traducciones del objeto": {
+"Item Translations": 1
+},
+"audio": {
+"Audio": 1
+},
+"nuevo audio": {
+"New Audio": 5,
+"New audio": 1
+},
+"subir audio": {
+"Upload audio": 1,
+"Upload Audio": 4
+},
+"descripción del audio": {
+"Audio description": 1
+},
+"vídeo": {
+"Video": 2
+},
+"nuevo vídeo": {
+"New video": 6,
+"New Video": 1
+},
+"subir vídeo": {
+"Upload video": 2,
+"Upload Video": 1
+},
+"imagen": {
+"Image": 2
+},
+"condiciones de obtención del objeto": {
+"Item Acquisition Conditions": 1
+},
+"si no se añade ninguna, el objeto se obtendrá siempre. si se pone una o más de una condición, se tendrá que cumplir almenos una de ellas": {
+"If no condition is added, the item will always be obtained. If one or more conditions are added, at least ONE of them must be met.": 1
+},
+"selecciona una condición para añadir": {
+"Select a condition to add:": 2,
+"Select a condition to add": 1
+},
+"valor de la condición, si aplica": {
+"Condition value, if applicable": 3
+},
+"añadir condición": {
+"Add condition": 3
+},
+"valor condición": {
+"Condition value": 3
+},
+"eliminar esta condición": {
+"Delete this condition": 3
+},
+"guardar condiciones": {
+"Save conditions": 3
+},
+"añadir tag": {
+"Add Tag": 1
+},
+"elegir tag": {
+"Choose Tag": 1
+},
+"nueva": {
+"New": 2
+},
+"cumplimente los datos básicos del objeto. una vez creado, podrá rellenar el resto de información concreta para este tipo de objeto, incluyendo los datos de la llamada": {
+"Fill in the basic details of the item. Once created, you can complete the rest of the specific information for this type of item, including the call details.": 1
+},
+"genera código único": {
+"Generate unique code": 1
+},
+"se asignará un código único cuando el participante consiga este objeto": {
+"A unique code will be assigned when the participant obtains this item": 1
+},
+"seleccione el tipo de recompensa": {
+"Select the type of reward": 1
+},
+"título del objeto": {
+"Item title": 1
+},
+"descripción del objeto": {
+"Item description": 1
+},
+"cumplimente los datos básicos de la llamada: nombre del autor o figura que llama, imagen que aparece como el llamante y audio que va a escuchar": {
+"Fill in the basic details of the call: Name of the author or figure making the call, image appearing as the caller, and audio the user will hear.": 1
+},
+"tipo de notificación": {
+"Notification type": 1
+},
+"guardar traducción": {
+"Save translation": 1
+},
+"nombre del personaje": {
+"Character name": 1
+},
+"imagen del personaje": {
+"Character image": 1
+},
+"audio del personaje": {
+"Character audio": 1
+},
+"objeto actualizado": {
+"Item Updated": 1
+},
+"objeto #{{recompensaid}} actualizado correctamente": {
+"Item #{{recompensaid}} updated successfully": 1
+},
+"no hay ningún idioma definido para este objeto. debe de crear un idioma y escribir al menos un enunciado de pregunta para este reto": {
+"No language is defined for this Item. You must create a language and enter at least one question statement for this challenge.": 1
+},
+"objeto #{{id}} creado correctamente": {
+"Item #{{id}} created successfully": 1
+},
+"¿eliminar el objeto #{{recompensaid}}?": {
+"Delete item #{{recompensaID}}?": 2
+},
+"el objeto se ha eliminado correctamente": {
+"The item has been deleted successfully.": 3
+},
+"se ha cancelado la eliminación del objeto": {
+"The item deletion has been cancelled.": 1,
+"Item deletion has been cancelled.": 1
+},
+"eliminar condición": {
+"Delete Condition": 3
+},
+"¿eliminar la condición: {{descripcion}}?": {
+"Delete condition: {{descripcion}}?": 1,
+"Delete the condition: {{descripcion}}?": 2
+},
+"se ha cancelado la eliminación de la condición": {
+"The condition deletion has been cancelled.": 1,
+"Condition deletion has been cancelled.": 2
+},
+"guardado": {
+"Saved": 3
+},
+"las condiciones de obtención se han guardado correctamente": {
+"Acquisition conditions have been saved successfully.": 1
+},
+"siempre": {
+"Always": 1
+},
+"si ha acertado": {
+"If player has answered correctly": 1
+},
+"si no ha acertado": {
+"If player has answered incorrectly": 1
+},
+"si el #id de la respuesta es": {
+"If the answer #id is": 1
+},
+"si puntos obtenidos son =": {
+"If the points obtained are =": 1
+},
+"si puntos obtenidos son <": {
+"If the points obtained are <": 1
+},
+"si puntos obtenidos son <=": {
+"If the points obtained are <=": 1
+},
+"si puntos obtenidos son >": {
+"If the points obtained are >": 1
+},
+"si puntos obtenidos son >=": {
+"If the points obtained are >=": 1
+},
+"si tiempo que ha transcurrido >= (en segundos)": {
+"If the time that has elapsed >= (in seconds)": 1
+},
+"si tiempo transcurrido <= (en segundos)": {
+"If the time that has elapsed <= (in seconds)": 1
+},
+"nunca": {
+"Never": 1
+},
+"dar hasta un máximo de \"n\" (especificar la cantidad)": {
+"Give up to a maximum of \"n\" (specify the amount)": 1
+},
+"objetos digitales de la aventura": {
+"Adventure Digital Objects": 1
+},
+"objetos que se entregarán al jugador al finalizar la aventura completa, cuando se cumplan las condiciones de obtención": {
+"Objects that will be awarded to the player upon completing the full Adventure, when the obtaining conditions are met.": 1
+},
+"¿seguro que quieres eliminar este objeto?": {
+"Are you sure you want to delete this object?": 1,
+"Are you sure you want to delete this item?": 1
+},
+"objeto asociado directamente a la aventura": {
+"Object associated directly with the Adventure": 1
+},
+"objeto de aventura": {
+"Adventure Object": 1
+},
+"condiciones de obtención a nivel de aventura": {
+"Adventure-Level Obtaining Conditions": 1
+},
+"puedes combinar condiciones con lógica and (todas deben cumplirse dentro del mismo grupo) y or (basta con que se cumpla un grupo entero). si no se añade ninguna, el objeto se entregará siempre al finalizar la aventura": {
+"You can combine conditions with AND logic (all must be met within the same group) and OR logic (at least one whole group must be met). If no condition is added, the object will be awarded whenever the Adventure is completed.": 1
+},
+"grupo": {
+"Group": 4
+},
+"todas estas condiciones deben cumplirse (and)": {
+"all these conditions must be met (AND)": 4
+},
+"aún no has añadido condiciones a este grupo. añade al menos una usando el formulario de arriba": {
+"You haven't added any conditions to this group yet. Add at least one using the form above.": 4
+},
+"eliminar grupo": {
+"Remove group": 4
+},
+"se eliminará este grupo y todas sus condiciones": {
+"This group and all its conditions will be removed:": 1
+},
+"se eliminará este grupo vacío": {
+"This empty group will be removed.": 1
+},
+"o bien": {
+"OR": 4
+},
+"añadir nuevo grupo or": {
+"Add new OR group": 4
+},
+"selecciona condición": {
+"Select condition": 3
+},
+"editando": {
+"Editing": 3
+},
+"añadir": {
+"Add": 4
+},
+"editar": {
+"Edit": 6
+},
+"valor": {
+"Value": 3
+},
+"condiciones de obtención guardadas correctamente": {
+"Obtaining conditions saved successfully": 1
+},
+"para una llave, la imagen es prácticamente obligatoria: se muestra a lo grande en la vista de bloqueo del player. se recomienda stock ilimitado (sin cantidad máxima)": {
+"For a Key, the image is practically mandatory: it is displayed prominently in the Player's lock view. Unlimited stock is recommended (no max quantity).": 1
+},
+"desbloqueo de clan": {
+"Clan unlock": 1
+},
+"al abrir la misión o el reto con esta llave, los miembros del clan del poseedor también tendrán acceso (solo aplica en aventuras por equipos)": {
+"When the Mission or Challenge is opened with this key, the members of the holder's Clan will also gain access (only applies in Team Adventures)": 1
+},
+"llave": {
+"Key": 4
+},
+"datos del objeto": {
+"Item details": 2
+},
+"tipo de objeto y a qué está vinculado": {
+"Item type and what it is linked to.": 1
+},
+"etiquetas": {
+"Tags": 2
+},
+"seleccione la misión": {
+"Select the Mission": 1
+},
+"seleccione el reto": {
+"Select the Challenge": 1
+},
+"biblioteca de medios": {
+"Media Library": 1
+},
+"raiz": {
+"Root": 1
+},
+"seleccionar archivos": {
+"Select files": 1
+},
+"o arrastra archivos aqui": {
+"or drag & drop files here": 1
+},
+"no hay archivos en esta carpeta": {
+"No files in this folder.": 1
+},
+"propiedades": {
+"Properties": 2
+},
+"dimensiones": {
+"Dimensions": 1
+},
+"renombrar": {
+"Rename": 1
+},
+"archivo renombrado correctamente": {
+"File renamed successfully.": 1
+},
+"el nombre solo puede contener letras, numeros, guiones, puntos y guiones bajos, sin espacios": {
+"Name may only contain letters, numbers, hyphens, dots and underscores, NO spaces.": 1
+},
+"eliminar archivo": {
+"Delete file": 1
+},
+"¿seguro que quieres eliminar este archivo?": {
+"Are you sure you want to delete this file?": 1
+},
+"archivo eliminado correctamente": {
+"File deleted successfully.": 1
+},
+"no se ha podido eliminar el archivo": {
+"The file could not be deleted.": 1
+},
+"no se ha subido «{{name}}». el nombre solo puede contener letras, números, guiones, puntos y guiones bajos, sin espacios. renómbralo en tu equipo y vuelve a subirlo": {
+"“{{name}}” was not uploaded. The name may only contain letters, numbers, hyphens, dots and underscores, NO spaces. Rename it on your computer and upload it again.": 1
+},
+"archivo subido correctamente": {
+"File uploaded successfully.": 1
+},
+"volver a la raiz": {
+"Back to root": 1
+},
+"lista": {
+"List": 1
+},
+"espacio total": {
+"Total size": 1
+},
+"si, eliminar": {
+"Yes, delete": 1
+},
+"seleccionar imagen desde media library": {
+"Select image from Media Library": 1
+},
+"no hay imagenes en esta carpeta": {
+"No images in this folder.": 1
+},
+"seleccionar video desde media library": {
+"Select video from Media Library": 1
+},
+"no hay videos en esta carpeta. sube uno en formato mp4, webm, mov u ogg": {
+"No videos in this folder. Upload one in MP4, WEBM, MOV or OGG format.": 1
+},
+"media library": {
+"Media Library": 1
+},
+"mostrar correcto! o incorrecto! en la pantalla de feedback": {
+"Show Correct! or Incorrect! on the feedback screen.": 2
+},
+"mayúsculas/minúsculas no importan": {
+"Case sensitivity does NOT matter": 1
+},
+"eliminar mecánica respuesta exacta": {
+"Delete Exact Answer mechanics": 1
+},
+"palabra o frase exacta": {
+"Exact word or phrase": 1
+},
+"mostrar la respuesta correcta si se falla": {
+"Show the correct answer if failed": 2
+},
+"núm. reintentos": {
+"Number of retries": 1
+},
+"puntos si falla": {
+"Points if incorrect": 2,
+"Points if wrong": 1
+},
+"puntos si acierta": {
+"Points if correct": 3
+},
+"enunciado": {
+"Statement": 1
+},
+"reto #{{id}} actualizado correctamente": {
+"Challenge #{{id}} updated successfully": 1
+},
+"crear respuesta exacta": {
+"Create Exact Answer": 1
+},
+"no hay ningún idioma definido para esta respuesta exacta. debe de crear un idioma y escribir al menos un enunciado de pregunta para este reto": {
+"No language is defined for this Exact Answer. You must create a language and enter at least one question statement for this Challenge.": 1
+},
+"reto respuesta exacta": {
+"Exact Answer Challenge": 2
+},
+"reto respuesta exacta #{{id}} creado correctamente": {
+"Exact Answer Challenge #{{id}} created successfully": 1
+},
+"reto respuesta exacta #{{id}} eliminada correctamente": {
+"Exact Answer Challenge #{{id}} deleted successfully": 1
+},
+"tramos de puntuación por intentos": {
+"Scoring Tiers by Attempt": 1
+},
+"porcentaje de bonus a aplicar sobre la puntuación correcta según el número de intento. si se agotan todos los intentos sin acertar se aplica la puntuación si falla": {
+"Bonus percentage applied to the correct score based on attempt number. If all attempts are exhausted without a correct answer, the incorrect score is applied.": 1
+},
+"intento": {
+"Attempt": 1
+},
+"% bonus": {
+"% Bonus": 1
+},
+"añadir tramo": {
+"Add tier": 1
+},
+"audio descripción": {
+"Audio description:": 2,
+"Audio description": 3
+},
+"cambiar audio": {
+"Change Audio": 5,
+"Change audio": 1
+},
+"eliminar audio": {
+"Delete Audio": 5,
+"Delete audio": 1
+},
+"vídeo descripción": {
+"Video description:": 1
+},
+"cambiar vídeo": {
+"Change Video": 1,
+"Change video": 4
+},
+"eliminar vídeo": {
+"Delete Video": 1,
+"Delete video": 4
+},
+"audio actualizada": {
+"Audio Updated": 1
+},
+"audio actualizada correctamente": {
+"Audio updated successfully.": 1
+},
+"audio no guardada. el nombre del archivo solo puede contener letras y números sin espacios": {
+"Audio NOT saved. The file name may only contain letters and numbers WITHOUT spaces.": 1
+},
+"vídeo actualizado": {
+"Video Updated": 1
+},
+"vídeo actualizado correctamente": {
+"Video updated successfully.": 1
+},
+"vídeo no guardado. el nombre del archivo solo puede contener letras y números sin espacios": {
+"Video NOT saved. The file name may only contain letters and numbers WITHOUT spaces.": 3
+},
+"audio creado": {
+"Audio Created": 1
+},
+"audio creado correctamente": {
+"Audio created successfully.": 1
+},
+"audio actualizado": {
+"Audio Updated": 4
+},
+"audio actualizado correctamente": {
+"Audio updated successfully.": 4
+},
+"audio no guardado. el nombre del archivo solo puede contener letras y números sin espacios": {
+"Audio NOT saved. The file name may only contain letters and numbers WITHOUT spaces.": 4
+},
+"vídeo creado": {
+"Video Created": 2
+},
+"vídeo creado correctamente": {
+"Video created successfully.": 2
+},
+"cumplimente los datos concretos de la mecánica de este reto. los jugadores responderán con una sola palabra y las respuestas se visualizarán en una nube de palabras en la bitácora": {
+"Fill in the specific details of this Challenge's mechanics. Players will respond with a single word and the responses will be displayed as a word cloud in the logbook.": 1
+},
+"eliminar mecánica nube de palabras": {
+"Delete Word Cloud mechanics": 1
+},
+"crear nube de palabras": {
+"Create Word Cloud": 1
+},
+"reto nube de palabras #{{id}} creado correctamente": {
+"Word Cloud Challenge #{{id}} created successfully": 1
+},
+"eliminar nube de palabras": {
+"Delete Word Cloud": 1
+},
+"¿eliminar la nube de palabras #{{id}}?": {
+"Delete Word Cloud #{{id}}?": 1
+},
+"la nube de palabras se ha eliminado correctamente": {
+"The Word Cloud has been deleted successfully.": 1
+},
+"notificación": {
+"Notification": 2
+},
+"reto pregunta/respuesta": {
+"Question/Answer Challenge": 1
+},
+"reto trivial": {
+"Trivia Challenge": 1
+},
+"reto enigma": {
+"Riddle Challenge": 1
+},
+"reto compartir foto": {
+"Share Photo Challenge": 1
+},
+"reto encontrar objeto": {
+"Find Object Challenge": 1
+},
+"reto interactiva": {
+"Interactive Challenge": 1
+},
+"reto respuesta libre": {
+"Free Answer Challenge": 1
+},
+"reto llamada a la acción": {
+"Call to Action Challenge": 2
+},
+"reto pregunta/respuesta audio": {
+"Audio Question/Answer Challenge": 1
+},
+"reto pregunta/respuesta vídeo": {
+"Video Question/Answer Challenge": 1
+},
+"reto ruleta de la fortuna": {
+"Wheel of Fortune Challenge": 1
+},
+"reto nube de palabras": {
+"Word Cloud Challenge": 1
+},
+"game designers": {
+"Game Designers": 3
+},
+"tablero de juego": {
+"Gameboard": 1
+},
+"clanes": {
+"Clans": 1
+},
+"puntos de interés": {
+"Points of Interest": 1
+},
+"changelog": {
+"Changelog": 1
+},
+"dashboard": {
+"Dashboard": 1
+},
+"super admin tools": {
+"Super Admin Tools": 1
+},
+"panel de control": {
+"Control Panel": 1
+},
+"contratos y licencias": {
+"Contracts & Licenses": 1
+},
+"licencias de aventura": {
+"Adventure Licenses": 1
+},
+"auditoría": {
+"Audit": 1
+},
+"mails del sistema": {
+"System Mails": 1
+},
+"avisos": {
+"Notices": 1
+},
+"branderizaciones": {
+"Branded Apps": 1
+},
+"total aventuras": {
+"Total Adventures": 1
+},
+"privacidad": {
+"Privacy": 1
+},
+"empieza": {
+"Starts": 2
+},
+"acaba": {
+"Ends": 2
+},
+"jugable": {
+"Playable": 2
+},
+"jugadores": {
+"Players": 2
+},
+"creador": {
+"Creator": 1
+},
+"espacio ocupado en servidor. es posible que el jugador consuma esta cantidad de datos si juega a toda la dinámica propuesta": {
+"Server space occupied. The player may consume this amount of data if they play the entire proposed dynamic.": 1
+},
+"el usuario debe de tener un código para participar": {
+"The user must have a code to participate": 1
+},
+"cualquiera puede participar": {
+"Anyone can participate": 1
+},
+"fecha inicio": {
+"Start Date": 1
+},
+"fecha fin": {
+"End Date": 2
+},
+"su licencia no permite crear más aventuras": {
+"Your License does not allow creating more Adventures.": 1
+},
+"atención": {
+"Attention": 1
+},
+"asignar game designer": {
+"Assign Game Designer": 1
+},
+"copiar enlace": {
+"Copy link": 2
+},
+"¡enlace copiado!": {
+"Link copied!": 2
+},
+"acceso directo a la aventura": {
+"Direct access to the Adventure": 1
+},
+"descargar qr para imprimir": {
+"Download printable QR": 1
+},
+"cambia el creador de la aventura: el game designer que la edita y diseña": {
+"Changes the Adventure's creator: the Game Designer who edits and designs it": 1
+},
+"asignar propietario": {
+"Assign Owner": 1
+},
+"cambia el propietario de la aventura: el game master que paga los tokens y al que se aplican las políticas de consumo": {
+"Changes the Adventure's owner: the Game Master who pays the tokens and to whom the consumption policies apply": 1
+},
+"propietario": {
+"Owner": 1
+},
+"selecciona el nuevo propietario (game master)": {
+"Select the new Owner (Game Master)": 1
+},
+"propietario actualizado": {
+"Owner updated": 1
+},
+"la aventura ha cambiado de propietario. a partir de ahora los tokens se descontarán de su saldo": {
+"The Adventure has changed owner. From now on tokens will be deducted from their balance.": 1
+},
+"no se ha podido cambiar el propietario": {
+"Could not change the owner": 1
+},
+"eliminar aventura": {
+"Delete Adventure": 2
+},
+"¿seguro que quieres eliminar esta aventura?": {
+"Are you sure you want to delete this Adventure?": 1
+},
+"¡eliminado!": {
+"Deleted!": 1
+},
+"la aventura se ha eliminado correctamente": {
+"The Adventure has been deleted successfully.": 1
+},
+"se ha cancelado la eliminación de la aventura": {
+"Adventure deletion has been cancelled.": 1
+},
+"última jugada": {
+"Last played": 1
+},
+"última actualización": {
+"Last updated": 1,
+"Last Update": 3,
+"Last update:": 1
+},
+"fecha de creación": {
+"Creation date": 1
+},
+"ascendente": {
+"Ascending": 1
+},
+"descendente": {
+"Descending": 1
+},
+"licencia caducada": {
+"License expired": 1
+},
+"tipo": {
+"Type": 3
+},
+"compra": {
+"Bought": 1
+},
+"caducó": {
+"Expired": 1
+},
+"sin caducidad": {
+"No expiry": 1
+},
+"sin licencia asignada": {
+"No license assigned": 1
+},
+"limpiar búsqueda": {
+"Clear search": 1
+},
+"resumen de tu cuenta": {
+"Your account overview": 1
+},
+"mis aventuras": {
+"My Adventures": 1
+},
+"aventuras creadas por ti": {
+"Adventures created by you": 1
+},
+"saldo de tokens": {
+"Token Balance": 1
+},
+"tokens disponibles para usar": {
+"Tokens available to use": 1
+},
+"licencias disponibles": {
+"Available Licenses": 1,
+"available licenses": 1
+},
+"licencias sin asignar a aventura": {
+"Licenses not assigned to any Adventure": 1
+},
+"licencias de game designer disponibles": {
+"Available Game Designer licenses": 1
+},
+"comprar licencias": {
+"Buy Licenses": 1
+},
+"comprar licencia gd": {
+"Buy GD License": 1
+},
+"cargando tus aventuras": {
+"Loading your Adventures...": 1
+},
+"importar": {
+"Import": 2
+},
+"exportar (copia en zip)": {
+"Export (ZIP copy)": 1
+},
+"exportando la aventura": {
+"Exporting the Adventure": 1
+},
+"preparando el zip con todo su contenido y sus archivos. puede tardar un poco si la aventura tiene muchos vídeos": {
+"Preparing the ZIP with all its content and files. It may take a while if the Adventure has many videos.": 1
+},
+"aventura exportada": {
+"Adventure exported": 1
+},
+"se está descargando el zip ({{mb}} mb, {{archivos}} archivos). si no empieza solo, pulsa aquí. el enlace funciona durante 7 días": {
+"The ZIP is downloading ({{mb}} MB, {{archivos}} files). If it does not start, click here. The link works for 7 days.": 1
+},
+"no se ha podido exportar": {
+"The Adventure could not be exported": 1
+},
+"inténtalo de nuevo en unos minutos. si sigue fallando, escríbenos": {
+"Try again in a few minutes. If it keeps failing, write to us.": 1
+},
+"importar aventura": {
+"Import Adventure": 1
+},
+"crea una aventura nueva a partir del zip que genera «exportar»": {
+"Create a new Adventure from the ZIP generated by «Export»": 1
+},
+"subir el zip": {
+"Upload the ZIP": 1
+},
+"revisar y elegir licencia": {
+"Review and choose license": 1
+},
+"hecho": {
+"Done": 1
+},
+"arrastra aquí el zip de la aventura o haz clic para elegirlo": {
+"Drop the Adventure ZIP here or click to choose it": 1
+},
+"archivo .zip generado con «exportar» · máx. 2 gb": {
+".zip file generated with «Export» · max. 2 GB": 1
+},
+"subiendo": {
+"Uploading…": 2
+},
+"comprobando el contenido del zip": {
+"Checking the ZIP contents…": 1
+},
+"(aventura sin título)": {
+"(Untitled Adventure)": 1
+},
+"exportada el": {
+"Exported on": 1
+},
+"idiomas": {
+"Languages": 1
+},
+"misiones": {
+"Missions": 4
+},
+"retos": {
+"Challenges": 6
+},
+"elige la licencia para la aventura nueva": {
+"Choose the license for the new Adventure": 1
+},
+"no tienes ninguna licencia libre. compra una en la tienda para poder importar": {
+"You have no free license. Buy one in the Store to be able to import.": 1
+},
+"sin límite de espacio": {
+"no storage limit": 1
+},
+"los archivos no caben": {
+"The files do not fit": 1
+},
+"la aventura se crea en borrador, con un gamepin nuevo y sin datos de partida (players, puntuaciones ni fotos). revísala y publícala cuando esté lista": {
+"The Adventure is created as a draft, with a new GamePIN and no game data (Players, scores or photos). Review it and publish it when it is ready.": 1
+},
+"elegir otro archivo": {
+"Choose another file": 1
+},
+"aventura importada. la encontrarás en el listado como borrador": {
+"Adventure imported. You will find it in the list as a draft.": 1
+},
+"{{n}} referencia(s) del paquete no se han podido enlazar y se han quitado": {
+"{{n}} reference(s) in the package could not be linked and have been removed:": 1
+},
+"abrir la aventura": {
+"Open the Adventure": 1
+},
+"no se ha podido importar el archivo. inténtalo de nuevo": {
+"The file could not be imported. Try again.": 1
+},
+"el archivo no es un zip válido": {
+"The file is not a valid ZIP.": 1
+},
+"este zip no es una aventura exportada desde adventuriq": {
+"This ZIP is not an Adventure exported from AdventuriQ.": 1
+},
+"este zip se exportó con una versión más nueva de adventuriq": {
+"This ZIP was exported with a newer version of AdventuriQ.": 1
+},
+"el archivo es demasiado grande (máx. 2 gb)": {
+"The file is too large (max. 2 GB).": 1
+},
+"el zip contiene archivos que no se admiten": {
+"The ZIP contains files that are not allowed.": 1
+},
+"algún archivo del zip está dañado o incompleto. vuelve a exportar la aventura": {
+"Some file in the ZIP is damaged or incomplete. Export the Adventure again.": 1
+},
+"la subida ha caducado. vuelve a subir el archivo": {
+"The upload has expired. Upload the file again.": 1
+},
+"esa licencia ya no está disponible. elige otra": {
+"That license is no longer available. Choose another one.": 1
+},
+"los archivos de la aventura no caben en el espacio de esa licencia": {
+"The Adventure files do not fit in that license's storage.": 1
+},
+"ha fallado la importación y no se ha creado nada. inténtalo de nuevo": {
+"The import failed and nothing was created. Try again.": 1
+},
+"se ha interrumpido la subida. inténtalo de nuevo": {
+"The upload was interrupted. Try again.": 1
+},
+"ir a la tienda": {
+"Go to the Store": 3
+},
+"comprada en": {
+"Purchased on": 2
+},
+"caduca en": {
+"Expires on": 1
+},
+"licencia comprada en": {
+"License Purchased on": 1
+},
+"licencia game designer": {
+"Game Designer License": 1
+},
+"seleccionar licencia": {
+"Select license": 1
+},
+"selecciona una licencia de game designer": {
+"Select a Game Designer license": 1
+},
+"seleccione una licencia válida": {
+"Select a valid license.": 1
+},
+"lic. id": {
+"Lic. Id": 1
+},
+"individual": {
+"Individual": 2
+},
+"on demand professional": {
+"On Demand Professional": 1
+},
+"on demand premium": {
+"On Demand Premium": 1
+},
+"anual basic": {
+"Annual Basic": 1
+},
+"anual professional": {
+"Annual Professional": 1
+},
+"anual premium": {
+"Annual Premium": 1
+},
+"anual edu": {
+"Annual EDU": 1
+},
+"enterprise": {
+"Enterprise": 1
+},
+"on demand demo": {
+"On Demand DEMO": 1
+},
+"aventura (modo individual)": {
+"Adventure (individual mode)": 1
+},
+"aventura (equipo)": {
+"Adventure (team)": 1
+},
+"aventura anual (modo individual)": {
+"Annual Adventure (individual mode)": 1
+},
+"aventura anual (equipo)": {
+"Annual Adventure (team)": 1
+},
+"game designer mensual": {
+"Monthly Game Designer": 1
+},
+"game designer anual": {
+"Annual Game Designer": 1
+},
+"parking aventura (mensual)": {
+"Adventure Parking (Monthly)": 1
+},
+"parking aventura (anual)": {
+"Adventure Parking (Annual)": 1
+},
+"despublica la aventura para poder asignarle un parking": {
+"Unpublish the Adventure to be able to assign a Parking to it.": 1
+},
+"aventura aparcada": {
+"Parked Adventure.": 1
+},
+"se conservan sus archivos, el progreso de los players y sus fotos, pero no se puede publicar. para volver a jugarla, asígnale una licencia de aventura": {
+"Its files, the Players' progress and their photos are kept, but it cannot be published. To play it again, assign an Adventure license to it.": 1
+},
+"parking vigente hasta el": {
+"Parking valid until": 1
+},
+"no se ha asignado el parking": {
+"The Parking has not been assigned": 1
+},
+"la aventura está publicada. despublícala primero para poder aparcarla con un parking": {
+"The Adventure is published. Unpublish it first to park it with a Parking.": 1
+},
+"ese parking ya ha caducado. elige otro": {
+"That Parking has already expired. Choose another one.": 1
+},
+"esta aventura se borrará el {{fecha}}": {
+"This Adventure will be deleted on {{fecha}}.": 1
+},
+"no tiene licencia de aventura ni parking. dentro de {{dias}} días borraremos sus archivos (con una copia en zip que podrás descargar desde tu perfil). asígnale una licencia o un parking para conservarla": {
+"It has no Adventure license or Parking. In {{dias}} days we will delete its files (with a ZIP copy you can download from your Profile). Assign it a license or a Parking to keep it.": 1
+},
+"la aventura tiene una licencia vigente que ya está en uso. podrás aparcarla con un parking cuando esa licencia caduque": {
+"The Adventure has a valid license that is already in use. You can park it with a Parking once that license expires.": 1
+},
+"historial de cambios": {
+"Changelog": 1
+},
+"versión": {
+"Version": 2
+},
+"nueva funcionalidad": {
+"New feature": 1
+},
+"corrección": {
+"Bug fix": 1
+},
+"mejora": {
+"Improvement": 1
+},
+"volver": {
+"Back": 2
+},
+"no hay cambios registrados": {
+"No changes recorded": 1
+},
+"eliminar notificación": {
+"Delete notification": 1
+},
+"¿eliminar esta notificación?": {
+"Delete this notification?": 1
+},
+"notificación eliminada correctamente": {
+"Notification deleted successfully": 1
+},
+"no se ha podido eliminar la notificación": {
+"Could not delete the notification:": 1
+},
+"eliminado!": {
+"Deleted!": 1
+},
+"nueva llamada": {
+"New call": 1
+},
+"llamada actualizada": {
+"Call Updated": 1
+},
+"llamada #{{id}} actualizada correctamente": {
+"Call #{{id}} updated successfully": 1
+},
+"crear notificación": {
+"Create Notification": 1
+},
+"no hay ningún idioma definido para esta llamada. debe de crear un idioma y completar los campos de la llamada": {
+"No language is defined for this Call. You must create a language and complete the call fields.": 1
+},
+"notificación #{{id}} creada correctamente": {
+"Notification #{{id}} created successfully": 1
+},
+"notificaciones": {
+"Notifications": 1
+},
+"notificaciones (llamadas) que recibirá el jugador al completar esta misión": {
+"Notifications (calls) the player will receive when completing this mission.": 1
+},
+"nueva notificación": {
+"New Notification": 1
+},
+"¿eliminar la notificación #{{notificacionid}}?": {
+"Delete notification #{{notificacionID}}?": 1
+},
+"se ha cancelado la eliminación": {
+"Deletion has been cancelled.": 1
+},
+"número de giros": {
+"Number of spins": 1
+},
+"cuántas veces puede girar el jugador la ruleta en este reto": {
+"How many times the player can spin the wheel in this challenge": 1
+},
+"porciones de la ruleta": {
+"Wheel Slices": 1
+},
+"añadir porción": {
+"Add slice": 1
+},
+"tipo de acción": {
+"Action type": 1
+},
+"puntos": {
+"Points": 1
+},
+"objeto digital": {
+"Digital object": 1
+},
+"usa valores negativos para restar puntos": {
+"Use negative values to subtract points": 1
+},
+"selecciona una recompensa creada en este reto": {
+"Select a reward created in this challenge": 1
+},
+"-- seleccionar recompensa --": {
+"-- Select reward --": 1
+},
+"peso": {
+"Weight": 1
+},
+"texto de la porción": {
+"Slice text": 1
+},
+"texto visible en la ruleta": {
+"Text visible on the wheel": 1
+},
+"porción actualizada": {
+"Slice updated": 1
+},
+"la porción se ha actualizado correctamente": {
+"The slice has been updated successfully": 1
+},
+"guardar configuración": {
+"Save configuration": 1
+},
+"guarda primero la configuración de la ruleta antes de añadir porciones": {
+"Save the wheel configuration first before adding slices": 1
+},
+"clic para cambiar el icono": {
+"Click to change the icon": 1
+},
+"nuevo idioma": {
+"New language": 1
+},
+"eliminar idioma": {
+"Remove language": 1
+},
+"entrega unica de objetos": {
+"Unique object delivery": 1
+},
+"activado - cada objeto se entrega una sola vez": {
+"Enabled - each object is delivered only once": 1
+},
+"desactivado - un objeto puede entregarse varias veces": {
+"Disabled - an object can be delivered multiple times": 1
+},
+"si esta activado, cuando una porcion entregue un objeto que el jugador ya tiene, no se entregara de nuevo": {
+"If enabled, when a slice delivers an object the player already has, it wont be delivered again": 1
+},
+"seleccionar objeto": {
+"Select object": 1
+},
+"cambiar objeto": {
+"Change object": 1
+},
+"buscar": {
+"Search": 1
+},
+"objetos encontrados": {
+"objects found": 1
+},
+"no hay objetos creados en esta aventura": {
+"No objects created in this adventure": 2
+},
+"quitar": {
+"Remove": 3
+},
+"ese idioma ya existe": {
+"That language already exists": 6
+},
+"ese idioma ya existe en esta porción": {
+"That language already exists in this slice": 1
+},
+"sincronizar clasificación": {
+"Synchronize Ranking": 1
+},
+"solo players": {
+"Players Only": 1
+},
+"han añadido la aventura": {
+"Have added the Adventure": 2
+},
+"no han jugado aún": {
+"Have not played yet": 1
+},
+"total jugadores": {
+"Total players:": 1
+},
+"raze del jugador": {
+"Player Raze": 1
+},
+"¿seguro que quiere eliminar los estados de juego y objetos de este usuario: #{{user_id}}? (no se podrá deshacer esta acción)": {
+"Are you sure you want to delete the game states and items for this user: #{{user_id}}? (This action cannot be undone).": 1
+},
+"estados de juego y objetos eliminados correctamente": {
+"Game states and items deleted successfully.": 1
+},
+"se ha cancelado la acción": {
+"Action has been cancelled.": 1,
+"The action has been cancelled.": 1,
+"Action cancelled.": 1
+},
+"ver": {
+"View": 1
+},
+"pos": {
+"Pos": 1
+},
+"fecha ult. jugada": {
+"Last Played Date": 1
+},
+"pruebas realizadas": {
+"Challenges Completed": 1
+},
+"ver objetos obtenidos": {
+"View obtained objects": 1
+},
+"puntos prueba": {
+"Challenge Points": 1
+},
+"puntos tiempo": {
+"Time Points": 1
+},
+"total puntos": {
+"Total Points": 1
+},
+"total tiempo": {
+"Total Time": 1
+},
+"equipo id": {
+"Team ID": 1
+},
+"equipo": {
+"Team": 2
+},
+"acepta com. comerciales": {
+"Marketing consent": 1
+},
+"fecha aceptación t&c": {
+"T&C accepted on": 1
+},
+"cambiar la aceptación de comunicaciones comerciales": {
+"Change marketing communications consent": 1
+},
+"restablecer consentimiento": {
+"Reset consent": 1
+},
+"se borrará el registro de aceptación de este jugador (términos y condiciones y comunicaciones comerciales). la próxima vez que entre en la aventura se le volverán a pedir": {
+"This player's acceptance record (Terms and Conditions and marketing communications) will be deleted. They will be asked again next time they enter the Adventure.": 1
+},
+"consentimiento restablecido": {
+"Consent reset": 1
+},
+"el jugador vuelve al estado inicial: se le pedirán los términos y condiciones la próxima vez que entre": {
+"The player is back to the initial state: they will be asked for the Terms and Conditions next time they enter.": 1
+},
+"sin consentimiento registrado": {
+"No consent on record": 1
+},
+"este jugador todavía no ha aceptado los términos y condiciones de la aventura, así que no hay nada que modificar": {
+"This player has not accepted the Adventure's Terms and Conditions yet, so there is nothing to change.": 1
+},
+"no se ha podido completar la operación. inténtalo de nuevo": {
+"The operation could not be completed. Please try again.": 1
+},
+"restablecer": {
+"Reset": 1
+},
+"reto de realidad aumentada web (webar): el jugador apunta con la cámara a una imagen marcador y aparece un objeto 3d con opciones de respuesta debajo": {
+"Web augmented reality (WebAR) challenge: the player points the camera at a marker image and a 3D object appears with answer options below it.": 1
+},
+"escena 3d / realidad aumentada": {
+"3D Scene / Augmented Reality": 1
+},
+"modelo 3d": {
+"3D Model": 1
+},
+"aún no se ha subido ningún modelo 3d": {
+"No 3D model uploaded yet.": 1
+},
+"subir modelo (.glb/.gltf)": {
+"Upload model (.glb/.gltf)": 1
+},
+"target de reconocimiento": {
+"Recognition target": 1
+},
+"aún no hay target .mind. sube la imagen marcador para generarlo automáticamente": {
+"No .mind target yet. Upload the marker image to generate it automatically.": 1
+},
+"subir target (.mind)": {
+"Upload target (.mind)": 1
+},
+"subir .mind manualmente": {
+"Upload .mind manually": 1
+},
+"target generado automáticamente": {
+"Target generated automatically": 1
+},
+"generando target de reconocimiento": {
+"Generating recognition target…": 1
+},
+"no se pudo subir el archivo. revisa tu conexión e inténtalo de nuevo": {
+"The file could not be uploaded. Check your connection and try again.": 1
+},
+"¿quitar este archivo?": {
+"Remove this file?": 1
+},
+"se desvinculará del reto (podrás subir otro). al quitar el marcador también se quita su target .mind": {
+"It will be unlinked from the challenge (you can upload another). Removing the marker also removes its .mind target.": 1
+},
+"ajuste vertical del objeto. usa valores pequeños (0.05, 0.1, -0.1). 1 unidad ≈ el tamaño del marcador, así que 1, 2 o 3 lo sacan de cuadro. positivo = arriba, negativo = abajo": {
+"Vertical offset of the object. Use small values (0.05, 0.1, -0.1). 1 unit ≈ the marker size, so 1, 2 or 3 push it off-screen. Positive = up, negative = down.": 1
+},
+"no se pudo generar el target": {
+"Could not generate the target": 1
+},
+"no se pudo compilar el .mind en el navegador. puedes intentarlo con otra imagen marcador o subir un .mind ya compilado manualmente": {
+"The .mind could not be compiled in the browser. Try another marker image or upload an already-compiled .mind manually.": 1
+},
+"el .mind es el archivo de reconocimiento de imagen de mindar. se genera automáticamente en tu navegador al subir la imagen marcador; si prefieres, puedes subir directamente un .mind ya compilado": {
+"The .mind is MindAR's image-recognition file. It is generated automatically in your browser when you upload the marker image; if you prefer, you can upload an already-compiled .mind directly.": 1
+},
+"al subir el marcador se genera automáticamente el target .mind. usa imágenes con mucho detalle y contraste (las lisas o brillantes se reconocen peor)": {
+"Uploading the marker automatically generates the .mind target. Use images with lots of detail and contrast (flat or glossy ones track worse).": 1
+},
+"imagen marcador": {
+"Marker image": 1
+},
+"subir marcador": {
+"Upload marker": 1
+},
+"escala del modelo": {
+"Model scale": 1
+},
+"valor seguro por defecto: 0.01. súbelo o bájalo para ajustar el tamaño del objeto sobre el marcador": {
+"Safe default: 0.01. Increase or decrease it to adjust the object size over the marker.": 1
+},
+"ajuste vertical (y)": {
+"Vertical offset (Y)": 1
+},
+"girar automáticamente": {
+"Auto-rotate": 1
+},
+"animación por defecto": {
+"Default animation": 1
+},
+"clip a reproducir (si no hay pregunta)": {
+"Clip to play (when there is no question)": 1
+},
+"mecánica": {
+"Mechanic": 1,
+"Mechanics": 1
+},
+"con pregunta (opciones bajo el objeto)": {
+"With question (options under the object)": 1
+},
+"solo mostrar el objeto (sin pregunta)": {
+"Only show the object (no question)": 1
+},
+"enunciado (ej: ¿qué animal es?)": {
+"Prompt (e.g. Which animal is it?)": 1
+},
+"animación": {
+"Animation": 1
+},
+"clip gltf al elegir esta respuesta": {
+"glTF clip when this answer is chosen": 1
+},
+"añadir respuesta": {
+"Add answer": 2
+},
+"añadir idioma": {
+"Add Language": 3
+},
+"debes guardar el reto con sus nuevas respuestas antes de añadir un nuevo idioma": {
+"You must save the challenge with its new answers before adding a new language.": 1
+},
+"correcta": {
+"Correct": 2
+},
+"respuesta": {
+"Answer": 2
+},
+"respuestas": {
+"Answers": 1,
+"answers": 1,
+"Answers:": 1
+},
+"subir": {
+"Upload": 1
+},
+"el nombre del fichero no es válido. usa solo letras, números, guiones y puntos": {
+"The file name is not valid. Use only letters, numbers, hyphens and dots.": 1
+},
+"la respuesta se ha eliminado correctamente": {
+"The answer was deleted successfully.": 1
+},
+"eliminar reto ar": {
+"Delete AR challenge": 2
+},
+"¿seguro que quieres eliminar la mecánica de realidad aumentada de este reto?": {
+"Are you sure you want to delete the Augmented Reality mechanic from this challenge?": 1
+},
+"el reto ar se ha eliminado correctamente": {
+"The AR challenge was deleted successfully.": 1
+},
+"selecciona misiones": {
+"Select Missions": 1
+},
+"selecciona retos": {
+"Select Challenges": 1
+},
+"titulo": {
+"Title": 1
+},
+"borrador": {
+"Draft": 4
+},
+"selecciona respuestas": {
+"Select Answers": 1
+},
+"selecciona una llave digital": {
+"Select a Digital Key": 3
+},
+"puntos si hace check-in": {
+"Points if check-in is completed": 1
+},
+"puntos si se comparte": {
+"Points if shared": 2
+},
+"puntos si se comenta": {
+"Points if commented": 2
+},
+"valor no válido: debe de ser un número decimal": {
+"Invalid value: must be a decimal number": 4
+},
+"título del reto": {
+"Challenge Title": 3
+},
+"descripción del reto": {
+"Challenge Description": 1
+},
+"eliminar mecánica": {
+"Delete mechanics": 1
+},
+"frase que leerá el jugador cuando desbloquee el reto": {
+"Phrase the player will read when unlocking the Challenge:": 1
+},
+"imagen de cabecera": {
+"Header image": 1
+},
+"crear llamada a la acción": {
+"Create Call to Action": 1
+},
+"no hay ningún idioma definido para este reto. debe de crear un idioma y escribir un texto para este reto": {
+"No language is defined for this Challenge. You must create a language and enter text for this Challenge.": 1
+},
+"reto #{{id}} creado correctamente": {
+"Challenge #{{id}} created successfully": 1
+},
+"eliminar reto": {
+"Delete Challenge": 3
+},
+"¿eliminar reto #{{id}}?": {
+"Delete Challenge #{{id}}?": 1
+},
+"el reto se ha eliminado correctamente": {
+"The Challenge has been deleted successfully.": 3
+},
+"eliminación cancelada": {
+"Deletion cancelled.": 2
+},
+"listado game designers": {
+"Game Designers List": 1
+},
+"editar este usuario": {
+"Edit this User": 1
+},
+"game designer": {
+"Game Designer": 2
+},
+"actividad registrada": {
+"Activity Registered": 1
+},
+"exportar a excel": {
+"Export to Excel": 1
+},
+"métricas de esta aventura": {
+"Metrics for this Adventure": 1
+},
+"misiones en la aventura": {
+"Missions in the Adventure": 1
+},
+"retos en esta aventura": {
+"Challenges in this Adventure": 1
+},
+"jugadores participando": {
+"Participating Players": 1
+},
+"exportar a csv": {
+"Export to CSV": 1
+},
+"han jugado": {
+"Played": 1
+},
+"% participación": {
+"% Participation": 1
+},
+"participación en este reto": {
+"Participation in this Challenge": 1
+},
+"detalles de la mecánica": {
+"Mechanics Details": 1
+},
+"detalle de los estados de juego": {
+"Game States Details": 1
+},
+"fecha ini": {
+"Start Date": 1
+},
+"acción": {
+"Action": 1
+},
+"puntuación": {
+"Score": 1,
+"Scoring": 1
+},
+"análisis de juego de la aventura": {
+"Adventure Game Analysis": 1
+},
+"puntuación base": {
+"Base Score": 1
+},
+"hashtags": {
+"Hashtags": 1
+},
+"estadísticas de respuestas": {
+"Answer Statistics": 1
+},
+"estadísticas por misión": {
+"Mission Statistics": 1
+},
+"finalización": {
+"Completion": 1
+},
+"han finalizado": {
+"Completed": 1
+},
+"de": {
+"of": 1
+},
+"participantes": {
+"participants": 1
+},
+"retos completados": {
+"Challenge Completion": 1,
+"Challenges completed": 1
+},
+"tiempo promedio": {
+"Average Time": 1
+},
+"puntuación promedio": {
+"Average Score": 1
+},
+"desbloqueada": {
+"Unlocked": 1
+},
+"jugadores que la desbloquearon": {
+"Players who unlocked it": 1
+},
+"desglose por condición de finalización": {
+"Breakdown by End Condition": 1
+},
+"resumen del trivial": {
+"Trivial Summary": 1
+},
+"tasa de acierto global": {
+"Overall success rate": 1
+},
+"media de aciertos de": {
+"Avg. correct answers out of": 1
+},
+"pregunta más difícil": {
+"Hardest question": 1
+},
+"pregunta más fácil": {
+"Easiest question": 1
+},
+"acierto": {
+"correct": 1
+},
+"galería de fotos y videos": {
+"Photo and Video Gallery": 1
+},
+"cargando galería": {
+"Loading gallery...": 1
+},
+"aún no se han compartido fotos ni videos en este reto": {
+"No photos or videos have been shared in this challenge yet": 1
+},
+"¿estás seguro de que quieres eliminar esta imagen? esta acción no se puede deshacer": {
+"Are you sure you want to delete this image? This action cannot be undone.": 1
+},
+"estadísticas de votaciones": {
+"Voting Statistics": 1
+},
+"media de estrellas": {
+"Average stars": 1
+},
+"votos recibidos": {
+"Votes received": 1
+},
+"motivo": {
+"Reason": 1
+},
+"tipo de voto": {
+"Vote type": 1
+},
+"enlaces publicados en rrss": {
+"Links published on social media": 1
+},
+"jugador": {
+"Player": 1
+},
+"enlace": {
+"Link": 1
+},
+"marcar como verificado": {
+"Mark as verified": 1
+},
+"rechazar": {
+"Reject": 1
+},
+"pendiente de revisión": {
+"Pending review": 1
+},
+"verificado (auto)": {
+"Verified (auto)": 1
+},
+"verificado": {
+"Verified": 1
+},
+"rechazado": {
+"Rejected": 1
+},
+"sin enlace": {
+"No link": 1
+},
+"cargando los datos de la partida": {
+"Loading game data...": 1
+},
+"¿seguro que quieres eliminar esta traducción?": {
+"Are you sure you want to delete this translation?:": 1
+},
+"debes de guardar el reto con sus nuevas respuestas antes de poder añadir un nuevo idioma": {
+"You must save the Challenge with its new answers before adding a new Language.": 1,
+"You must save the Challenge with its new answers before adding a new language.": 1
+},
+"si": {
+"Yes": 1
+},
+"vincular": {
+"Link": 1
+},
+"desvincular": {
+"Unlink": 1
+},
+"aviso": {
+"Warning": 1
+},
+"eliminada": {
+"Deleted": 6
+},
+"límite de espacio alcanzado": {
+"Storage limit reached": 1
+},
+"se ha alcanzado el límite máximo de espacio para esta aventura. no se pueden subir más archivos. contacta con el administrador": {
+"The maximum storage limit for this Adventure has been reached. No more files can be uploaded. Contact the administrator.": 1
+},
+"la aventura sigue sin publicar porque no cumple estas condiciones": {
+"The Adventure is still unpublished because it does not meet these conditions:": 1
+},
+"no tiene ninguna licencia asignada": {
+"It has no License assigned.": 1
+},
+"su licencia ha caducado": {
+"Its License has expired.": 1
+},
+"su propietario no tiene tokens disponibles": {
+"Its owner has no Tokens available.": 1
+},
+"ocupa más espacio del que permite su licencia": {
+"It uses more storage than its License allows.": 1
+},
+"no se puede publicar la aventura porque no cumple los requisitos": {
+"The Adventure cannot be published because it does not meet the requirements.": 2
+},
+"no se ha podido publicar la aventura": {
+"The Adventure could not be published": 1
+},
+"estado actualizado": {
+"Status updated": 1
+},
+"la aventura «{{titulo}}» está ahora en estado {{estado}}": {
+"The Adventure \"{{titulo}}\" is now {{estado}}.": 1
+},
+"la aventura está ahora en estado {{estado}}. también se han guardado el resto de cambios del formulario": {
+"The Adventure is now {{estado}}. The rest of the form changes have been saved too.": 1
+},
+"no se ha podido cambiar el estado de la aventura. inténtalo de nuevo": {
+"The Adventure status could not be changed. Please try again.": 1
+},
+"elige un idioma": {
+"Choose a language": 1
+},
+"busca o selecciona uno de los idiomas disponibles": {
+"Search or select one of the available languages.": 1
+},
+"cualquier idioma": {
+"Any language": 1
+},
+"esta aventura ya ocupa {{usado}} mb de los {{limite}} mb de su licencia. borra archivos que no uses o amplía el espacio con un booster": {
+"This Adventure already uses {{usado}} MB of the {{limite}} MB of its license. Delete files you do not use or extend the storage with a Booster.": 1
+},
+"está aparcada con un parking: asígnale una licencia de aventura para poder publicarla": {
+"It is parked with a Parking: assign an Adventure license to it to be able to publish it.": 1
+},
+"no tienes permiso sobre esta aventura. solo la gestionan un administrador, su game master propietario o el game designer asignado como creador": {
+"You do not have permission on this Adventure. It can only be managed by an Administrator, its owner Game Master or the Game Designer assigned as creator.": 1
+},
+"no tienes permiso para ver o modificar los datos de este usuario": {
+"You do not have permission to view or change this user's data.": 1
+},
+"el usuario super admin solo lo puede modificar él mismo": {
+"The Super Admin user can only be changed by the Super Admin.": 1
+},
+"no tienes permiso para abrir esa pantalla": {
+"You do not have permission to open that screen.": 1
+},
+"modo experto": {
+"Expert mode": 1
+},
+"apagado: ves solo lo esencial para crear y publicar una aventura. encendido: ves todas las opciones": {
+"Off: you only see what you need to create and publish an Adventure. On: you see every option.": 1
+},
+"no se ha podido guardar el modo. inténtalo de nuevo": {
+"The mode could not be saved. Please try again.": 1
+},
+"avanzado": {
+"Advanced": 1
+},
+"estás en modo básico. hay opciones avanzadas ocultas": {
+"You are in basic mode. Some advanced options are hidden.": 1
+},
+"activar modo experto": {
+"Turn on expert mode": 1
+},
+"revisa las fechas": {
+"Check the dates": 2
+},
+"la fecha y hora de fin tienen que ser posteriores a las de inicio": {
+"The end date and time must be later than the start date and time.": 1
+},
+"¿publicar la aventura?": {
+"Publish the Adventure?": 1
+},
+"al publicar empieza a contar tu licencia: {{dias}} días. no se puede deshacer": {
+"When you publish, your licence starts running: {{dias}} days. This cannot be undone.": 1
+},
+"antes de publicar, revisa esto": {
+"Before publishing, check this:": 1
+},
+"la aventura ya ha terminado: los players no podrán jugarla. cambia la fecha de fin": {
+"The Adventure has already ended: Players will not be able to play it. Change the end date.": 1
+},
+"la aventura aún no ha empezado: los players no podrán jugarla hasta la fecha de inicio": {
+"The Adventure has not started yet: Players will not be able to play it until the start date.": 1
+},
+"la aventura no tiene ninguna misión": {
+"The Adventure has no Missions.": 1
+},
+"{{n}} misión(es) sin retos": {
+"{{n}} Mission(s) without Challenges": 1
+},
+"{{n}} reto(s) con el texto de ejemplo («lorem ipsum») o sin preguntas": {
+"{{n}} Challenge(s) with the sample text («Lorem ipsum») or without questions": 1
+},
+"{{n}} misión(es) con la descripción de ejemplo («lorem ipsum»)": {
+"{{n}} Mission(s) with the sample description («Lorem ipsum»)": 1
+},
+"{{n}} reto(s) sin misión: los players no los verán": {
+"{{n}} Challenge(s) without a Mission: Players will not see them": 1
+},
+"y {{n}} más": {
+"and {{n}} more": 1
+},
+"publicar": {
+"Publish": 1
+},
+"falta contenido": {
+"Missing content": 1
+},
+"este reto aún tiene el texto de ejemplo. ábrelo y escribe su contenido": {
+"This Challenge still has the sample text. Open it and write its content.": 1
+},
+"este reto todavía tiene el texto de ejemplo («lorem ipsum»). los players lo verían tal cual": {
+"This Challenge still has the sample text («Lorem ipsum»). Players would see it as it is.": 1
+},
+"estas preguntas encadenadas todavía no tienen ninguna pregunta": {
+"These Chained Questions do not have any question yet.": 1
+},
+"escribir el contenido": {
+"Write the content": 1
+},
+"la descripción de este reto todavía es el texto de ejemplo («lorem ipsum»). los players la verían tal cual": {
+"This Challenge's description is still the sample text («Lorem ipsum»). Players would see it as it is.": 1
+},
+"reto creado y añadido a la misión": {
+"Challenge created and added to the Mission": 1
+},
+"ahora tiene un texto de ejemplo («lorem ipsum»). escribe su contenido para que los players vean la pregunta de verdad": {
+"It now has a sample text («Lorem ipsum»). Write its content so Players see the real question.": 1
+},
+"escribir el contenido ahora": {
+"Write the content now": 1
+},
+"crear otro reto": {
+"Create another Challenge": 1
+},
+"volver a la misión": {
+"Back to the Mission": 1
+},
+"no se ha podido crear el reto. inténtalo de nuevo": {
+"The Challenge could not be created. Please try again.": 1
+},
+"el reto se ha creado, pero no se ha podido añadir a la misión. añádelo con «enlazar reto»": {
+"The Challenge was created, but it could not be added to the Mission. Add it with «Link Challenge».": 1
+},
+"reto creado": {
+"Challenge created": 1,
+"Challenge Created": 3
+},
+"tienes cambios sin guardar": {
+"You have unsaved changes": 1
+},
+"si sales ahora, se perderán los cambios de": {
+"If you leave now, you will lose the changes in:": 1
+},
+"salir sin guardar": {
+"Leave without saving": 1
+},
+"seguir editando": {
+"Keep editing": 1
+},
+"datos de la aventura": {
+"Adventure details": 1
+},
+"mapa": {
+"Map": 6
+},
+"modo de juego": {
+"Game Mode": 3
+},
+"datos de la misión": {
+"Mission details": 1
+},
+"retos de la misión (orden y relaciones)": {
+"Mission Challenges (order and links)": 1
+},
+"datos del reto": {
+"Challenge details": 2
+},
+"localización": {
+"Location": 2
+},
+"contenido del reto": {
+"Challenge content": 1
+},
+"¡bienvenido a adventuriq!": {
+"Welcome to AdventuriQ!": 1
+},
+"todavía no tienes ninguna aventura. crear la primera es fácil": {
+"You don't have any Adventure yet. Creating the first one is easy:": 1
+},
+"crea tu aventura": {
+"Create your Adventure": 1
+},
+"ponle un título, elige las fechas y la licencia": {
+"Give it a title, choose the dates and the licence.": 1
+},
+"añade misiones y retos": {
+"Add Missions and Challenges": 1
+},
+"las misiones agrupan los retos que jugarán los players: preguntas, fotos, retos con gps": {
+"Missions group the Challenges Players will play: questions, photos, GPS challenges…": 1
+},
+"pruébala y publícala": {
+"Test it and publish it": 1
+},
+"juégala como un player con tu cuenta y, cuando esté lista, publícala": {
+"Play it as a Player with your account and, when it is ready, publish it.": 1
+},
+"ver el manual": {
+"Open the Manual": 1
+},
+"siguientes pasos": {
+"Next steps": 1
+},
+"lo que falta para que tu aventura esté lista para jugar": {
+"What is still missing before your Adventure is ready to play.": 1
+},
+"crea al menos una misión": {
+"Create at least one Mission": 1
+},
+"aún no hay ninguna misión": {
+"There are no Missions yet.": 1
+},
+"misiones: {{n}}": {
+"Missions: {{n}}": 1
+},
+"nueva misión": {
+"New Mission": 3
+},
+"añade retos a cada misión": {
+"Add Challenges to each Mission": 1
+},
+"aún no hay ningún reto": {
+"There are no Challenges yet.": 1
+},
+"misiones sin retos: {{n}}": {
+"Missions without Challenges: {{n}}": 1
+},
+"retos sin misión: {{n}} (los players no los verán)": {
+"Challenges without a Mission: {{n}} (Players will not see them).": 1
+},
+"retos: {{n}}": {
+"Challenges: {{n}}": 1
+},
+"ver misiones": {
+"See Missions": 1
+},
+"escribe el contenido de los retos": {
+"Write the content of the Challenges": 1
+},
+"retos con el texto de ejemplo («lorem ipsum») o sin preguntas: {{n}}": {
+"Challenges with the sample text («Lorem ipsum») or without questions: {{n}}": 1
+},
+"ver retos": {
+"See Challenges": 1
+},
+"ir a las fechas": {
+"Go to the dates": 1
+},
+"pruébala como un player": {
+"Test it as a Player": 2
+},
+"ábrela en la app con tu cuenta: tú puedes jugarla aunque esté en borrador": {
+"Open it in the App with your account: you can play it even while it is a Draft.": 1
+},
+"probar como player": {
+"Test as Player": 2
+},
+"publica la aventura": {
+"Publish the Adventure": 1
+},
+"en «datos generales», cambia el estado a «publicada»": {
+"In «General data», change the Status to «Published».": 1
+},
+"ir al estado": {
+"Go to the Status": 1
+},
+"abre la aventura en la app con tu cuenta (también en borrador)": {
+"Opens the Adventure in the App with your account (also while in Draft)": 1
+},
+"borrar mis jugadas": {
+"Delete my plays": 1
+},
+"borrar mis objetos": {
+"Delete my Items": 1
+},
+"más elementos": {
+"More elements": 1
+},
+"título y descripción": {
+"Title and description": 2
+},
+"todavía no tienes ninguna aventura asignada": {
+"You don't have any Adventure assigned yet": 1
+},
+"como game designer, es tu game master quien crea las aventuras y te las asigna. cuando lo haga, aparecerán aquí": {
+"As a Game Designer, your Game Master creates the Adventures and assigns them to you. When they do, they will appear here.": 1
+},
+"primeros pasos con tu aventura": {
+"First steps with your Adventure:": 1
+},
+"ábrela y mira «siguientes pasos»": {
+"Open it and look at «Next steps»": 1
+},
+"arriba de la ficha verás lo que le falta a la aventura y un botón para cada paso": {
+"At the top of the page you will see what the Adventure is missing and a button for each step.": 1
+},
+"crea sus misiones y retos": {
+"Create its Missions and Challenges": 1
+},
+"las misiones agrupan los retos que jugarán los players. escribe el contenido de cada reto": {
+"Missions group the Challenges Players will play. Write the content of each Challenge.": 1
+},
+"con el botón «probar como player» la juegas con tu cuenta, aunque esté en borrador": {
+"With the «Test as Player» button you play it with your account, even while it is a Draft.": 1
+},
+"ya me la han asignado: actualizar": {
+"It has been assigned: refresh": 1
+},
+"los retos se reparten por turnos entre las misiones: ya quedan dentro de ellas, listos para escribir su contenido": {
+"Challenges are shared out in turns among the Missions: they are already inside them, ready for you to write their content.": 1
+},
+"elige la licencia de tu aventura": {
+"Choose the licence for your Adventure": 1
+},
+"continuar": {
+"Continue": 3
+},
+"para": {
+"For": 1
+},
+"misión creada": {
+"Mission created": 1
+},
+"la misión «{{titulo}}» se ha creado": {
+"The Mission «{{titulo}}» has been created.": 1
+},
+"el reto «{{titulo}}» se ha creado": {
+"The Challenge «{{titulo}}» has been created.": 1
+},
+"el objeto «{{titulo}}» se ha creado": {
+"The Item «{{titulo}}» has been created.": 1
+},
+"la pregunta se ha creado, pero no se ha podido añadir a las preguntas encadenadas. inténtalo de nuevo": {
+"The question was created, but it could not be added to the Linked Questions. Please try again.": 1
+},
+"escribe un código por línea. cada código genera su propio qr para imprimir": {
+"Write one code per line. Each code generates its own QR to print.": 2
+},
+"eliminar usuario": {
+"Delete User": 2
+},
+"¿seguro que quieres eliminar este usuario? esta acción no se puede deshacer": {
+"Are you sure you want to delete this user? This action cannot be undone.": 2,
+"Are you sure you want to delete this User? This action cannot be undone.": 1
+},
+"tag eliminado de la aventura": {
+"Tag removed from the Adventure.": 1
+},
+"el usuario se ha eliminado correctamente": {
+"The user has been deleted successfully.": 3
+},
+"se ha cancelado la eliminación del usuario": {
+"User deletion has been cancelled.": 3
+},
+"no hay resultados": {
+"No results": 2
+},
+"crear tag": {
+"Create Tag": 1
+},
+"nuevo tag": {
+"New Tag": 1
+},
+"lista de tags": {
+"Tag List": 1
+},
+"total tags": {
+"Total Tags": 1
+},
+"tag id": {
+"Tag Id": 1
+},
+"locale": {
+"Locale": 1
+},
+"tag": {
+"Tag": 1
+},
+"creado": {
+"Created": 1
+},
+"tag creado correctamente": {
+"Tag created successfully.": 1
+},
+"el tag no se ha creado": {
+"Tag was not created": 1
+},
+"¿quieres desvincular el tag: {{tag}} del objeto?": {
+"Do you want to unlink the tag: {{tag}} from the item?": 1
+},
+"sí, desvincular": {
+"Yes, unlink": 1
+},
+"desvinculado": {
+"Unlinked": 1
+},
+"tag desvinculado correctamente": {
+"Tag unlinked successfully.": 1
+},
+"el tag no se ha desvinculado": {
+"The tag was not unlinked": 1
+},
+"se ha cancelado la desvinculación del tag": {
+"Tag unlinking has been cancelled.": 1
+},
+"vinculado": {
+"Linked": 1
+},
+"tag vinculado correctamente": {
+"Tag linked successfully.": 1
+},
+"el tag no se ha vinculado": {
+"The tag was not linked": 1
+},
+"listado de tags": {
+"Tag List": 1
+},
+"eliminar este tag": {
+"Delete this Tag": 1
+},
+"elige una tag": {
+"Choose a Tag": 1
+},
+"debes seleccionar una aventura relacionada con este poi": {
+"You must select a related Adventure for this POI": 1
+},
+"punto de interés": {
+"Point of Interest": 2
+},
+"nuevo poi": {
+"New POI:": 1,
+"New POI": 1
+},
+"cumplimente los datos básicos de la poi. una vez creada, podrá rellenar el resto de información concreta para este tipo de poi": {
+"Fill in the basic details of the POI. Once created, you can complete the rest of the specific information for this type of POI.": 1
+},
+"ver aventura": {
+"View Adventure": 2
+},
+"traducciones del detalle del poi": {
+"POI Detail Translations": 1
+},
+"descripcion": {
+"Description": 1
+},
+"escriba una descripci&oacute;n del poi": {
+"Enter a description for the POI": 1
+},
+"guardar cabecera del poi": {
+"Save POI header": 1
+},
+"eliminar poi": {
+"Delete POI": 1
+},
+"crear poi": {
+"Create POI": 1
+},
+"falta seleccionar una aventura y completar los campos obligatorios": {
+"You must select an Adventure and complete the required fields": 1
+},
+"poi actualizado": {
+"POI Updated": 1
+},
+"poi #{{id}} actualizado correctamente": {
+"POI #{{id}} updated successfully": 1
+},
+"no hay ningún idioma definido para este poi. debe de crear un idioma y escribir un título para este reto": {
+"No language is defined for this POI. You must create a language and provide a Title for this Challenge.": 1
+},
+"poi creado": {
+"POI Created": 1
+},
+"poi #{{id}} creado correctamente": {
+"POI #{{id}} created successfully": 1
+},
+"¿seguro que quieres eliminar este poi? esta acción no se puede deshacer": {
+"Are you sure you want to delete this POI? This action cannot be undone.": 1
+},
+"el poi se ha eliminado correctamente": {
+"The POI has been deleted successfully.": 1
+},
+"se ha cancelado la eliminación del poi": {
+"The POI deletion has been cancelled.": 1
+},
+"datos del poi": {
+"POI details": 1
+},
+"imágenes": {
+"Images": 3
+},
+"seleccionar localización": {
+"Select Location": 1
+},
+"tipo loc": {
+"Loc. Type": 1
+},
+"contenido": {
+"Content": 3
+},
+"reto subir foto": {
+"Upload Photo Challenge": 1
+},
+"cumplimente los datos concretos de la mecánica de esta prueba": {
+"Fill in the specific details of this challenge's mechanics.": 1
+},
+"puntos si hace la foto": {
+"Points if the photo is taken": 1
+},
+"reto subir foto actualizado": {
+"Upload Photo Challenge updated": 1
+},
+"reto subir foto #{{id}} creado correctamente": {
+"Upload Photo Challenge #{{id}} created successfully": 1
+},
+"compartir en redes sociales": {
+"Share on Social Media": 1
+},
+"al completar el reto, el jugador podrá publicar su foto en sus redes sociales con un texto pre-rellenado": {
+"When completing the challenge, the player can publish their photo on their social networks with a pre-filled text.": 1
+},
+"enlace obligatorio": {
+"Link required": 1
+},
+"el jugador debe pegar el enlace de su publicación para poder continuar (útil por ejemplo para sorteos o validación del staff)": {
+"The player must paste the link of their post in order to continue (useful e.g. for raffles or staff validation).": 1
+},
+"texto del post": {
+"Post text": 1
+},
+"ej: ¡estoy participando en la aventura! #miaventura #sorteo": {
+"E.g.: I'm playing this adventure! #MyAdventure #Raffle": 1
+},
+"¡estoy participando en la aventura! #adventuriq #sorteo": {
+"I'm playing this Adventure! #AdventuriQ #Raffle": 1
+},
+"incluye aquí los hashtags. este texto se copia al portapapeles del jugador y se adjunta al compartir (instagram y facebook no aceptan texto pre-rellenado: el jugador deberá pegarlo)": {
+"Include the hashtags here. This text is copied to the player's clipboard and attached when sharing (Instagram and Facebook do not accept pre-filled text: the player will need to paste it).": 1
+},
+"traducción": {
+"Translation": 1
+},
+"debes de crear almenos una traducción para que el reto funcione": {
+"You must create at least one translation for the Challenge to work.": 1,
+"You must create at least one translation for the challenge to work.": 1
+},
+"es multirespuesta: se deben de marcar todas las respuesta correctas para considerar que ha acertado": {
+"Multiple response: all correct answers must be selected to be considered correct.": 1
+},
+"mostrar las respuestas en orden aleatorio": {
+"Show answers in random order.": 1
+},
+"puntuar cada respuesta de manera independiente": {
+"Score each answer independently": 1
+},
+"opciones de la mecánica pregunta/respuesta": {
+"Options for Question/Answer mechanics": 1
+},
+"debes de crear al menos una traducción para que el reto funcione": {
+"You must create at least one translation for the Challenge to work.": 1
+},
+"enunciado pregunta": {
+"Question statement": 1
+},
+"eliminar esta respuesta": {
+"Delete this answer": 1
+},
+"eliminar mecánica pregunta / respuesta": {
+"Delete Question / Answer mechanics": 1
+},
+"es correcta": {
+"Is correct": 1
+},
+"nueva prueba": {
+"New challenge": 1
+},
+"¿eliminar la traducción: {{locale}}? id: {{prtraduccion_id}}": {
+"Delete translation: {{locale}}? id: {{prtraduccion_id}}": 1
+},
+"crear pregunta / respuesta": {
+"Create Question / Answer": 1
+},
+"no hay ningún idioma definido para esta pregunta/respuesta. debe de crear un idioma y escribir al menos un enunciado de pregunta para este reto": {
+"No language is defined for this Question/Answer. You must create a language and enter at least one question statement for this Challenge.": 1
+},
+"reto pregunta / respuesta": {
+"Question / Answer Challenge": 1
+},
+"reto pregunta / respuesta #{{id}} creado correctamente": {
+"Question / Answer Challenge #{{id}} created successfully": 1
+},
+"¿eliminar la respuesta: {{descripcion}}?": {
+"Delete answer: {{descripcion}}?": 1
+},
+"variante del reto pregunta/respuesta donde en lugar de una imagen de cabecera se reproduce un audio. se pueden subir audios en diferentes idiomas": {
+"A variant of the Question/Answer challenge where instead of a header image, an audio file is played. Audio files can be uploaded in different languages.": 1
+},
+"audio de la pregunta": {
+"Question Audio": 1
+},
+"sin audio": {
+"No audio": 1
+},
+"video de la pregunta": {
+"Question Video": 1
+},
+"subir video": {
+"Upload Video": 1
+},
+"cambiar video": {
+"Change Video": 1
+},
+"eliminar video": {
+"Delete Video": 1
+},
+"sin video": {
+"No video": 1
+},
+"video actualizado": {
+"Video Updated": 1
+},
+"video actualizado correctamente": {
+"Video updated successfully.": 1
+},
+"video no guardado. el nombre del archivo solo puede contener letras y números sin espacios": {
+"Video NOT saved. The file name may only contain letters and numbers WITHOUT spaces.": 1
+},
+"selección de licencia": {
+"License Selection": 1
+},
+"elige una de tus licencias disponibles. doble clic para elegirla directamente": {
+"Choose one of your available licenses. Double-click to pick it directly.": 1
+},
+"buscar por tipo o fecha": {
+"Search by type or date...": 1
+},
+"no hay licencias disponibles que coincidan": {
+"No available licenses match.": 1
+},
+"ordenar": {
+"Sort": 1
+},
+"más recientes primero": {
+"Newest first": 1
+},
+"más antiguas primero": {
+"Oldest first": 1
+},
+"por tipo": {
+"By type": 1
+},
+"mostrar más": {
+"Show more": 1
+},
+"seleccionar mapa": {
+"Select Map": 1
+},
+"tipo mapa": {
+"Map Type": 1
+},
+"preguntas a mostrar": {
+"Questions to display": 1
+},
+"el valor debe de ser un número entero": {
+"The value must be an integer.": 1
+},
+"si el valor es 0, se incluirán todas las preguntas enlazadas": {
+"If the value is 0, ALL linked questions will be included.": 1
+},
+"orden de las preguntas": {
+"Question order": 1
+},
+"mostrar ordenadas. si se desmarca, las preguntas saldrán a cada jugador en orden aleatorio": {
+"Display in order. If unchecked, questions will appear in RANDOM order for each player.": 1
+},
+"las preguntas saldrán en orden aleatorio si no se marca esta opción.)": {
+"Questions will appear in random order if this option is not checked.": 1
+},
+"porcentaje de puntos extra a sumar (solo si acierta) en función del tiempo que tarde": {
+"Percentage of extra points awarded (only if correct) based on response time": 1
+},
+"porcentaje del total de puntos a sumar si aciertan cada pregunta/respuesta según el tiempo que tarda el usuario en contestar. si responde rapidísimo se le dará el total del porcentaje de puntos aquí asignado": {
+"Percentage of total points awarded if the player answers correctly based on the time taken to respond. If they answer very quickly, they will receive the full percentage of points assigned here.": 1
+},
+"retos relacionados": {
+"Related Challenges": 1
+},
+"retos de tipo pregunta/respuesta relacionados con este": {
+"Question/Answer challenges related to this one.": 1
+},
+"guardar porcentaje": {
+"Save percentage": 2
+},
+"guardar relaciones y orden": {
+"Save relationships and order": 2
+},
+"enlazar pregunta/respuesta": {
+"Link Question/Answer": 1
+},
+"porcentaje de puntos a sumar (si acierta)": {
+"Percentage of points awarded (if correct)": 1
+},
+"itinerario id": {
+"Mission Id": 1
+},
+"pregunta encadenada #{{trivialid}} actualizada correctamente": {
+"Linked Question #{{trivialid}} updated successfully": 1
+},
+"propiedades actualizadas": {
+"Properties updated": 1
+},
+"se han actualizado el número de preguntas y orden correctamente": {
+"The number of questions and order have been updated successfully.": 1
+},
+"eliminar enlace": {
+"Remove link": 1
+},
+"¿eliminar el enlace con la pregunta/respuesta #{{pruebaid}}?": {
+"Remove the link with Question/Answer #{{pruebaID}}?": 1
+},
+"enlace eliminado": {
+"Link removed": 1
+},
+"se ha eliminado la relación correctamente": {
+"The relationship has been removed successfully.": 1
+},
+"porcentaje actualizado": {
+"Percentage updated": 1
+},
+"se ha actualizado el porcentaje correctamente": {
+"The percentage has been updated successfully.": 1
+},
+"editar reto": {
+"Edit Challenge": 3
+},
+"desvincular reto": {
+"Unlink Challenge": 2
+},
+"crear reto pregunta/respuesta": {
+"Create Question/Answer Challenge": 1
+},
+"crear reto pr": {
+"Create Q&A Challenge": 1
+},
+"el reto se ha creado y vinculado al trivial correctamente": {
+"The challenge has been created and linked to the trivial successfully.": 1
+},
+"crear aventura": {
+"Create Adventure": 6
+},
+"no hay ningún idioma definido para esta aventura. debe de crear un idioma y escribir un título para esta aventura": {
+"There is no language defined for this Adventure. You must create a language and enter a Title for this adventure.": 1
+},
+"no hay título para esta aventura. debe de escribir uno": {
+"There is no Title for this Adventure. You must enter one.": 1
+},
+"creado correctamente": {
+"created successfully.": 1
+},
+"eliminar todos los estados de juego": {
+"Delete ALL game states": 2
+},
+"¿ eliminar todos los estados de juego, premios y objetos de todos los jugadores para esta aventura? atención: esta acción no se puede deshacer": {
+"Delete ALL game states, rewards, and items for ALL players for this Adventure? WARNING: This action CANNOT be undone.": 1
+},
+"creando estructura, por favor espere": {
+"Creating structure, please wait": 1
+},
+"falta seleccionar un idioma por defecto y/o una licencia válida y/o establecer fechas": {
+"Missing: select a default language and/or a valid License and/or set Dates.": 2
+},
+"eliminar mis jugadas": {
+"Delete my plays": 1
+},
+"eliminar mis objetos": {
+"Delete my items": 1
+},
+"game board": {
+"Game Board": 1
+},
+"seleccione un estado de visibilidad de la aventura": {
+"Select a visibility status for the Adventure...": 1
+},
+"idioma por defecto": {
+"Default language": 1
+},
+"este campo es obligatorio": {
+"This field is required": 1
+},
+"zona horaria": {
+"Time Zone": 1
+},
+"qr de acceso directo desde la app": {
+"Direct access QR from the App": 1
+},
+"bloqueo por código de acceso": {
+"Lock access by code": 1
+},
+"el usuario debe de introducir uno de los códigos de más abajo o escanear el qr para participar": {
+"The user must enter one of the codes below or scan the QR to participate.": 1
+},
+"códigos de bloqueo de acceso": {
+"Access lock codes": 1
+},
+"escriba un código en cada línea": {
+"Enter one code per line": 3
+},
+"tokens de acceso por player": {
+"Access tokens per player": 1
+},
+"cada jugador necesita un token único para acceder a la aventura": {
+"Each player needs a unique token to access the Adventure.": 1
+},
+"generar tokens": {
+"Generate Tokens": 1
+},
+"¿cuántos tokens quieres generar?": {
+"How many tokens do you want to generate?": 1
+},
+"editar token": {
+"Edit Token": 1
+},
+"eliminar token": {
+"Delete Token": 1
+},
+"activo": {
+"Active": 2
+},
+"inactivo": {
+"Inactive": 1
+},
+"fecha creación": {
+"Created at": 1,
+"Creation Date": 3,
+"Created": 1
+},
+"fecha unión player": {
+"Player joined at": 1
+},
+"e-mail del player": {
+"Player e-mail": 1
+},
+"token ya canjeado por {{player}}: solo se puede activar o desactivar": {
+"Token already redeemed by {{player}}: it can only be activated or deactivated.": 1
+},
+"eliminar seleccionados": {
+"Delete selected": 1
+},
+"actualizar": {
+"Refresh": 1
+},
+"¿seguro que quieres eliminar el token": {
+"Are you sure you want to delete the token": 1
+},
+"tokens generados correctamente": {
+"Tokens generated successfully": 1
+},
+"no tienes tokens disponibles en tu cuenta. contacta con el administrador": {
+"You have no available tokens in your account. Please contact the administrator.": 1
+},
+"máx": {
+"max.": 1
+},
+"introduce un número válido mayor que 0": {
+"Enter a valid number greater than 0": 1
+},
+"la cantidad supera tus tokens disponibles": {
+"The amount exceeds your available tokens:": 1
+},
+"token actualizado correctamente": {
+"Token updated successfully": 1
+},
+"token(s) eliminado(s) correctamente": {
+"Token(s) deleted successfully": 1
+},
+"no hay tokens generados. pulsa el botón 'generar tokens' para crear tokens de acceso": {
+"No tokens generated. Press 'Generate Tokens' to create access tokens.": 1
+},
+"canal": {
+"Channel": 1
+},
+"enviar": {
+"Send": 1
+},
+"enviar token por email": {
+"Send token by email": 1
+},
+"introduce el email del comprador. el token quedará vinculado a ese correo (solo él podrá canjearlo) y recibirá un email con el enlace de juego. token": {
+"Enter the buyer's email. The token will be locked to that email (only they will be able to redeem it) and they will receive an email with the play link. Token:": 1
+},
+"introduce un email válido": {
+"Enter a valid email": 1
+},
+"token enviado a": {
+"Token sent to": 1
+},
+"el email no se pudo enviar, reintenta desde el botón de enviar": {
+"the email could not be sent, retry from the send button": 1
+},
+"exportar csv (libres)": {
+"Export CSV (free)": 1
+},
+"descarga los tokens libres con su url de juego, para subirlos a plataformas de venta que entregan códigos automáticamente": {
+"Download the free tokens with their play URL, to upload them to sales platforms that deliver codes automatically": 1
+},
+"no hay tokens libres (sin canjear y sin email asignado) que exportar": {
+"There are no free tokens (unredeemed and without an assigned email) to export.": 1
+},
+"tamaño imágenes qr": {
+"QR image size": 2,
+"QR image size:": 1
+},
+"asignación de misiones": {
+"Mission assignment": 1
+},
+"seleccione un tipo de asignación de misiones": {
+"Select a type of mission assignment": 1
+},
+"imagen listado": {
+"List image": 2
+},
+"imagen cabecera": {
+"Header image": 1
+},
+"logo del patrocinador (400x125)": {
+"Sponsor logo (400x125)": 1
+},
+"título de la aventura": {
+"Adventure Title": 1
+},
+"resumen de la aventura": {
+"Adventure Summary": 1
+},
+"información": {
+"Information": 1
+},
+"breve información visible desde el listado principal de aventuras": {
+"Brief information visible from the main Adventure list": 1
+},
+"escriba una descripción de la aventura, visible desde la pantalla de detalle de la aventura": {
+"Enter a description of the adventure, visible on the Adventure details screen": 1
+},
+"descripción extendida de la aventura": {
+"Extended Adventure Description": 1
+},
+"descripción extendida de la aventura, visible una vez ya has accedido y estás jugando a esta aventura": {
+"Extended Adventure description, visible once you have entered and are playing this Adventure": 1
+},
+"guardar aventura": {
+"Save Adventure": 1
+},
+"mapa o lugar geográfico principal para esta aventura": {
+"Map or primary geographical location for this Adventure": 1,
+"Map or primary geographic location for this Adventure": 1
+},
+"tipo de mapa": {
+"Map type": 3
+},
+"seleccione un tipo de mapa": {
+"Select a type of Map...": 3
+},
+"identificador": {
+"Identifier": 3
+},
+"titulo o identificador del mapa": {
+"Title or identifier of the map": 3
+},
+"imagen mapa": {
+"Image map": 1,
+"Map image": 1
+},
+"dirección": {
+"Address": 3
+},
+"dirección propuesta por google maps": {
+"Address suggested by Google Maps": 3
+},
+"latitud": {
+"Latitude": 3
+},
+"latitud p.e. -12.045734494996319": {
+"Latitude e.g. -12.045734494996319": 2,
+"Latitude e.g., -12.045734494996319": 1
+},
+"longitud": {
+"Longitude": 3
+},
+"longitud p.e. -77.0328358969584": {
+"Longitude e.g. -77.0328358969584": 2,
+"Longitude e.g., -77.0328358969584": 1
+},
+"altura": {
+"Altitude": 2
+},
+"altitud p.e. 0.0": {
+"Altitude e.g. 0.0": 2,
+"Altitude e.g., 0.0": 1
+},
+"centrar mapa": {
+"Center Map": 3
+},
+"sin mapa": {
+"No Map": 3
+},
+"si no se asigna ningún mapa, por defecto se generará uno a partir de los puntos geolocalizados de los retos. es necesario que todos los retos tengan una localización del tipo geolocalización o geolocalización + qr": {
+"If no Map is assigned, one will be generated by default from the geolocated points of the Challenges. It is necessary that all Challenges have a Location of the type Geolocation or Geolocation + QR.": 1
+},
+"crear mapa y vincular a la aventura": {
+"Create Map and Link to the Adventure": 2
+},
+"eliminar mapa": {
+"Delete Map": 3
+},
+"misiones para recorrer los retos de esta aventura": {
+"Missions to complete the Challenges of this Adventure": 1
+},
+"orden": {
+"Order": 3
+},
+"eliminar misión": {
+"Delete Mission": 3
+},
+"reto localizado": {
+"Localized Challenge": 1
+},
+"bloqueado por distancia a localización": {
+"Locked by distance to location": 2
+},
+"retos creados para esta aventura": {
+"Challenges created for this Adventure": 1
+},
+"debes de crear y asociar una localización a este reto": {
+"You must create and associate a Location to this Challenge": 1
+},
+"sin misión": {
+"No Mission": 1
+},
+"reto limitado por tiempo": {
+"Time-limited Challenge": 1
+},
+"reto de ejecución única": {
+"One-time Challenge": 2
+},
+"pois": {
+"POIs": 1
+},
+"puntos de interés creados para esta aventura": {
+"Points of interest created for this Adventure": 1
+},
+"debes de crear y asociar una localización a este poi": {
+"You must create and associate a Location to this POI": 1
+},
+"editar poi": {
+"Edit POI": 1
+},
+"seleccione cómo se va a jugar a esta aventura": {
+"Select how this Adventure will be played": 1
+},
+"modo en el que se jugará esta aventura: individual o en equipo": {
+"Mode in which this Adventure will be played: individual or team.": 1
+},
+"selecciona el modo de juego": {
+"Select the game mode": 1
+},
+"miembros": {
+"Members": 1
+},
+"no hay clanes creados": {
+"No Clans created.": 1
+},
+"guardar modo de juego": {
+"Save Game Mode": 1
+},
+"mensaje al acabar la aventura": {
+"Message upon Adventure completion": 2
+},
+"condiciones de finalización de la aventura": {
+"Adventure End Conditions": 1
+},
+"¿bajo qué condiciones finalizará esta aventura? si no se especifica ninguna, por defecto se aplica: si ha finalizado todas las misiones": {
+"Under what conditions will this Adventure end? If none are specified, the default applies: when all Missions have been completed.": 1
+},
+"seleccionar misiones": {
+"Select Missions": 2
+},
+"seleccionar retos": {
+"Select Challenges": 1
+},
+"introduce el número de segundos": {
+"Enter number of seconds...": 1
+},
+"introduce el número de puntos": {
+"Enter number of points...": 1
+},
+"introduce el número de misiones": {
+"Enter number of missions...": 1
+},
+"misiones seleccionadas": {
+"missions selected": 1
+},
+"retos seleccionados": {
+"challenges selected": 1
+},
+"seleccionar respuestas": {
+"Select Answers": 1
+},
+"respuestas seleccionadas": {
+"answers selected": 1
+},
+"no requiere valor": {
+"No value required": 1
+},
+"guardar cambio": {
+"Save change": 1
+},
+"editando condición": {
+"Editing condition": 1
+},
+"ha llegado al límite de creación de aventuras de su licencia": {
+"You have reached the limit for creating Adventures under your License.": 1
+},
+"dashboard live": {
+"Live Dashboard": 1
+},
+"licencia de aventura": {
+"Adventure License": 1
+},
+"asignar licencia": {
+"Assign license": 1
+},
+"generar estructura automáticamente": {
+"Generate structure automatically": 1
+},
+"se generará una estructura de misiones y retos con imágenes y mínimo contenido listo para ser reemplazado. las misiones se crearán sin mapa y los retos sin localización, a no ser que se marque la opción: usar mapas geolocalizados": {
+"A structure of Missions and Challenges will be generated with images and minimal content ready to be replaced. Missions will be created WITHOUT a map and Challenges WITHOUT a location, unless the option 'Use Geolocated Maps' is selected.": 1
+},
+"usar mapas geolocalizados. desactivado: las misiones se crean sin mapa y los retos sin localización (la app no mostrará el icono de mapa)": {
+"Use geolocated maps. Disabled: Missions are created WITHOUT a map and Challenges WITHOUT a location (the app will not show the Map icon).": 1
+},
+"núm. misiones (máx. 30)": {
+"No. of Missions (Max. 30)": 1
+},
+"núm. pregunta / respuesta (máx. 99)": {
+"No. of Q&A (Max. 99)": 1
+},
+"núm. llamada a la acción (máx. 99)": {
+"No. of Call to Action (Max. 99)": 1
+},
+"núm. subir foto (máx. 99)": {
+"No. of Upload Photo (Max. 99)": 1
+},
+"núm. respuesta libre (máx. 99)": {
+"No. of Free Response (Max. 99)": 1
+},
+"núm. preguntas encadenadas (máx. 99)": {
+"No. of Linked Questions (Max. 99)": 1
+},
+"núm. de preguntas en cada preguntas encadenadas (máx. 50)": {
+"No. of questions in each Linked Questions (Max. 50)": 1
+},
+"el valor introducido no es válido. corrígalo antes de crear o guardar": {
+"The entered value is not valid. Please correct it before creating or saving.": 1
+},
+"no han jugado": {
+"Have not played": 1
+},
+"sin ranking": {
+"No Ranking": 1
+},
+"con ranking": {
+"With Ranking": 1
+},
+"han iniciado aventura (tokens)": {
+"Have started the Adventure (Tokens)": 1
+},
+"han finalizado la aventura": {
+"Have finished the Adventure": 1
+},
+"visualizar puntos": {
+"View Points": 1
+},
+"si se desactiva, el/la jugador/a no verá feedback de puntos en la mecánica de ningún reto, ni tampoco los puntos obtenidos en la sección bitácora de la progressive web app (pwa)": {
+"If disabled, the player will not see point feedback in any Challenge's mechanics, nor the points obtained in the Log section of the Progressive Web App (PWA).": 1
+},
+"visualizar posición y ranking": {
+"View Position and Ranking": 1
+},
+"si se desactiva, el/la jugador/a no verá información sobre su posición ni la opción de ver la clasificación desde la sección bitácora de la progressive web app (pwa)": {
+"If disabled, the player will not see information about their position or the option to view the Leaderboard from the Log section of the Progressive Web App (PWA).": 1
+},
+"visualizar ranking diario": {
+"View Daily Ranking": 1
+},
+"si se activa, el/la jugador/a podrá ver su clasificación con respecto a lo jugado en ese día en concreto, desde la sección bitácora de la progressive web app (pwa)": {
+"If enabled, the player can see their Ranking for that specific day in the Log section of the Progressive Web App (PWA).": 1
+},
+"visualizar baúl": {
+"View Chest": 1
+},
+"si se desactiva, el/la jugador/a no verá el baúl en la sección bitácora de la progressive web app (pwa). no tendrá acceso a los objetos": {
+"If disabled, the player will not see the Chest in the Log section of the Progressive Web App (PWA). They will not have access to the Items.": 1
+},
+"visualizar galería de imágenes": {
+"View Image Gallery": 1
+},
+"si se desactiva, el/la jugador/a no verá la galería de imágenes de los retos compartir foto en la sección bitácora de la progressive web app (pwa)": {
+"If disabled, the player will not see the Photo Sharing Challenges' Image Gallery in the Log section of the Progressive Web App (PWA).": 1
+},
+"selecciona aventura": {
+"Select Adventure": 1
+},
+"misión en estado borrador": {
+"Draft Mission": 1,
+"Mission in draft status": 2
+},
+"misión publicada": {
+"Published Mission": 3
+},
+"la misión es jugable": {
+"The Mission is playable": 3
+},
+"la misión no es jugable": {
+"The Mission is not playable": 3
+},
+"la misión es visible": {
+"The Mission is visible": 3
+},
+"la misión no es visible": {
+"The Mission is not visible": 3
+},
+"cabecera": {
+"Header": 2
+},
+"color": {
+"Color": 5
+},
+"bloqueada": {
+"Locked": 1
+},
+"estado borrador de la misión actualizado": {
+"Mission draft status updated": 1
+},
+"error al actualizar el estado borrador": {
+"Error updating draft status": 1
+},
+"visible": {
+"Visible": 1
+},
+"creada": {
+"Created": 1
+},
+"actualizada": {
+"Updated": 1
+},
+"descargar galería": {
+"Download Gallery": 1
+},
+"tags": {
+"Tags": 1
+},
+"eliminar tag": {
+"Delete Tag": 1
+},
+"¿estás seguro de eliminar este tag?": {
+"Are you sure you want to delete this Tag?": 1
+},
+"tag eliminado correctamente": {
+"Tag deleted successfully.": 1
+},
+"id video youtube": {
+"YouTube Video ID": 3
+},
+"si pones el id de un video de youtube, visualizará ese vídeo en la cabecera": {
+"If you enter a YouTube Video ID, that video will be displayed in the header.": 1
+},
+"mz_ywnhkokm": {
+"mz_YWNhKOkM": 3
+},
+"el/la jugador/a puede cambiar de clan": {
+"The player can change Clan": 1
+},
+"el/la jugador/a puede volver a jugar la aventura. si el jugador/a vuelve a jugar, consumirá un nuevo token. atención: las estadísticas de jugadores de la aventura no coincidirá con el número de tokens consumidos": {
+"The player can replay the Adventure. If the player replays, a new Token will be consumed. WARNING: the Adventure's player statistics will not match the number of Tokens consumed.": 1
+},
+"volver a jugar": {
+"Replay": 1
+},
+"visualizar muro": {
+"View Wall": 1
+},
+"si se desactiva, el/la jugador/a no podrá ver las respuestas escritas en retos de pregunta abierta de otros jugadores desde la bitácora de la pwa": {
+"If disabled, the player will not be able to see written answers in open-ended challenges from other players in the PWA Log.": 1
+},
+"falta seleccionar una licencia válida": {
+"Missing: select a valid License.": 1,
+"A valid License must be selected.": 1
+},
+"estado de la aventura": {
+"Event Status": 1
+},
+"no se puede publicar una aventura sin tokens": {
+"An Adventure cannot be published without Tokens.": 1
+},
+"tokens actuales": {
+"Current Tokens": 1
+},
+"no se puede publicar una aventura sin una licencia válida": {
+"An Adventure cannot be published without a valid License.": 1
+},
+"no se puede publicar una aventura que supera el espacio permitido por su licencia": {
+"An Adventure cannot be published when it exceeds the storage allowed by its License.": 1
+},
+"aventura actualizada": {
+"Adventure Updated": 1
+},
+"aventura #{{eventoid}} actualizada correctamente": {
+"Adventure #{{eventoid}} updated successfully": 1
+},
+"no se ha podido actualizar la aventura. por favor, revisa los datos e inténtalo de nuevo": {
+"The Adventure could not be updated. Please check the data and try again.": 1
+},
+"todos los estados de juego, premios y objetos de todos los jugadores se han eliminado correctamente": {
+"ALL game states, rewards, and items for ALL players have been successfully deleted.": 1
+},
+"has cancelado la eliminación de todos los estados de juego": {
+"You have cancelled the deletion of ALL game states.": 1
+},
+"eliminar tus estados de juego": {
+"Delete your game states": 1
+},
+"¿eliminar tus estados de juego para esta aventura #{{eventoid}}?": {
+"Delete your game states for this Adventure #{{eventoID}}?": 1
+},
+"estados de juego eliminados correctamente": {
+"Game states deleted successfully": 1
+},
+"eliminar tus objetos": {
+"Delete your Items": 1
+},
+"¿eliminar tus objetos conseguidos en esta aventura #{{eventoid}}?": {
+"Delete your Items earned in this Adventure #{{eventoID}}?": 1
+},
+"tus objetos se han eliminado correctamente": {
+"Your items have been deleted successfully.": 1
+},
+"has cancelado la eliminación de tus objetos": {
+"You have cancelled the deletion of your items.": 1
+},
+"¿seguro que quiere eliminar esta misión: #{{itinerarioid}}? (no se podrá deshacer esta acción). también se eliminarán: sus notificaciones, sus objetos y las relaciones con los retos": {
+"Are you sure you want to delete this Mission: #{{itinerarioID}}? (This action cannot be undone). Also, its Notifications, Items, and relationships with the Challenges will be deleted.": 1
+},
+"la misión se ha eliminado correctamente": {
+"The Mission has been deleted successfully.": 2
+},
+"se ha cancelado la eliminación de la misión": {
+"Mission deletion has been cancelled.": 1
+},
+"actualizado correctamente": {
+"Updated successfully": 1
+},
+"la condición se ha eliminado correctamente": {
+"The condition has been deleted successfully.": 1
+},
+"las condiciones de finalización se han guardado correctamente": {
+"End conditions have been saved successfully.": 1
+},
+"audio de finalización": {
+"Completion audio": 1
+},
+"vídeo de finalización": {
+"Completion video": 1
+},
+"vídeo de portada": {
+"Cover video": 3
+},
+"vídeo propio que se muestra en la portada de la aventura, en lugar del vídeo de youtube. puedes subir uno distinto por idioma o reutilizar el mismo desde la media library. formatos: mp4, webm, mov u ogg. recomendado: mp4 (h.264 + aac), vertical u horizontal, menos de 15 segundos y menos de 10 mb": {
+"Your own video, shown on the Adventure cover instead of the YouTube video. You can upload a different one per language or reuse the same one from the Media Library. Formats: MP4, WEBM, MOV or OGG. Recommended: MP4 (H.264 + AAC), portrait or landscape, under 15 seconds and under 10 MB.": 1
+},
+"portada a pantalla completa": {
+"Full-screen cover": 3
+},
+"el vídeo ocupa toda la pantalla del jugador (vertical u horizontal) y no se muestran el título, las fechas ni la descripción: solo el vídeo y el botón adelante. el vídeo arranca automáticamente y sin sonido, porque los navegadores no permiten la reproducción automática con audio; el jugador puede activarlo con el botón del altavoz": {
+"The video fills the player's whole screen (portrait or landscape) and the title, dates and description are NOT shown: just the video and the Forward button. The video starts automatically and MUTED, because browsers do not allow autoplay with sound; the player can turn it on with the speaker button.": 1
+},
+"usar el mismo vídeo en todos los idiomas": {
+"Use the same video for every language": 3
+},
+"la pantalla completa está activada, pero todavía no has subido ningún vídeo de portada: hasta que lo subas, el jugador verá la portada normal": {
+"Full screen is enabled, but you haven't uploaded any cover video yet: until you do, players will see the normal cover.": 3
+},
+"hay un vídeo de portada subido para este idioma: tiene prioridad sobre el id de youtube": {
+"There is a cover video uploaded for this language: it takes precedence over the YouTube ID.": 3
+},
+"solo player": {
+"Player only": 1
+},
+"el clan y el player": {
+"Team and player": 1
+},
+"si ha finalizado todas las misiones": {
+"If all Missions have been completed": 1
+},
+"si ha finalizado las siguientes misiones": {
+"If the following Missions have been completed": 1
+},
+"si ha finalizado el siguiente número de misiones": {
+"If the following number of Missions have been completed": 1
+},
+"si han transcurrido el siguiente número de segundos": {
+"If the following number of seconds have passed": 1
+},
+"si el jugador ha conseguido un total de puntos igual o mayor a": {
+"If the player has obtained a total of points equal to or greater than": 1
+},
+"si el clan ha conseguido un total de puntos igual o mayor a": {
+"If the team has obtained a total of points equal to or greater than": 1
+},
+"si el jugador/a ha escogido la/s siguiente/s id de respuesta": {
+"If the player has chosen the following Answer ID(s):": 1
+},
+"si el jugador ha conseguido un total de puntos menor o igual a": {
+"If the player has obtained a total of points less than or equal to": 1
+},
+"si el jugador ha conseguido un total de puntos menor a": {
+"If the player has obtained a total of points less than": 1
+},
+"si el jugador ha conseguido un total de puntos igual a": {
+"If the player has obtained a total of points equal to": 1
+},
+"opciones de la aventura": {
+"Adventure Options": 1
+},
+"tipo de background": {
+"Background Type": 1
+},
+"activar envío de emails": {
+"Activate email sending": 1
+},
+"si se activa, se enviarán emails automáticos a los jugadores en los siguientes casos: cuando un player responda una mecánica de respuesta libre": {
+"If activated, automatic emails will be sent to players in the following cases: when a player responds to a Free Response mechanic.": 1
+},
+"jugar sin registro (nickname)": {
+"Play without sign-up (nickname)": 1
+},
+"si se activa, los players que lleguen por el enlace directo (game pin) podrán jugar sin crear una cuenta: solo teclean un nickname (único en esta aventura) y el sistema crea internamente su usuario. compatible con el modo arena. si vuelven a entrar desde el mismo dispositivo con el mismo nickname, recuperan su progreso": {
+"If activated, players arriving through the direct link (Game PIN) can play WITHOUT creating an account: they just type a nickname (unique in this Adventure) and the system creates their user internally. Compatible with Arena mode. If they come back from the same device with the same nickname, they recover their progress.": 1
+},
+"duplicar": {
+"Duplicate": 1
+},
+"duplicar aventura": {
+"Duplicate Adventure": 1
+},
+"selecciona una licencia disponible para asignar a la nueva aventura duplicada": {
+"Select an available license to assign to the new duplicated Adventure": 1
+},
+"¡duplicada!": {
+"Duplicated!": 1
+},
+"la aventura ha sido clonada correctamente. encontrarás la copia en el listado como borrador: revísala y publícala cuando esté lista": {
+"The Adventure has been cloned successfully. You will find the copy in the list as a draft: review it and publish it when it's ready.": 1
+},
+"duplicando aventura": {
+"Duplicating Adventure...": 1
+},
+"por favor, espera un momento. esto puede tardar varios segundos": {
+"Please wait a moment. This may take a few seconds.": 2
+},
+"error al duplicar": {
+"Duplication Error": 1,
+"Duplication error": 1
+},
+"no se ha podido clonar la aventura. por favor, inténtalo de nuevo": {
+"Could not clone the Adventure. Please try again.": 1
+},
+"temporalidad": {
+"Billing Period": 1
+},
+"mensual": {
+"Monthly": 1
+},
+"anual": {
+"Annual": 1
+},
+"selecciona una licencia disponible para asignar a la nueva aventura": {
+"Select an available license to assign to the new Adventure.": 1
+},
+"siguiente": {
+"Next": 1
+},
+"atrás": {
+"Back": 1
+},
+"fechas": {
+"Dates": 1
+},
+"estructura": {
+"Structure": 1
+},
+"fechas e idioma de la aventura": {
+"Adventure dates and language": 1
+},
+"establece las fechas de inicio y fin, el idioma por defecto y la zona horaria": {
+"Set the start and end dates, default language and time zone.": 1
+},
+"dale un nombre y una descripción a tu nueva aventura": {
+"Give your new Adventure a name and description.": 1
+},
+"idioma por defecto de la aventura": {
+"Default language for the Adventure": 1
+},
+"escribe el título de la aventura": {
+"Enter the Adventure title...": 1
+},
+"describe brevemente de qué trata la aventura": {
+"Briefly describe what the Adventure is about...": 1
+},
+"estructura de la aventura": {
+"Adventure structure": 1
+},
+"elige cómo quieres empezar: una aventura vacía para diseñar desde cero, o genera una estructura base automáticamente": {
+"Choose how to start: a blank adventure to design from scratch, or auto-generate a base structure.": 1
+},
+"aventura en blanco": {
+"Blank Adventure": 1
+},
+"crea una aventura vacía y diseña su contenido desde cero a tu medida": {
+"Create an empty adventure and design its content from scratch.": 1
+},
+"generar estructura": {
+"Generate structure": 1
+},
+"genera automáticamente misiones y retos con contenido de ejemplo para empezar rápidamente": {
+"Automatically generate missions and challenges with sample content to get started quickly.": 1
+},
+"configuración de la estructura": {
+"Structure configuration": 1
+},
+"creando": {
+"Creating...": 2
+},
+"¡aventura creada!": {
+"Adventure created!": 1
+},
+"tu nueva aventura ha sido creada correctamente. ya puedes empezar a diseñarla": {
+"Your new Adventure has been created successfully. You can now start designing it.": 1
+},
+"error al crear": {
+"Creation Error": 1
+},
+"no se ha podido crear la aventura. por favor, inténtalo de nuevo": {
+"Could not create the Adventure. Please try again.": 1
+},
+"la aventura se ha creado pero no se ha podido asignar la licencia. asígnala manualmente desde el formulario de la aventura": {
+"The Adventure was created but the license could not be assigned. Please assign it manually from the Adventure form.": 1
+},
+"la aventura se ha creado pero no se ha podido generar la estructura automáticamente. puedes crearla manualmente": {
+"The Adventure was created but the structure could not be generated automatically. You can create it manually.": 1
+},
+"en misión": {
+"In Mission": 1
+},
+"enlazado?": {
+"Linked?": 1
+},
+"última modificación": {
+"Last modified": 1
+},
+"editar misión": {
+"Edit Mission": 1
+},
+"no se ha podido eliminar el reto": {
+"Could not delete the Challenge.": 1
+},
+"nuevo reto sin misión": {
+"New Challenge without Mission": 1
+},
+"si creas un reto desde aquí, no se enlazará a ninguna misión y por tanto no será visible en la aventura hasta que no se enlace a alguna. si quieres que aparezca en la aventura, crea el reto desde dentro del formulario de una misión": {
+"If you create a challenge from here, it will not be linked to any Mission and therefore will not be visible in the Adventure until you link it to one. If you want it to appear in the Adventure, create the Challenge from within a Mission form.": 1
+},
+"activar sistema de votaciones": {
+"Enable voting system": 1
+},
+"activar nube de palabras en la bitácora": {
+"Enable Word Cloud in logbook": 1
+},
+"si está activado, aparecerá un botón en la bitácora para ver las nubes de palabras generadas por los jugadores en tiempo real": {
+"If enabled, a button will appear in the logbook to view the word clouds generated by players in real time.": 1
+},
+"modo live (arena)": {
+"Live Mode (Arena)": 1
+},
+"si está activado, la aventura se juega en directo: un moderador controla la partida desde adventuriq arena y los jugadores se sincronizan desde la webapp": {
+"If enabled, the Adventure is played live: a host controls the game from AdventuriQ Arena and players sync from the Webapp.": 1
+},
+"opciones de la aventura en modo arena": {
+"Arena mode Adventure options": 1
+},
+"el modo arena convierte esta aventura en una partida en directo: un moderador proyecta cada reto en una pantalla grande desde adventuriq arena y los jugadores responden a la vez desde sus móviles. se juegan todos los retos de las misiones activas que sean de tipo pregunta/respuesta (con texto, imagen, audio o vídeo), respuesta exacta y nube de palabras; los demás tipos de reto se omiten automáticamente. activa el modo live y ajusta la cuenta atrás y la puntuación según la rapidez de respuesta": {
+"Arena mode turns this Adventure into a live game: a host projects each Challenge on a big screen from AdventuriQ Arena while players answer together from their phones. All Challenges in the active Missions of type Question/Answer (with text, image, audio or video), Exact Answer and Word Cloud are played; other Challenge types are skipped automatically. Enable Live Mode and tune the countdown and the speed-based scoring.": 1
+},
+"publica la aventura para poder lanzarla en arena": {
+"Publish the Adventure to launch it in Arena.": 1
+},
+"segundos de cuenta atrás": {
+"Countdown seconds": 1
+},
+"segundos que dura la cuenta atrás de cada reto en directo. pon 0 para que no haya cuenta atrás: el reto queda abierto hasta que responden todos los players o hasta que el moderador lo cierra manualmente": {
+"Seconds the countdown lasts for each live Challenge. Set 0 for no countdown: the Challenge stays open until all players answer or until the host closes it manually.": 1
+},
+"puntos según rapidez": {
+"Points by speed": 1
+},
+"si está activo, cada reto da más puntos cuanto antes se responda: 100% si se responde al instante y 0% al agotar la cuenta atrás (interpolación lineal en medio)": {
+"If enabled, each challenge gives more points the faster it's answered: 100% if answered instantly and 0% when the countdown runs out (linear in between).": 1
+},
+"lanzar en arena": {
+"Launch in Arena": 1
+},
+"qué misiones de la aventura se juegan en la partida arena. por defecto se juegan todas; activa el selector para elegir un subconjunto. las misiones jugadas en arena quedarán marcadas como finalizadas (con sus premios) para los players que participen, de modo que al desactivar el modo live puedan continuar el resto de la aventura en modo normal": {
+"Which Missions of the Adventure are played in the Arena game. By default all of them are played; turn on the selector to pick a subset. Missions played in Arena will be marked as finished (with their prizes) for the participating players, so when Live Mode is turned off they can continue the rest of the Adventure in normal mode.": 1
+},
+"se jugarán todas las misiones": {
+"All Missions will be played.": 1
+},
+"elegir misiones": {
+"Choose Missions": 1
+},
+"ninguna misión seleccionada: se jugarán todas": {
+"No Mission selected: all of them will be played.": 1
+},
+"votaciones entre players": {
+"Voting among players": 1
+},
+"tipos de voto": {
+"Vote Types": 1
+},
+"nombre del voto": {
+"Vote name": 2
+},
+"icono": {
+"Icon": 1
+},
+"puntos a entregar": {
+"Points to award": 1
+},
+"guardar tipo de voto": {
+"Save vote type": 1
+},
+"editar tipo de voto": {
+"Edit vote type": 1
+},
+"acceso a la aventura": {
+"Adventure Access": 1
+},
+"enlace directo para jugar": {
+"Direct play link": 1
+},
+"qr de acceso a la aventura": {
+"Adventure access QR": 1
+},
+"todos los objetos": {
+"All Objects": 1
+},
+"todos los objetos digitales de la aventura, reunidos de sus retos, misiones y de la propia aventura. edita o elimina cualquiera desde aquí": {
+"All the Adventure's digital objects, gathered from its Challenges, Missions and the Adventure itself. Edit or delete any of them from here.": 1
+},
+"misión / reto": {
+"Mission / Challenge": 1
+},
+"esta aventura todavía no tiene objetos digitales": {
+"This Adventure has no digital objects yet.": 1
+},
+"¿seguro que quieres eliminar este objeto digital? se borrará por completo y dejará de estar disponible en su reto, misión o aventura": {
+"Are you sure you want to delete this digital object? It will be removed entirely and will no longer be available in its Challenge, Mission or Adventure.": 1
+},
+"bloqueada por llave digital": {
+"Locked by Digital Key": 2
+},
+"oculta hasta poseer la llave": {
+"Hidden until the key is owned": 2
+},
+"falta el vídeo de portada": {
+"Cover video missing": 3
+},
+"has activado la portada a pantalla completa, pero todavía no hay ningún vídeo de portada subido.la opción queda guardada, pero no tendrá ningún efecto hasta que subas un vídeo (más abajo, en traducciones, para cada idioma). mientras tanto el jugador verá la portada normal": {
+"You enabled the full-screen cover, but there is no cover video uploaded yet.The option is saved, but it will have no effect until you upload a video (below, in Translations, for each language). In the meantime players will see the normal cover.": 3
+},
+"términos y condiciones": {
+"Terms and Conditions": 1
+},
+"opcional. si lo rellenas, el jugador tendrá que aceptarlos antes de entrar en la aventura": {
+"Optional. If filled in, players must accept them before entering the Adventure.": 1
+},
+"texto legal que el jugador deberá aceptar antes de entrar en la aventura. déjalo vacío si no quieres pedir aceptación": {
+"Legal text players must accept before entering the Adventure. Leave it empty if you don't want to ask for acceptance.": 1
+},
+"general": {
+"General": 1
+},
+"acceso": {
+"Access": 1
+},
+"configuración": {
+"Settings": 1
+},
+"juego": {
+"Gameplay": 1
+},
+"misiones, retos y objetos": {
+"Missions, Challenges and Items": 1
+},
+"arena live": {
+"Arena Live": 1
+},
+"condiciones de fin": {
+"End conditions": 2
+},
+"datos generales": {
+"General details": 1
+},
+"imágenes y vídeo": {
+"Images and video": 1
+},
+"arrastrar": {
+"Drag": 1
+},
+"duplicar reto": {
+"Duplicate Challenge": 4
+},
+"sí, duplicar": {
+"Yes, duplicate": 2
+},
+"¡duplicado!": {
+"Duplicated!": 2
+},
+"duplicando reto": {
+"Duplicating Challenge...": 2
+},
+"no se ha podido duplicar el reto. por favor, inténtalo de nuevo": {
+"The Challenge could not be duplicated. Please try again.": 2
+},
+"duplicar misión": {
+"Duplicate Mission": 2
+},
+"se creará una copia completa de la misión: todos sus retos, objetos, mapa, poi, notificaciones y condiciones se duplican como elementos nuevos. la copia aparecerá al final de la lista, en borrador y con «(copia)» en el título": {
+"A full copy of the Mission will be created: all its Challenges, Items, map, POIs, notifications and conditions are duplicated as new elements. The copy will appear at the end of the list, as a draft and with \"(Copia)\" in its title.": 1
+},
+"duplicando misión": {
+"Duplicating Mission...": 1
+},
+"la misión se ha duplicado. encontrarás la copia al final de la lista como borrador: revísala y publícala cuando esté lista": {
+"The Mission has been duplicated. You will find the copy at the end of the list as a draft: review it and publish it when it is ready.": 1
+},
+"no se ha podido duplicar la misión. por favor, inténtalo de nuevo": {
+"The Mission could not be duplicated. Please try again.": 1
+},
+"se creará una copia completa del reto (con sus objetos, mapa y ubicación nuevos) con «(copia)» en el título, al final de la misma misión que el original (si no está en ninguna misión, la copia tampoco)": {
+"A full copy of the Challenge (with new Items, map and location) will be created with \"(Copia)\" in its title, at the end of the same Mission as the original (if it is not in any Mission, neither will the copy).": 1
+},
+"el reto se ha duplicado. encontrarás la copia, con «(copia)» en el título, al final de su misión": {
+"The Challenge has been duplicated. You will find the copy, with \"(Copia)\" in its title, at the end of its Mission.": 1
+},
+"al entrar en la aventura, abrir": {
+"When entering the Adventure, open": 1
+},
+"qué ve el player nada más entrar en la aventura. si la aventura no tiene mapa, se abre en misiones. el player siempre puede cambiar de pestaña": {
+"What the Player sees as soon as they enter the Adventure. If the Adventure has no map, it opens on Missions. The Player can always switch tabs.": 1
+},
+"reto a reto": {
+"Challenge by Challenge": 1
+},
+"«reto a reto» solo se puede elegir si la aventura tiene una única misión activa (que no esté en borrador)": {
+"«Challenge by Challenge» can only be chosen if the Adventure has a single active Mission (not in draft).": 1
+},
+"ahora tiene {{n}}": {
+"It currently has {{n}}.": 1
+},
+"el player entra directamente en el primer reto pendiente, según el orden de la misión, y al terminar cada uno pasa al siguiente. puede abrir la bitácora en cualquier momento. al acabar la misión se muestran sus objetos y, si termina la aventura, su final": {
+"The Player goes straight into the first pending Challenge, in the Mission's order, and after each one moves on to the next. They can open the Binnacle at any time. When the Mission ends its Objects are shown and, if the Adventure ends, its ending.": 1
+},
+"«reto a reto» está elegido, pero la aventura tiene ahora {{n}} misiones activas: mientras sea así, el player ve el listado de misiones de siempre. deja una sola misión activa (pon el resto en borrador) o elige otra opción": {
+"«Challenge by Challenge» is selected, but the Adventure now has {{n}} active Missions: while that is the case, the Player sees the usual list of Missions. Leave a single active Mission (put the rest in draft) or choose another option.": 1
+},
+"mapa del player": {
+"Player's map": 1
+},
+"estilo del mapa": {
+"Map style": 1
+},
+"el mapa ilustrado es un mapa dibujado, con la cámara inclinada y los puntos de los retos como medallones; de noche, con colores oscuros. si el dispositivo del player no puede con él, verá el mapa clásico": {
+"The illustrated map is a drawn map, with a tilted camera and the Challenge points shown as medallions; at night, in dark colours. If the Player's device cannot handle it, they will see the classic map.": 1
+},
+"clásico": {
+"Classic": 1
+},
+"ilustrado de día": {
+"Illustrated, day": 1
+},
+"ilustrado de noche": {
+"Illustrated, night": 1
+},
+"con los colores de la marca": {
+"Use the brand colours": 1
+},
+"el suelo, los edificios y las calles del mapa ilustrado toman un tono de los colores de tu marca, y las avenidas, el color de acento. el agua y los parques no cambian, para que el mapa se siga entendiendo": {
+"The ground, buildings and streets of the illustrated map take a tone of your brand colours, and the avenues take the accent colour. Water and parks stay the same so the map is still easy to read.": 1
+},
+"premios en el mapa": {
+"Prizes on the map": 1
+},
+"qué ve el player sobre el punto de un reto que da objetos. vale para toda la aventura, y cada reto puede cambiarlo en sus opciones": {
+"What the Player sees over the point of a Challenge that gives Objects. It applies to the whole Adventure, and each Challenge can change it in its options.": 1
+},
+"no mostrar": {
+"Don't show": 2
+},
+"cubo sorpresa": {
+"Surprise cube": 2
+},
+"objeto a la vista": {
+"Object on display": 2
+},
+"permitir regalar objetos": {
+"Allow giving Items away": 1
+},
+"si se activa, cada jugador/a puede regalar sus objetos digitales (llaves incluidas) a otro/a jugador/a de esta aventura desde la progressive web app (pwa): lo elige en un buscador o escaneando el qr de su perfil. el objeto deja de ser de quien lo regala. quien regala una llave conserva lo que ya abrió con ella. los regalos se pueden consultar en el detalle de cada jugador/a, pestaña objetos": {
+"If enabled, each player can give their Digital Items (Keys included) to another player of this Adventure from the Progressive Web App (PWA): they pick them in a search box or by scanning the QR in their profile. The Item no longer belongs to whoever gives it. Whoever gives a Key away keeps what they had already opened with it. Gifts can be reviewed in each player's detail, Items tab.": 1
+},
+"cumplimente los datos básicos de la misión. una vez creada, podrá rellenar el resto de información concreta para este tipo de misión": {
+"Fill in the basic information of the mission. Once created, you can complete the rest of the specific details for this type of mission.": 1
+},
+"debes seleccionar una aventura relacionada con esta misión": {
+"You must select an Adventure related to this mission": 1
+},
+"seleccionar aventura": {
+"Select Adventure": 1
+},
+"requiere código": {
+"Requires code": 1
+},
+"el participante debe de escribir uno de los códigos de acceso de más abajo o escanear el qr para acceder a la misión": {
+"The participant must enter one of the access codes below or scan the QR to access the Mission.": 1
+},
+"código de acceso": {
+"Access Code": 1
+},
+"lista de emojis": {
+"Emoji list": 1
+},
+"puedes insertar emojis haciendo clic en la carita, o copiando y pegando el icono directamente desde aquí": {
+"You can insert emojis by clicking the smiley, or by copying and pasting the icon directly from here": 1
+},
+"imagen en la cabecera del detalle de la misión": {
+"Header image on the Mission details": 1
+},
+"guardar cabecera": {
+"Save header": 2
+},
+"crear misión": {
+"Create Mission": 2
+},
+"mapa o lugar geográfico principal para esta misión": {
+"Map or main geographic location for this Mission": 1
+},
+"si no se asigna ningún mapa, por defecto se generará uno a partir de los puntos geolocalizados de los retos. es necesario que todas los retos tengan una localización del tipo geolocalización o geolocalizaci&oacute;n + qr": {
+"If no Map is assigned, one will be generated by default from the geolocated points of the Challenges. It is necessary that all Challenges have a Location of the type Geolocation or Geolocation + QR.": 1
+},
+"crear mapa y vincular a la misión": {
+"Create Map and Link to the Mission": 1
+},
+"objetos asociados a esta misión": {
+"Items associated with this Mission": 1
+},
+"retos relacionados con esta misión": {
+"Challenges related to this Mission": 1
+},
+"crear reto": {
+"Create Challenge": 4
+},
+"enlazar reto": {
+"Link Challenge": 1
+},
+"es inicio": {
+"Is Start": 1
+},
+"es fin": {
+"Is End": 1
+},
+"creada en": {
+"Created at": 1
+},
+"actualizada en": {
+"Updated at": 1
+},
+"especifica la fecha a partir de la cual la misión será visible": {
+"Specify the date from which the Mission will be visible": 1
+},
+"la misión será jugable a partir de": {
+"The Mission will be playable from": 1
+},
+"la misión será jugable hasta": {
+"The Mission will be playable until": 1
+},
+"mostrar el detalle de los retos": {
+"Show Challenge detail screen": 1
+},
+"si está desactivado, al pulsar un reto se navega directamente a su mecánica sin pasar por la pantalla de detalle. excepción: los retos con geolocalización siempre muestran el detalle para visualizar el mapa": {
+"When disabled, tapping a Challenge navigates directly to its mechanic without showing the detail screen. Exception: Challenges with Geolocation always show the detail to display the map.": 1
+},
+"al entrar en la misión, abrir": {
+"When entering the Mission, open": 1
+},
+"qué ve el player nada más entrar en la misión. con «mapa», juega los retos desde sus puntos y, al terminar cada uno, vuelve al mapa. si la misión no tiene mapa, se abre en retos. los retos sin punto en el mapa solo se pueden jugar desde la pestaña retos. el player siempre puede cambiar de pestaña": {
+"What the Player sees as soon as they enter the Mission. With «Map», they play the Challenges from their points and return to the map after each one. If the Mission has no map, it opens on Challenges. Challenges without a point on the map can only be played from the Challenges tab. The Player can always switch tabs.": 1
+},
+"bloqueada por codigo": {
+"Locked by code": 1
+},
+"condiciones de finalización de la misión": {
+"Mission End Conditions": 1
+},
+"¿bajo qué condiciones finalizará esta misión? si no se especifica ninguna, por defecto se aplica: si ha finalizado todos los retos": {
+"Under what conditions will this Mission end? If none are specified, the default applies: when all Challenges have been completed": 1
+},
+"complete": {
+"Complete": 1
+},
+"prueba localizada": {
+"Localized Challenge": 1
+},
+"prueba con tiempo": {
+"Timed Challenge": 1
+},
+"falta seleccionar una aventura relacionada y/o completar los campos obligatorios": {
+"A related Adventure must be selected and/or the required fields must be completed": 1,
+"A related Adventure must be selected and/or required fields must be completed": 1
+},
+"color hexadecimal no válido": {
+"Invalid Hexadecimal Color": 1
+},
+"el color seleccionado o introducido no cumple con el formato #rrggbb, por ejemplo #ffffff. la app no acepta otro formato. por favor, modifique el color hexadecimal por un formato correcto, o selecciónelo directamente desde el control de color": {
+"The selected or entered color does not match the #RRGGBB format, e.g., #FFFFFF. The App does not accept any other format. Please modify the hexadecimal color to a correct format, or select it directly from the color picker.": 1
+},
+"borrar misión": {
+"Delete Mission": 1
+},
+"¿seguro que quiere borrar esta misión: #{{itinerarioid}}? (no se puede deshacer esta acción). también se borrarán sus: notificaciones, objetos y las relaciones con los retos enlazados": {
+"Are you sure you want to delete this Mission: #{{itinerarioID}}? (This action cannot be undone). Also, its Notifications, Items, and linked Challenges will be deleted.": 1
+},
+"misión actualizada": {
+"Mission Updated": 1
+},
+"misión #{{itinerarioid}} actualizada correctamente": {
+"Mission #{{itinerarioID}} updated successfully": 1
+},
+"reto desvinculado correctamente": {
+"Challenge unlinked successfully.": 1
+},
+"no hay ningún idioma definido para esta misión. debe de crear un idioma y escribir un título para esta misión": {
+"No language is defined for this Mission. You must create a language and provide a Title for this Mission.": 1
+},
+"condiciones de finalización guardadas correctamente": {
+"End conditions saved successfully": 1
+},
+"si ha finalizado todos los retos": {
+"If all Challenges have been completed": 1
+},
+"si ha finalizado los siguientes retos": {
+"If the following Challenges have been completed": 1
+},
+"si ha finalizado el siguiente número de retos": {
+"If the following number of Challenges have been completed": 1
+},
+"si el jugador ha conseguido un total de puntos >": {
+"If the player has achieved a total of points >": 1
+},
+"si el jugador ha conseguido un total de puntos >=": {
+"If the player has achieved a total of points >=": 1
+},
+"si el jugador ha conseguido un total de puntos <": {
+"If the player has achieved a total of points <": 1
+},
+"si el jugador ha conseguido un total de puntos =": {
+"If the player has achieved a total of points =": 1
+},
+"si el clan ha conseguido un total de puntos >": {
+"If the Clan has achieved a total of points >": 1
+},
+"si el clan ha conseguido un total de puntos >=": {
+"If the Clan has achieved a total of points >=": 1
+},
+"si el clan ha conseguido un total de puntos <=": {
+"If the Clan has achieved a total of points <=": 1
+},
+"si el clan ha conseguido un total de puntos <": {
+"If the Clan has achieved a total of points <": 1
+},
+"si el clan ha conseguido un total de puntos =": {
+"If the Clan has achieved a total of points =": 1
+},
+"si el tiempo transcurrido es superior al siguiente número de segundos": {
+"If the elapsed time is greater than the following number of seconds": 1
+},
+"tipo de fondo para el listado": {
+"Background type": 1,
+"Background type for the listing": 1
+},
+"selecciona un tipo de fondo para el listado de esta misión": {
+"Select the type of background for the Mission. If you select 'Color', you can choose a color for the background. If you select 'Image', you can upload an image that will be displayed as the background of the Mission.": 1
+},
+"crear reto - seleccionar tipo": {
+"Create Challenge - Select type": 1
+},
+"crear reto - información básica": {
+"Create Challenge - Basic info": 1
+},
+"selecciona el tipo de reto que deseas crear": {
+"Select the type of Challenge you want to create:": 1
+},
+"escribe el título del reto": {
+"Enter the challenge title...": 1
+},
+"escribe una descripción (opcional)": {
+"Enter a description (optional)...": 1
+},
+"idioma por defecto de la aventura. podrás añadir más idiomas después": {
+"Adventure's default language. You can add more languages later.": 1
+},
+"el reto se ha creado y vinculado a la misión correctamente": {
+"The challenge has been created and linked to the mission successfully.": 1
+},
+"si pones el id de un video de youtube, se visualizará ese vídeo en la cabecera de la misión": {
+"If you enter a YouTube Video ID, that video will be displayed in the Mission header.": 1
+},
+"acceso con llave digital": {
+"Access with Digital Key": 2
+},
+"el participante debe poseer la llave digital seleccionada para acceder a la misión": {
+"The participant must own the selected Digital Key to access the Mission.": 1
+},
+"la misión no aparecerá en los listados del player hasta que consiga la llave (o un compañero de clan, si la llave comparte el desbloqueo con el clan)": {
+"The Mission will not appear in the Player's lists until they get the key (or a Clan mate does, if the key shares the unlock with the Clan).": 1
+},
+"la misión es visible en el listado, con un icono de candado": {
+"The Mission is visible in the list, with a padlock icon": 1
+},
+"la misión está oculta en el listado hasta que el player tenga la llave": {
+"The Mission is hidden in the list until the player holds the key": 1
+},
+"acceso por código": {
+"Code Access": 2
+},
+"acceso por llave digital": {
+"Digital Key Access": 2
+},
+"al abrirla, esta misión se abre también para los compañeros de clan del player (solo en aventuras por equipos)": {
+"When opened, this Mission also opens for the player's Clan mates (Team mode Adventures only)": 1
+},
+"cada player debe conseguir su propia llave": {
+"Each player must obtain their own Key": 2
+},
+"editar llave": {
+"Edit Key": 2
+},
+"requiere código de acceso": {
+"Requires access code": 2
+},
+"vídeo propio que se muestra en la portada, en lugar del vídeo de youtube. puedes subir uno distinto por idioma o reutilizar el mismo desde la media library. formatos: mp4, webm, mov u ogg. recomendado: mp4 (h.264 + aac), vertical u horizontal, menos de 15 segundos y menos de 10 mb": {
+"Your own video, shown on the cover instead of the YouTube video. You can upload a different one per language or reuse the same one from the Media Library. Formats: MP4, WEBM, MOV or OGG. Recommended: MP4 (H.264 + AAC), portrait or landscape, under 15 seconds and under 10 MB.": 2
+},
+"el vídeo ocupa toda la pantalla del jugador (vertical u horizontal) y no se muestran el título ni la descripción: solo el vídeo y el botón para entrar. el vídeo arranca automáticamente y sin sonido, porque los navegadores no permiten la reproducción automática con audio; el jugador puede activarlo con el botón del altavoz": {
+"The video fills the player's whole screen (portrait or landscape) and the title and description are NOT shown: just the video and the button to go in. The video starts automatically and MUTED, because browsers do not allow autoplay with sound; the player can turn it on with the speaker button.": 2
+},
+"ficha de la misión": {
+"Mission details": 1
+},
+"contenido de juego": {
+"Game content": 1
+},
+"datos": {
+"Details": 1
+},
+"opciones y disponibilidad": {
+"Options and availability": 2
+},
+"esta misión todavía no tiene objetos": {
+"This Mission has no Objects yet.": 1
+},
+"esta misión todavía no tiene notificaciones": {
+"This Mission has no Notifications yet.": 1
+},
+"esta misión todavía no tiene retos. crea uno nuevo o enlaza uno existente": {
+"This Mission has no Challenges yet. Create a new one or link an existing one.": 1
+},
+"se creará una copia completa del reto (con sus objetos, mapa y ubicación nuevos), con «(copia)» en el título, al final de esta misión": {
+"A full copy of the Challenge (with new Items, map and location), with \"(Copia)\" in its title, will be created at the end of this Mission.": 1
+},
+"el reto se ha duplicado. la copia, con «(copia)» en el título, está al final de la lista de retos de esta misión": {
+"The Challenge has been duplicated. The copy, with \"(Copia)\" in its title, is at the end of this Mission's list of Challenges.": 1
+},
+"booster": {
+"Booster": 1
+},
+"aplicar booster": {
+"Apply booster": 1
+},
+"ampliaciones de espacio, soporte online y otros": {
+"Storage expansions, online support and more": 1
+},
+"confirmar": {
+"Confirm": 1
+},
+"asigna primero una licencia a la aventura": {
+"Assign a license to the Adventure first.": 1
+},
+"solo el propietario de la licencia puede aplicarle boosters": {
+"Only the owner of the license can apply boosters to it.": 2
+},
+"guarda la aventura para poder aplicar boosters a esta licencia": {
+"Save the Adventure to be able to apply boosters to this license.": 1
+},
+"comprobando la licencia": {
+"Checking the license…": 1
+},
+"esta licencia no admite boosters de espacio: su límite lo marca tu plan o no tiene límite": {
+"This license does not accept storage boosters: its limit is set by your Plan or it has no limit.": 2
+},
+"la licencia ha caducado: asigna una licencia vigente antes de aplicar un booster": {
+"The license has expired: assign a valid license before applying a booster.": 1
+},
+"la licencia está desactivada": {
+"The license is deactivated.": 2
+},
+"sin límite": {
+"no limit": 1
+},
+"boosters": {
+"Boosters": 2
+},
+"límite base": {
+"Base limit": 1
+},
+"aplicados": {
+"Applied:": 1
+},
+"booster aplicado. el límite de espacio de la aventura es ahora de {{mb}} mb": {
+"Booster applied. The Adventure's storage limit is now {{mb}} MB.": 1
+},
+"boosters de licencia": {
+"License boosters": 2
+},
+"límite de espacio actual": {
+"Current storage limit": 1
+},
+"comprado el": {
+"Purchased on": 2
+},
+"pedido": {
+"Order": 1
+},
+"ampliación de espacio (+{{mb}} mb)": {
+"Storage expansion (+{{mb}} MB)": 1
+},
+"ampliación de espacio (+{{mb}} mb) · licencia mensual": {
+"Storage expansion (+{{mb}} MB) · Monthly license": 1
+},
+"ampliación de espacio (+{{mb}} mb) · licencia anual": {
+"Storage expansion (+{{mb}} MB) · Yearly license": 1
+},
+"licencia mensual": {
+"Monthly license": 1
+},
+"licencia anual": {
+"Yearly license": 1
+},
+"solo para licencias mensuales": {
+"Monthly licenses only": 1
+},
+"solo para licencias anuales": {
+"Yearly licenses only": 1
+},
+"esta licencia es mensual y tus boosters disponibles son para licencias anuales. para ampliarla necesitas el booster para licencias mensuales: puedes comprarlo en la tienda": {
+"This is a monthly license and your available boosters are for yearly licenses. To expand it you need the booster for monthly licenses: you can buy it in the Store.": 1
+},
+"esta licencia es anual y tus boosters disponibles son para licencias mensuales. para ampliarla necesitas el booster para licencias anuales: puedes comprarlo en la tienda": {
+"This is a yearly license and your available boosters are for monthly licenses. To expand it you need the booster for yearly licenses: you can buy it in the Store.": 1
+},
+"¿sumar {{mb}} mb a la licencia #{{id}}?": {
+"Add {{mb}} MB to license #{{id}}?": 1
+},
+"el límite de espacio pasará de {{antes}} a {{despues}}. el booster se queda en esta licencia y no se puede deshacer": {
+"The storage limit will go from {{antes}} to {{despues}}. The booster stays with this license and cannot be undone.": 1
+},
+"no tienes boosters disponibles. puedes comprarlos en la tienda": {
+"You have no boosters available. You can buy them in the Store.": 1
+},
+"ese booster ya se ha usado o no está disponible": {
+"That booster has already been used or is not available.": 1
+},
+"el booster y la licencia son de usuarios distintos": {
+"The booster and the license belong to different users.": 1
+},
+"este tipo de booster no se puede aplicar a una licencia": {
+"This kind of booster cannot be applied to a license.": 1
+},
+"la licencia ha caducado": {
+"The license has expired.": 1
+},
+"guarda la aventura antes de aplicar el booster a esta licencia": {
+"Save the Adventure before applying the booster to this license.": 1
+},
+"ese booster es para licencias de otro periodo (mensual / anual) y no se puede aplicar a esta licencia": {
+"That booster is for licenses with a different period (monthly / yearly) and cannot be applied to this license.": 1
+},
+"no se ha podido aplicar el booster. inténtalo de nuevo": {
+"The booster could not be applied. Please try again.": 1
+},
+"disponibles: {{n}}": {
+"Available: {{n}}": 1
+},
+"ampliaciones de espacio, soporte online y otros. se aplican a una licencia desde la ficha de la aventura y se quedan en ella": {
+"Storage expansions, online support and more. They are applied to a license from the Adventure page and stay with it.": 1
+},
+"anulado": {
+"Voided": 1
+},
+"aplicado en": {
+"Applied to": 1
+},
+"aplicado el": {
+"Applied on": 1
+},
+"booster comprado": {
+"Booster purchased": 1
+},
+"booster añadido por adventuriq": {
+"Booster added by AdventuriQ": 1
+},
+"{{mb}} mb · {{antes}} → {{despues}}": {
+"+{{mb}} MB · {{antes}} → {{despues}}": 1
+},
+"booster aplicado a la licencia": {
+"Booster applied to the license": 1
+},
+"tienda": {
+"Store": 1
+},
+"alta manual": {
+"Added manually": 1
+},
+"este usuario no tiene boosters": {
+"This user has no boosters.": 1
+},
+"añadir booster": {
+"Add booster": 1
+},
+"alta manual, queda auditada": {
+"added manually, it is audited": 1
+},
+"tipo de booster": {
+"Booster type": 1
+},
+"entre 1 y 10. cada unidad es un booster disponible para el usuario": {
+"Between 1 and 10. Each unit is one booster available to the user.": 1
+},
+"motivo (opcional)": {
+"Reason (optional)": 1
+},
+"nota interna: por qué se añade": {
+"Internal note: why it is added": 1
+},
+"authtoken": {
+"Auth Token": 1
+},
+"rol": {
+"Role": 1
+},
+"modificar usuario": {
+"Modify User": 1
+},
+"usuario actualizado correctamente": {
+"User updated successfully": 1
+},
+"se ha producido un error y no se ha actualizado el usuario": {
+"An error occurred, and the user was not updated.": 1
+},
+"crear game designer": {
+"Create Game Designer": 1
+},
+"creación de game designer": {
+"Game Designer Creation": 1
+},
+"game designer creado correctamente": {
+"Game Designer created successfully": 1
+},
+"se ha producido un error y no se ha creado el game designer": {
+"An error occurred, and the Game Designer was not created.": 1
+},
+"total game designers": {
+"Total Game Designers": 1
+},
+"listado de game designers": {
+"Game Designers List": 1
+},
+"nuevo game designer": {
+"New Game Designer": 1
+},
+"utilice el asterisco (*) como comod&iacute;n en los filtros. p.e.: *ete*": {
+"Use the asterisk (*) as a wildcard in filters. E.g.: *ete*.": 1
+},
+"refrescar listado de game designers": {
+"Refresh Game Designers List": 1
+},
+"dar de alta un nuevo usuario": {
+"Register a new User": 1
+},
+"#id": {
+"#id": 1
+},
+"usuario": {
+"User": 1
+},
+"usuario actualizado": {
+"User Updated": 1
+},
+"usuario #{{id}} actualizado correctamente": {
+"User #{{id}} updated successfully": 1
+},
+"usuario no actualizado": {
+"User NOT updated": 1
+},
+"usuario creado": {
+"User Created": 1
+},
+"usuario #{{id}} creado correctamente": {
+"User #{{id}} created successfully": 1
+},
+"usuario no creado": {
+"User NOT created": 1
+},
+"cargando tu app": {
+"Loading your App...": 1
+},
+"no tienes ninguna app con tu marca activa": {
+"You have no active App with your own brand.": 1
+},
+"alojada por adventuriq": {
+"Hosted by AdventuriQ": 1
+},
+"alojamiento propio": {
+"Your own hosting": 1
+},
+"tu versión": {
+"Your version": 1
+},
+"tu app está al día": {
+"Your App is up to date.": 1
+},
+"la alojamos nosotros y la actualizamos cada vez que sale una versión: no tienes que hacer nada": {
+"We host it and update it whenever a new version comes out: there is nothing you need to do.": 1
+},
+"tú alojas tu app": {
+"You host your App.": 1
+},
+"cuando salga una versión nueva te avisaremos por correo. descarga el zip y sube su contenido a tu alojamiento, sustituyendo el anterior": {
+"We will email you when a new version comes out. Download the ZIP and upload its contents to your hosting, replacing the previous one.": 1
+},
+"todavía no hemos generado ninguna versión de tu app. te avisaremos por correo en cuanto esté lista": {
+"We have not built any version of your App yet. We will email you as soon as it is ready.": 1
+},
+"versiones de tu app": {
+"Versions of your App": 1
+},
+"cada zip contiene tu app completa, lista para subir a tu alojamiento. guardamos las tres últimas versiones": {
+"Each ZIP contains your whole App, ready to upload to your hosting. We keep the last three versions.": 1
+},
+"no necesitas descargar nada: aquí tienes el zip de cada versión por si quieres conservar una copia. guardamos las tres últimas": {
+"You do not need to download anything: the ZIP of each version is here in case you want to keep a copy. We keep the last three.": 1
+},
+"disponible desde": {
+"Available since": 1
+},
+"actualizada en tu dominio": {
+"Updated on your domain": 1
+},
+"zip": {
+"ZIP": 1
+},
+"la más reciente": {
+"Latest": 1
+},
+"ya no disponible": {
+"No longer available": 1
+},
+"solo conservamos el zip de las tres últimas versiones": {
+"We only keep the ZIP of the last three versions.": 1
+},
+"novedades de cada versión": {
+"What's new in each version": 1
+},
+"ver el historial completo": {
+"See the full history": 1
+},
+"lo que ha cambiado en la webapp en las últimas versiones. las que ya tiene tu app van marcadas": {
+"What has changed in the Webapp in the latest versions. The ones your App already has are marked.": 1
+},
+"en tu app": {
+"In your App": 1
+},
+"cumplimente los datos b&aacute;sicos del reto. una vez creada, podr&aacute; rellenar el resto de informaci&oacute;n concreta para este tipo de reto": {
+"Fill in the basic details of the challenge. Once created, you can complete the rest of the specific information for this type of challenge.": 1
+},
+"ir a la aventura": {
+"Go to the Adventure": 1
+},
+"código interno de localización del reto": {
+"Internal location code of the Challenge": 1
+},
+"código no válido: no puede empezar por número, ni contener símbolos no válidos": {
+"Invalid code: it cannot start with a number or contain invalid symbols.": 1
+},
+"requiere localización": {
+"Requires location": 1
+},
+"el participante debe de estar en el sitio físicamente a una distancia mínima de": {
+"The participant must be physically at the location within a minimum distance of": 1
+},
+"metros": {
+"meters": 1
+},
+"opción válida únicamente para localizaciones de tipo 'geolocalización' sin qr": {
+"Option valid only for Locations of type 'Geolocation' without QR": 1
+},
+"puntos localización": {
+"Location points": 1
+},
+"es de ejecución única": {
+"One-time execution": 1
+},
+"el participante debe de realizar el reto obligatoriamente una vez que entra en él. en caso de que abandone el reto sin haber hecho ninguna acción, se considerará como fallo y se marcará como realizado": {
+"The participant must complete the challenge as soon as they enter it. If they leave the challenge without taking any action, it will be considered a failure and marked as completed.": 1
+},
+"cuenta atrás (en segundos)": {
+"Countdown (in seconds)": 1
+},
+"el jugador debe de realizar el reto antes de los segundos estipulados. si se deja en -1 segundos, este parámetro no se aplica": {
+"The player must complete the challenge within the allotted seconds. If set to -1, this parameter does not apply.": 1
+},
+"valor no válido: debe de ser un número": {
+"Invalid value: must be a number": 1
+},
+"imagen en la cabecera (detalle)": {
+"Header image (Detail)": 1
+},
+"escriba una descripción para este reto": {
+"Enter a description for this challenge": 1
+},
+"objetos asociados a esta reto": {
+"Items associated with this challenge": 1
+},
+"para que funcione esta opción, el tipo de localización debe de ser solo 'geolocalización' (sin qr)": {
+"For this option to work, the Location type must be 'Geolocation' only (without QR).": 1
+},
+"el reto es visible": {
+"The challenge is visible": 1
+},
+"especifica la fecha a partir de la cual el reto será visible": {
+"Specify the date from which the challenge will be visible": 1
+},
+"el reto es jugable": {
+"The challenge is playable": 1
+},
+"el reto será jugable a partir de": {
+"The challenge will be playable from": 1
+},
+"el reto será jugable hasta": {
+"The challenge will be playable until": 1
+},
+"visualizar localización": {
+"View Location": 1
+},
+"si el reto está localizado, visualizar el icono de localización en la app": {
+"If the challenge has a location, display the location icon in the App.": 1
+},
+"crear nuevo reto": {
+"Create new Challenge": 1
+},
+"no hay ningún idioma definido para este reto. debe de crear un idioma y escribir un título para este reto": {
+"No language is defined for this Challenge. You must create a language and provide a Title for this Challenge.": 1
+},
+"reto #{{pruebaid}} creado correctamente": {
+"Challenge #{{pruebaid}} created successfully": 1
+},
+"¿seguro que quiere eliminar este reto? esta acción no se puede deshacer": {
+"Are you sure you want to delete this Challenge? This action cannot be undone.": 1
+},
+"selecciona un tipo de fondo para el listado de este reto": {
+"Select a background type for the listing of this Challenge...": 1
+},
+"color propio": {
+"Own color": 1
+},
+"imagen cabecera de reto": {
+"Challenge header image": 1
+},
+"color heredado de misión": {
+"Color inherited from Mission": 1
+},
+"activar para bloquear el reto con un código que el participante deberá introducir o escanear (qr)": {
+"Enable to lock the Challenge with a code that the participant must enter or scan (QR)": 1
+},
+"el participante debe introducir un código o escanear un qr para desbloquear el reto": {
+"The participant must enter a code or scan a QR to unlock the Challenge": 1
+},
+"códigos de bloqueo": {
+"Lock codes": 1
+},
+"si pones el id de un video de youtube, se visualizará ese vídeo en la cabecera del reto": {
+"If you enter a YouTube Video ID, that video will be displayed in the Challenge header.": 1
+},
+"activar para bloquear el reto con una llave digital que el participante deberá poseer": {
+"Enable to lock the Challenge with a Digital Key that the participant must own": 1
+},
+"el participante debe poseer la llave digital seleccionada para desbloquear el reto": {
+"The participant must own the selected Digital Key to unlock the Challenge": 1
+},
+"el reto no aparecerá en los listados del player hasta que consiga la llave (o un compañero de clan, si la llave comparte el desbloqueo con el clan)": {
+"The Challenge will not appear in the Player's lists until they get the key (or a Clan mate does, if the key shares the unlock with the Clan).": 1
+},
+"llave digital": {
+"Digital Key": 1
+},
+"selecciona la llave": {
+"Select the Key...": 1
+},
+"crea primero un objeto digital de tipo llave en esta aventura": {
+"First create a digital object of type Key in this Adventure.": 1
+},
+"modo de bloqueo": {
+"Lock mode": 1
+},
+"las llaves no se aplican en sesiones live (arena)": {
+"Keys do not apply in Live (Arena) sessions.": 1
+},
+"el reto es visible en el listado, con un icono de candado": {
+"The Challenge is visible in the list, with a padlock icon": 1
+},
+"el reto está oculto en el listado hasta que el player tenga la llave": {
+"The Challenge is hidden in the list until the player holds the key": 1
+},
+"al abrirla, este reto se abre también para los compañeros de clan del player (solo en aventuras por equipos)": {
+"When opened, this Challenge also opens for the player's Clan mates (Team mode Adventures only)": 1
+},
+"si la misión de este reto tiene desactivado «mostrar detalle del reto», el jugador entra directo a la mecánica y no verá este vídeo (salvo que el reto esté geolocalizado)": {
+"If this Challenge's Mission has “Show Challenge detail” disabled, the player goes straight to the mechanic and will NOT see this video (unless the Challenge is geolocated).": 1
+},
+"ficha": {
+"Details": 1
+},
+"configuración del reto": {
+"Challenge settings": 1
+},
+"este reto aún no tiene objetos": {
+"This Challenge has no Objects yet": 1
+},
+"no visible": {
+"Not visible": 1
+},
+"no jugable": {
+"Not playable": 1
+},
+"textos de la mecánica": {
+"Mechanic texts": 1
+},
+"traducciones de la mecánica": {
+"Mechanic translations": 1
+},
+"textos propios de la mecánica en cada idioma: enunciado, respuestas": {
+"Mechanic-specific texts in each language: question, answers…": 1
+},
+"texto que se publicará en las redes sociales, en cada idioma": {
+"Text that will be posted on social networks, in each language.": 1
+},
+"premio en el mapa": {
+"Prize on the map": 1
+},
+"qué ve el player en el mapa sobre el punto de este reto. solo afecta a los retos que tienen localización y dan algún objeto": {
+"What the Player sees on the map over this Challenge's point. It only affects Challenges that have a location and give at least one Object.": 1
+},
+"como la aventura": {
+"Same as the Adventure": 1
+},
+"localización, mapa imagen o lugar geográfico principal": {
+"Location, image map, or primary geographic place": 1
+},
+"tipo de localización": {
+"Type of location": 1
+},
+"debes de crear y asociar una localización": {
+"You must create and associate a location": 1
+},
+"seleccione un tipo de localización": {
+"Select a type of Location...": 1
+},
+"crear localización y vincular": {
+"Create and Link Location": 1
+},
+"actualizar localización": {
+"Update Location": 1
+},
+"eliminar localización": {
+"Delete Location": 1
+},
+"códigos qr": {
+"QR Codes:": 1
+},
+"escriba un código qr en cada línea": {
+"Enter one QR code per line": 1
+},
+"identificador no válido: no puede empezar por número, ni contener símbolos no válidos": {
+"Invalid identifier: it cannot start with a number or contain invalid symbols.": 1
+},
+"mapa de imagen": {
+"Image map:": 1
+},
+"altitud": {
+"Altitude": 1
+},
+"si no se asigna ningún mapa, la app no mostrará el icono de mapa. para mostrar un mapa con los puntos de los retos geolocalizados, crea un mapa de tipo heredado": {
+"If no Map is assigned, the app will NOT show the Map icon. To display a map with the points of the geolocated Challenges, create a Map of type Inherited.": 1
+},
+"biblioteca": {
+"Media Library": 1
+},
+"imagen guardada": {
+"Image saved": 1
+},
+"se ha creado la imagen del mapa correctamente": {
+"Image map created successfully.": 1
+},
+"mapa asociado": {
+"Associated Map": 1
+},
+"mapa #{{mapaid}} asociado correctamente": {
+"Map #{{mapaId}} associated successfully": 1
+},
+"localización asociada": {
+"Associated Location": 1
+},
+"localización #{{mapaid}} asociada correctamente": {
+"Location #{{mapaId}} associated successfully": 1
+},
+"mapa no creado": {
+"Map NOT Created": 1
+},
+"no se puede crear el mapa: el campo \"identificador\" es obligatorio": {
+"Cannot create Map: the 'Identifier' field is required.": 1
+},
+"no se puede crear el mapa: el campo \"identificador\" no puede ser un número": {
+"Cannot create Map: the 'Identifier' field cannot be a number.": 1
+},
+"imagen del mapa": {
+"Image map": 1
+},
+"debe de subir la imagen para poderla asociar al mapa": {
+"You must upload the image to associate it with the map.": 1
+},
+"no se puede crear el mapa: los campos latitud y longitud son obligatorios": {
+"Cannot create Map: the latitude and longitude fields are required.": 1
+},
+"mapa creado": {
+"Map Created": 1
+},
+"mapa #{{mapaid}} creado correctamente": {
+"Map #{{mapaId}} created successfully": 1
+},
+"localización creada": {
+"Location Created": 1
+},
+"localización #{{mapaid}} creada correctamente": {
+"Location #{{mapaId}} created successfully": 1
+},
+"mapa no actualizado": {
+"Map NOT Updated": 1
+},
+"no se puede actualizar el mapa: el campo \"identificador\" es obligatorio": {
+"Cannot update Map: the 'Identifier' field is required.": 1
+},
+"no se puede actualizar el mapa: los campos latitud y longitud son obligatorios": {
+"Cannot update Map: the latitude and longitude fields are required.": 1
+},
+"mapa actualizado": {
+"Map Updated": 1
+},
+"mapa #{{mapaid}} actualizado correctamente": {
+"Map #{{mapaId}} updated successfully": 1
+},
+"localización actualizada": {
+"Location Updated": 1
+},
+"localización #{{mapaid}} actualizada correctamente": {
+"Location #{{mapaId}} updated successfully": 1
+},
+"mapa eliminado": {
+"Map Deleted": 1
+},
+"mapa eliminado y desvinculado correctamente": {
+"Map deleted and unlinked successfully": 1
+},
+"localización eliminada": {
+"Location Deleted": 1
+},
+"localización eliminada y desvinculada correctamente": {
+"Location deleted and unlinked successfully": 1
+},
+"mapa desvinculado": {
+"Map Unlinked": 1
+},
+"mapa desvinculado correctamente": {
+"Map unlinked successfully": 1
+},
+"geolocalización": {
+"Geolocation": 1
+},
+"mapa imagen": {
+"Image map": 1
+},
+"mapa imagen (indoor)": {
+"Image map (Indoor)": 1
+},
+"mapa imagen y qr": {
+"Image map and QR": 1
+},
+"geolocalización y qr": {
+"Geolocation and QR": 1
+},
+"heredado (puntos de los retos geolocalizados)": {
+"Inherited (points of geolocated Challenges)": 1
+},
+"mapa heredado": {
+"Inherited Map": 1
+},
+"el mapa heredado se compone automáticamente con los puntos de todos los retos geolocalizados de la aventura (localización de tipo geolocalización o geolocalización + qr) más los pois. solo necesitas darle un identificador": {
+"The Inherited map is automatically composed of the points of all geolocated Challenges of the Adventure (Location of type Geolocation or Geolocation + QR) plus the POIs. You only need to give it an identifier.": 1
+},
+"el mapa heredado se compone automáticamente con los puntos de los retos geolocalizados de esta misión (localización de tipo geolocalización o geolocalización + qr) más los pois de la aventura. solo necesitas darle un identificador": {
+"The Inherited map is automatically composed of the points of the geolocated Challenges of this Mission (Location of type Geolocation or Geolocation + QR) plus the Adventure POIs. You only need to give it an identifier.": 1
+}
+}

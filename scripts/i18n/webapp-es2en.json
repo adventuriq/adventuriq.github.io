@@ -1,0 +1,1290 @@
+{
+"adelante": {
+"Go": 1
+},
+"finalizada": {
+"Finished": 1
+},
+"comprobar": {
+"Check": 1
+},
+"contraseña": {
+"Password": 1
+},
+"¡correcto!": {
+"That's right!": 1,
+"Correct!": 1
+},
+"entendido": {
+"Got it": 1
+},
+"la misión no es jugable": {
+"This Mission is not playable yet.": 1,
+"This Mission is not playable.": 1
+},
+"mis aventuras": {
+"My Adventures": 1
+},
+"no perteneces a ningún equipo": {
+"You don't belong to any Team.": 1
+},
+"jugar sin conexión": {
+"Playing offline": 1,
+"Play offline": 1
+},
+"abierta": {
+"Opened": 1
+},
+"abre": {
+"Opens": 1
+},
+"abrir": {
+"Open": 1
+},
+"acceder": {
+"Go": 1
+},
+"aceptar": {
+"Accept": 1
+},
+"acepto la política de privacidad": {
+"I accept the Privacy Policy": 1
+},
+"activar sonido": {
+"Turn sound on": 1
+},
+"actualizado correctamente": {
+"Updated successfully": 1
+},
+"añadir aventura": {
+"Add Adventure": 1
+},
+"ahora perteneces al clan": {
+"Joined to Team:": 1
+},
+"alias": {
+"Alias": 1
+},
+"añadir": {
+"ADD": 1
+},
+"actualizando la app": {
+"Updating the app…": 1
+},
+"hay una versión nueva de la app": {
+"A new version of the app is available.": 1
+},
+"archivo no válido o el usuario ha cancelado la acción": {
+"Invalid file or the user canceled this action.": 1
+},
+"atención": {
+"Warning": 1
+},
+"atrás": {
+"Back": 1
+},
+"audio descripción": {
+"Audio Description": 1
+},
+"aún no tienes ninguna llave": {
+"You don't have any keys yet": 1
+},
+"avatar actualizado": {
+"Avatar updated": 1
+},
+"aventura añadida correctamente": {
+"Adventure added succesfully.": 1
+},
+"¡aventura completada!": {
+"ADVENTURE COMPLETED!": 1
+},
+"aventura en modo edición. no se ha añadido al listado": {
+"The Adventure is in DRAFT mode. It can't be added to your list.": 1
+},
+"aventura finalizada": {
+"Adventure Ended.": 1
+},
+"aventuras": {
+"Adventures": 1
+},
+"cerrar todos": {
+"Close all": 1
+},
+"en curso": {
+"In progress": 1
+},
+"no jugada": {
+"Not played": 1
+},
+"nueva": {
+"New": 1
+},
+"actualizar": {
+"Update": 1
+},
+"algo no ha ido bien en esta pantalla": {
+"Something went wrong on this screen": 1
+},
+"buscando tu posición": {
+"Finding your location…": 1
+},
+"ir a mis aventuras": {
+"Go to my Adventures": 1
+},
+"tu jugada está guardada en el dispositivo y se enviará sola": {
+"Your play is saved on this device and will be sent automatically.": 1
+},
+"no hay nada que mostrar ahora mismo": {
+"There is nothing to show right now.": 1
+},
+"no hemos podido mostrar este contenido": {
+"We couldn't show this content.": 1
+},
+"recargar la app": {
+"Reload the app": 1
+},
+"seguir esperando": {
+"Keep waiting": 1
+},
+"está tardando más de lo normal": {
+"This is taking longer than usual…": 1
+},
+"tu progreso está a salvo": {
+"Your progress is safe.": 1
+},
+"volver a las misiones": {
+"Back to Missions": 1
+},
+"buscar": {
+"Search...": 1
+},
+"cambiar contraseña": {
+"Change password": 1
+},
+"cambiar foto/vídeo": {
+"Change Photo/Video": 1
+},
+"cancelar": {
+"Cancelar": 1
+},
+"cargando": {
+"Loading...": 1
+},
+"cargando la aventura": {
+"Loading the Adventure…": 1
+},
+"cargando datos de la aventura": {
+"Loading adventure data...": 1
+},
+"cerrar": {
+"Close": 1
+},
+"chat": {
+"Chat": 1
+},
+"clan": {
+"Team": 1
+},
+"clan seleccionado": {
+"Selected Team": 1
+},
+"clasif. equipos": {
+"Team Ranking": 1
+},
+"clasificación": {
+"Ranking": 1
+},
+"clasificación hoy": {
+"Today's Ranking": 1
+},
+"código": {
+"Code": 1
+},
+"¡código incorrecto!": {
+"Incorrect code!": 1
+},
+"colgar": {
+"Hung up": 1
+},
+"próximamente": {
+"Coming soon": 1
+},
+"cómo llegar": {
+"Directions": 1
+},
+"compartir foto/vídeo": {
+"Share Photo/Video": 1
+},
+"comprobando respuesta": {
+"Checking answer...": 1
+},
+"comprobando seguridad": {
+"Checking security": 1
+},
+"comprobar código": {
+"Check code": 1
+},
+"comprobar qr": {
+"Check QR": 1
+},
+"con llave": {
+"Locked": 1
+},
+"continuar": {
+"Continue": 1
+},
+"contraseña actual": {
+"Current password": 1
+},
+"la contraseña actual no es correcta": {
+"Current password is incorrect": 1
+},
+"contraseña actualizada": {
+"Password updated": 1
+},
+"crear cuenta": {
+"Create Account": 1
+},
+"crear una cuenta": {
+"Register": 1
+},
+"crono": {
+"CRONO": 1
+},
+"de": {
+" of ": 1
+},
+"debe de aceptar nuestra política de privacidad": {
+"You must accept our privacy policy.": 1
+},
+"demasiado corto": {
+"Too short": 1
+},
+"desunirme": {
+"Desunirme": 1
+},
+"detener": {
+"Stop": 1
+},
+"dirección de correo - email": {
+"email address": 1
+},
+"editar email": {
+"Edit email": 1
+},
+"editar nickname": {
+"Edit nickname": 1
+},
+"editar nombre": {
+"Edit name": 1
+},
+"el código no puede ser un valor vacío": {
+"The code can't be a empty value.": 1
+},
+"el nickname es obligatorio": {
+"The nickname is required.": 1
+},
+"el nickname no puede estar vacío": {
+"The nickname cannot be empty": 1
+},
+"el nombre es obligatorio": {
+"The name is required.": 1
+},
+"el usuario/contraseña no son válidos": {
+"The user/password are incorrect.": 1
+},
+"eliminando datos de la aventura": {
+"Deleting adventure data...": 1
+},
+"e-mail": {
+"e-mail": 1
+},
+"email no válido": {
+"Invalid email": 1
+},
+"enfoque al qr. si no aparece la cámara, cierre con el icono de cámara y vuelva a hacer click al botón comprobar qr": {
+"Focus the camera towards the QR.\n\nIf the camera does'nt appears, close this message through the camera icon up on the left corner and click again on the 'Scan QR' button.\n\n": 1
+},
+"enviando": {
+"Sending…": 1
+},
+"equipo": {
+"Team": 1
+},
+"error": {
+"Error": 1
+},
+"error añadiendo este gamepin": {
+"Error adding this GamePIN": 1
+},
+"error con tu conexión a internet": {
+"Error with your Internet connection": 1
+},
+"error de conexión con el servidor": {
+"Could not connect to the server.": 1
+},
+"error obteniendo datos": {
+"Error processing data.": 1
+},
+"escanear qr": {
+"Scan QR": 1
+},
+"escriba su respuesta": {
+"Write your answer here": 1
+},
+"escribe tu nickname para entrar en la aventura": {
+"Type your nickname to join the Adventure": 1
+},
+"escribe tu respuesta": {
+"Type your answer…": 1
+},
+"escribe una respuesta antes de comprobar": {
+"Type an answer before checking.": 1
+},
+"estado conexión": {
+"Connection status: ": 1
+},
+"estás a": {
+"You're at: ": 1
+},
+"este campo no puede estar vacío": {
+"This field cannot be empty": 1
+},
+"este contenido está bloqueado por una llave digital": {
+"This content is locked by a digital key": 1
+},
+"este reto no es jugable": {
+"This challenge is not playable.": 1
+},
+"¡felicidades! has conseguido algún premio :)": {
+"Congrats! you got some rewards :)": 1
+},
+"filtrar mensajes": {
+"Filtrar mensajes...": 1
+},
+"fin": {
+"End": 1
+},
+"final aventura": {
+"The End": 1
+},
+"archivo compartido correctamente!": {
+"File shared succesfully!": 1
+},
+"galería": {
+"Gallery": 1
+},
+"game pin no válido": {
+"Game PIN not valid": 1
+},
+"gamepin": {
+"GamePIN": 1
+},
+"gamepin o enlace": {
+"GamePIN or link": 1
+},
+"generando tu código": {
+"Generating your code...": 1
+},
+"gps": {
+"GPS": 1
+},
+"guardando la foto": {
+"Saving the photo…": 1
+},
+"guardar": {
+"Save": 1
+},
+"he olvidado la contraseña": {
+"I forgot my password": 1
+},
+"bitácora": {
+"Binnacle": 1
+},
+"idioma": {
+"Language": 1
+},
+"idioma actualizado": {
+"Language updated": 1
+},
+"idioma de aventuras": {
+"Adventures lang": 1
+},
+"idioma interfaz app": {
+"App interface lang": 1
+},
+"info": {
+"Info": 1
+},
+"ingresa tu token de acceso": {
+"Enter your access token": 1
+},
+"inicio": {
+"Start": 1
+},
+"icono en tu pantalla de inicio": {
+"Icon on your home screen": 1
+},
+"más espacio de juego, sin barra del navegador": {
+"More playing space, no browser bar": 1
+},
+"carga más rápida y uso offline": {
+"Faster launches and offline-ready": 1
+},
+"instalar": {
+"Install": 1
+},
+"toca el botón compartir del navegador": {
+"Tap the browser's Share button": 1
+},
+"instalar en iphone/ipad": {
+"Install on iPhone/iPad": 1
+},
+"ahora no": {
+"Not now": 1
+},
+"instalar la app": {
+"Install the App": 1
+},
+"no volver a preguntar": {
+"Don't ask again": 1
+},
+"instala la app en tu dispositivo": {
+"Install the App on your device": 1
+},
+"introduce tu contraseña actual": {
+"Enter your current password": 1
+},
+"introduce el código": {
+"Enter the code": 1
+},
+"introduce el token de acceso": {
+"Enter the access token": 1
+},
+"introduce la nueva contraseña": {
+"Enter the new password": 1
+},
+"introduzca su contraseña": {
+"Enter your password": 1
+},
+"introduzca su email": {
+"Enter your email": 1
+},
+"ir al final": {
+"Skip to the end": 1
+},
+"ir al login": {
+"Go to Login": 1
+},
+"jugar": {
+"Play": 1
+},
+"la contraseña no puede estar vacía": {
+"Password can't be empty": 1
+},
+"la contraseña debe de coincidir": {
+"The password must match": 1
+},
+"la respuesta correcta era": {
+"The correct answer is:": 1
+},
+"las contraseñas no coinciden": {
+"Passwords do not match": 1
+},
+"listado de misiones actualizado": {
+"Mission list updated...": 1
+},
+"listado de retos actualizado": {
+"Challenge list updated.": 1
+},
+"espera al siguiente reto": {
+"Wait for the next challenge...": 1
+},
+"¡estás dentro!": {
+"You're in!": 1
+},
+"incorrecto": {
+"Incorrect": 1
+},
+"unirse a la partida": {
+"Join the game": 1
+},
+"mira la pantalla grande": {
+"Look at the big screen": 1
+},
+"la misión va a empezar": {
+"The Mission is about to start": 1
+},
+"misión finalizada": {
+"Mission complete": 1,
+"Mission Finished": 1
+},
+"partida en directo": {
+"Live game": 1
+},
+"la partida ya ha comenzado": {
+"The game has already started": 1
+},
+"no es posible unirse una vez ha empezado": {
+"You can't join once it has started.": 1
+},
+"puntos": {
+"points": 1
+},
+"reentrar": {
+"Rejoin": 1
+},
+"¡respuesta enviada!": {
+"Answer sent!": 1
+},
+"salir": {
+"Exit": 1
+},
+"¡sesión finalizada!": {
+"Session finished!": 1
+},
+"¡tiempo agotado!": {
+"Time's up!": 1
+},
+"tu posición": {
+"Your position": 1
+},
+"llave digital": {
+"Digital Key": 1
+},
+"obtenida el": {
+"Obtained on": 1
+},
+"llavero": {
+"Keychain": 1
+},
+"locked": {
+"locked": 1
+},
+"logout": {
+"Logout": 1
+},
+"mail enviado": {
+"Email sent": 1
+},
+"mapa": {
+"Map": 1
+},
+"calidad del mapa": {
+"Map quality": 1
+},
+"ajustada para que el mapa vaya fluido": {
+"Adjusted so the map runs smoothly": 1
+},
+"calidad alta": {
+"High quality": 1
+},
+"calidad automática": {
+"Automatic quality": 1
+},
+"calidad baja": {
+"Low quality": 1
+},
+"calidad media": {
+"Medium quality": 1
+},
+"mapa clásico": {
+"Classic map": 1
+},
+"¡has llegado!": {
+"You have arrived!": 1
+},
+"mapa ilustrado": {
+"Illustrated map": 1
+},
+"mi posición": {
+"My position": 1
+},
+"objeto": {
+"Object": 1
+},
+"aquí hay un premio sorpresa": {
+"There is a surprise prize here": 1
+},
+"aquí puedes conseguir": {
+"Here you can get": 1
+},
+"ver todos los puntos": {
+"See all points": 1
+},
+"media de votos": {
+"Vote average": 1
+},
+"mensaje": {
+"Message": 1
+},
+"menú": {
+"Menu": 1
+},
+"metros": {
+" meters.": 1
+},
+"metros de distancia": {
+" meters or less.\n\n": 1
+},
+"mi clan": {
+"My Team": 1
+},
+"mi código qr": {
+"My QR code": 1
+},
+"miembros": {
+"Members: ": 1
+},
+"mínimo 3 caracteres": {
+"Minimum 3 characters": 1
+},
+"mínimo 6 caracteres": {
+"Minimum 6 characters": 1
+},
+"participaciones, progreso y objetos conseguidos": {
+"Participations, progress and rewards obtained": 1
+},
+"todavía no has conseguido ningún objeto": {
+"You have not earned any Items yet.": 1
+},
+"¡misión completada!": {
+"Mission Completed!": 1
+},
+"misión no jugable": {
+"Mission not playable": 1
+},
+"enhorabuena, has finalizado la misión": {
+"Congrats! You've finished this Mission.": 1
+},
+"el plazo para jugar esta misión ha terminado": {
+"The time to play this Mission is over.": 1
+},
+"misiones": {
+"Missions": 1
+},
+"misiones finalizadas": {
+"Missions completed": 1
+},
+"motivo del voto (opcional)": {
+"Reason (optional)": 1
+},
+"muro": {
+"Wall": 1
+},
+"nadie ha jugado hoy": {
+"Nobody has played today.": 1
+},
+"nadie ha jugado todavía": {
+"There are no players yet.": 1
+},
+"ir con google maps": {
+"Go with Google Maps": 1
+},
+"necesitas esta llave digital para entrar": {
+"You need this digital key to enter": 1
+},
+"nickname": {
+"Nickname": 1
+},
+"nickname no válido": {
+"Invalid nickname": 1
+},
+"ese nickname ya está cogido por otro usuario": {
+"This nickname is already taken": 1
+},
+"¡no es correcto!": {
+"That's wrong!": 1
+},
+"todavía no has entrado en ninguna aventura": {
+"You haven't joined any adventure yet": 1
+},
+"no hay aventuras por aquí": {
+"There are no Adventures here :/": 1
+},
+"no hay imágenes": {
+"There are no images.": 1
+},
+"no hay jugadores": {
+"There are no players": 1
+},
+"no hay misiones por aquí": {
+"There are no Missions here.": 1
+},
+"no hay ranking para esta misión": {
+"There are no rankings for this mission.": 1
+},
+"no hay nada por aquí": {
+"There are no items here.": 1
+},
+"no hay respuestas creadas para este reto": {
+"There are no answers for this challenge.": 1
+},
+"no hay retos por aquí": {
+"There are no challenges yet.": 1
+},
+"no se ha podido calcular tu posición": {
+"Unable to get your Location.": 1
+},
+"no se han podido cargar las estadísticas": {
+"Couldn't load the statistics.": 1
+},
+"no se ha podido encontrar la aventura": {
+"Couldn't find the adventure.": 1
+},
+"no se ha podido guardar el idioma": {
+"Couldn't save the language": 1
+},
+"no se ha podido guardar. inténtalo de nuevo": {
+"Couldn't save. Please try again.": 1
+},
+"no se ha podido subir la imagen": {
+"Couldn't upload the image": 1
+},
+"nombre": {
+"Name": 1
+},
+"nube de palabras": {
+"Word Cloud": 1
+},
+"enviar palabra": {
+"Send word": 1
+},
+"escribe una sola palabra": {
+"Write a single word": 1
+},
+"participantes": {
+"participants": 1
+},
+"selecciona un reto para ver su nube de palabras": {
+"Select a challenge to see its word cloud": 1
+},
+"solo una palabra": {
+"Only one word": 1
+},
+"nueva contraseña": {
+"New password": 1
+},
+"objeto en tu baúl": {
+"item in your chest": 1
+},
+"objetos del baúl": {
+"Chest Items": 1
+},
+"objetos en tu baúl": {
+"items in your chest": 1
+},
+"objetos obtenidos": {
+"Rewards obtained": 1
+},
+"actualizar descarga": {
+"Update download": 1
+},
+"¡aventura finalizada!": {
+"Adventure completed!": 1
+},
+"borrar descarga": {
+"Delete download": 1
+},
+"continuar sin descargar": {
+"Continue without downloading": 1
+},
+"descargada": {
+"Downloaded": 1
+},
+"descargando": {
+"Downloading…": 1
+},
+"descargar": {
+"Download": 1
+},
+"se guardarán en este dispositivo todos los contenidos de la aventura (textos, imágenes, audios y vídeos) para que puedas jugarla aunque no tengas cobertura. tu progreso se enviará automáticamente cuando vuelvas a tener internet. seguirán necesitando conexión: los vídeos de youtube, los contenidos externos incrustados, los mapas, el modo arena, el muro, la galería y las votaciones": {
+"All the Adventure contents (texts, images, audio and video) will be saved on this device so you can play it without coverage. Your progress will be sent automatically when you are back online.\n\nStill need a connection: YouTube videos, embedded external content, maps, Arena Mode, the Wall, the Gallery and voting.": 1
+},
+"descargar para jugar sin conexión": {
+"Download to play offline": 1
+},
+"descargas": {
+"Downloads": 1
+},
+"descartar": {
+"Discard": 1
+},
+"no hay espacio suficiente en el dispositivo": {
+"There is not enough space on the device.": 1
+},
+"calculando el tiempo": {
+"Working out the time…": 1
+},
+"casi listo": {
+"Almost done": 1
+},
+"quedan más de 10 minutos": {
+"More than 10 minutes left": 1
+},
+"queda menos de 1 minuto": {
+"Less than 1 minute left": 1
+},
+"quedan menos de 30 segundos": {
+"Less than 30 seconds left": 1
+},
+"terminando": {
+"Finishing…": 1
+},
+"no volver a mostrar este aviso": {
+"Don't show this message again": 1
+},
+"consejo: instala la app en la pantalla de inicio para que el dispositivo no borre las descargas": {
+"Tip: install the app on your home screen so the device does not delete your downloads.": 1
+},
+"jugadas pendientes de enviar": {
+"Plays waiting to be sent": 1
+},
+"jugar sin descargar": {
+"Play without downloading": 1
+},
+"novedades al sincronizar": {
+"News after syncing": 1
+},
+"mientras jugabas sin conexión has conseguido": {
+"While you played offline you got:": 1
+},
+"has conseguido estos objetos digitales": {
+"You have obtained these Digital Objects:": 1
+},
+"descargando imágenes, audios y vídeos": {
+"Downloading images, audio and videos": 1
+},
+"calculando el tamaño": {
+"Working out the size": 1
+},
+"preparando misiones y retos": {
+"Preparing Missions and Challenges": 1
+},
+"preparando la aventura": {
+"Getting the Adventure ready": 1
+},
+"salir igualmente": {
+"Log out anyway": 1
+},
+"sin conexión": {
+"Offline": 1
+},
+"sincronizando": {
+"Syncing…": 1
+},
+"sincronizar ahora": {
+"Sync now": 1
+},
+"tu progreso ya está sincronizado": {
+"Your progress is now synced.": 1
+},
+"todo sincronizado": {
+"All synced": 1
+},
+"ver": {
+"View": 1
+},
+"ver en el baúl": {
+"See in the Chest": 1
+},
+"pantalla completa": {
+"Full screen": 1
+},
+"no hemos encontrado esta pantalla": {
+"We could not find this screen": 1
+},
+"para que se actualice tu avatar debes de cerrar el navegador/webapp y volverlo/a a abrir": {
+"Avatar will be updated when you close the browser/WebApp and reopen it.": 1
+},
+"pausar": {
+"Pause": 1
+},
+"perfil": {
+"Profile": 1
+},
+"cámara": {
+"Camera": 1
+},
+"ya lo he activado": {
+"I've enabled it": 1
+},
+"continuar igualmente": {
+"Continue anyway": 1
+},
+"activar": {
+"Enable": 1
+},
+"cómo activarlo": {
+"How to enable it": 1
+},
+"permisos del juego": {
+"Game permissions": 1
+},
+"ubicación (gps)": {
+"Location (GPS)": 1
+},
+"¡listo! permiso activado": {
+"Done! Permission enabled.": 1
+},
+"reactivar el permiso": {
+"Re-enable the permission": 1
+},
+"permisos de gps y cámara": {
+"GPS & camera permissions": 1
+},
+"no se ha podido iniciar la cámara": {
+"The camera could not be started.": 1
+},
+"bloqueado": {
+"Blocked": 1
+},
+"activado": {
+"Enabled": 1
+},
+"pendiente": {
+"Pending": 1
+},
+"jugadores": {
+"Players": 1
+},
+"ranking por equipos": {
+"Ranking by Teams": 1
+},
+"por favor, espere": {
+"PLease, wait...": 1
+},
+"por jugador/a": {
+"by Player": 1
+},
+"posición": {
+"Position": 1
+},
+"posición en ranking": {
+"Ranking position": 1
+},
+"sonidos": {
+"Sounds": 1
+},
+"progreso en esta misión": {
+"Mission progress": 1
+},
+"público": {
+"Público": 1
+},
+"puntos obtenidos": {
+"Points earned": 1
+},
+"ranking": {
+"Ranking": 1
+},
+"ranking de tu equipo": {
+"Ranking de tu Equipo": 1
+},
+"ranking global": {
+"Global Ranking": 1
+},
+"ranking misiones": {
+"Missions Ranking": 1
+},
+"rechazar": {
+"Decline": 1
+},
+"baúl": {
+"Chest": 1
+},
+"recordar": {
+"Remember": 1
+},
+"recuperar": {
+"Recover": 1
+},
+"recuperar contraseña": {
+"Reset my password": 1
+},
+"redimensionar contenido": {
+"Resize content": 1
+},
+"redirigiendo a la aventura": {
+"Redirecting to the adventure...": 1
+},
+"regalar": {
+"Give": 1
+},
+"buscar player": {
+"Search Player…": 1
+},
+"sí, regalar": {
+"Yes, give it": 1
+},
+"¿regalar este objeto?": {
+"Give this Item away?": 1
+},
+"ese player no está en esta aventura": {
+"That Player is not in this Adventure.": 1
+},
+"ya no tienes este objeto": {
+"You no longer have this Item.": 1
+},
+"ese código no es el qr de un player": {
+"That code is not a Player’s QR.": 1
+},
+"escanear su qr": {
+"Scan their QR": 1
+},
+"ningún player coincide con la búsqueda": {
+"No Player matches your search.": 1
+},
+"registro con google": {
+"Register with Google": 1
+},
+"registro de usuario": {
+"User register": 1
+},
+"reintentar": {
+"Retry": 1
+},
+"repita su contraseña": {
+"Repeat your password": 1
+},
+"repite la nueva contraseña": {
+"Repeat new password": 1
+},
+"reproducir": {
+"Play": 1
+},
+"¡has completado la aventura!": {
+"You have completed the Adventure!": 1
+},
+"has jugado todos los retos": {
+"You have played all the Challenges.": 1
+},
+"el plazo para jugar este reto ha terminado": {
+"The time to play this Challenge is over.": 1
+},
+"retos": {
+"Challenges": 1
+},
+"retos completados": {
+"Challenges completed": 1
+},
+"retos realizados": {
+"Challenges done": 1
+},
+"revocar voto": {
+"Revoke vote": 1
+},
+"compartir en mis redes": {
+"Share on my socials": 1
+},
+"descargar foto": {
+"Download photo": 1
+},
+"¡enlace recibido! publicación validada": {
+"Link received! Post validated.": 1
+},
+"enviar enlace": {
+"Send link": 1
+},
+"haz clic en el botón compartir: copiará automáticamente el texto que tienes que pegar en tu publicación": {
+"Tap the share button: it will automatically copy the text you need to paste into your post.": 1
+},
+"toca el cuadro de abajo para copiar el texto": {
+"Tap the box below to copy the text": 1
+},
+"pega aquí el enlace de tu publicación": {
+"Paste the link of your post here": 1
+},
+"pegar": {
+"Paste": 1
+},
+"toca para copiar el texto": {
+"Tap to copy the text": 1
+},
+"volver a compartir": {
+"Back to sharing": 1
+},
+"ya la he publicado": {
+"I have posted it": 1
+},
+"a pie": {
+"Walk": 1
+},
+"calculando la ruta": {
+"Calculating route…": 1
+},
+"distancia": {
+"Distance": 1
+},
+"empezar": {
+"Start": 1
+},
+"en bici": {
+"Bike": 1
+},
+"en coche": {
+"Drive": 1
+},
+"recalculando la ruta": {
+"Recalculating route…": 1
+},
+"salir de la navegación": {
+"Exit navigation": 1
+},
+"tiempo": {
+"Time": 1
+},
+"salir de pantalla completa": {
+"Exit full screen": 1
+},
+"¿salir del reto?": {
+"Leave the Challenge?": 1
+},
+"se abrirá también para tu clan": {
+"It will also open for your Clan": 1
+},
+"seguir jugando": {
+"Keep playing": 1
+},
+"selecciona tu voto": {
+"Select your vote": 1
+},
+"tiempo para seleccionar tu respuesta": {
+"Time to select your answer": 1
+},
+"seleccionar archivo": {
+"Choose your File": 1
+},
+"seleccionar foto/vídeo": {
+"Select Photo/Video": 1
+},
+"sign in with google": {
+"Sign in with Google": 1
+},
+"siguiente reto": {
+"Next Challenge": 1
+},
+"silenciar": {
+"Mute": 1
+},
+"sin objetos": {
+"No items yet": 1
+},
+"mías": {
+"Mine": 1
+},
+"subiendo archivo": {
+"Uploading file...": 1
+},
+"acerca de": {
+"About": 1
+},
+"cuenta": {
+"Account": 1
+},
+"mis objetos": {
+"My Items": 1
+},
+"preferencias": {
+"Preferences": 1
+},
+"qr": {
+"QR": 1
+},
+"términos y condiciones": {
+"Terms and conditions": 1
+},
+"¡tienes la llave! ábrela para entrar": {
+"You have the key! Open it to enter": 1
+},
+"¿tienes un gamepin, enlace o qr?": {
+"Do you have a GamePIN, link or QR?": 1
+},
+"toca para saltar": {
+"Tap to skip": 1
+},
+"todas": {
+"All": 1
+},
+"todos": {
+"All": 1
+},
+"token inválido o no encontrado": {
+"Invalid or not found token.": 1
+},
+"este token ya ha sido utilizado por otro jugador": {
+"This token has already been used by another player.": 1
+},
+"tu nombre de jugador/a": {
+"Your player's nickname": 1
+},
+"una vez": {
+"ONCE": 1
+},
+"unirme": {
+"Join": 1
+},
+"unirse a un equipo": {
+"Join to a Team": 1
+},
+"ver en google maps": {
+"Open in Google Maps": 1
+},
+"ver la bitácora": {
+"See the Binnacle": 1
+},
+"ver resultados": {
+"See results": 1
+},
+"ver retos": {
+"See Challenges": 1
+},
+"ver tu baúl de esta aventura": {
+"See your chest for this adventure": 1
+},
+"versión": {
+"Version": 1
+},
+"vídeo": {
+"Vídeo": 1
+},
+"volver": {
+"Back": 1
+},
+"volver a jugar": {
+"Play again": 1
+},
+"volver a reproducir": {
+"Play again": 1
+},
+"votaciones": {
+"Votes": 1
+},
+"votar": {
+"Vote": 1
+},
+"¡voto guardado!": {
+"Vote saved!": 1
+},
+"voto eliminado": {
+"Vote removed": 1
+},
+"ya usaste este voto en otro jugador": {
+"You already used this vote for another player": 1
+},
+"votos": {
+"votes": 1
+},
+"ya has realizado este reto": {
+"You'd already played at this challenge.": 1
+},
+"ya no perteneces a": {
+"Unjoined from Team: ": 1
+},
+"ya tengo cuenta: iniciar sesión": {
+"I already have an account: sign in": 1
+},
+"zona bloqueada": {
+"Locked area": 1
+}
+}
