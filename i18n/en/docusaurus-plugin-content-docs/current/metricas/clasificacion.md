@@ -23,7 +23,13 @@ The Ranking has a header with the Adventure's image and name, the **total number
 
 ![The Ranking in the Gamifier — header with the total number of players and Synchronize Ranking, filters shown as toggles and a table with the top three places in gold, silver and bronze](/img/gamifier-metricas-clasificacion-tabla.png)
 
-The table shows every Player who has interacted with the Adventure, sorted by total score in descending order. The top three places stand out with a **gold**, **silver** and **bronze** medal in the **Pos** column. The available columns are:
+The table shows **only the Players who have played at least one Challenge**. To see who has joined but not played, use the [quick filters](#quick-filters). The order is the same in the Gamifier and in the Webapp, also when there is a tie:
+
+1. More **points**.
+2. With the same points, less **playing time** (the sum of the time of the finished Challenges; one started and not finished counts as 0).
+3. If the time is also tied, whoever joined AdventuriQ first.
+
+The top three places stand out with a **gold**, **silver** and **bronze** medal in the **Pos** column. The available columns are:
 
 | Column | Description |
 |---|---|
@@ -60,7 +66,7 @@ The table also supports per-column filtering, using the **asterisk (*)** as a wi
 
 ### Synchronize Ranking
 
-The **"Synchronize Ranking"** button recalculates the positions and scores in the ranking. It is useful if the points settings of the Challenges have changed or if you suspect the data shown is out of sync with the real state of the game.
+The Ranking **keeps itself up to date**: if you correct the score of a Challenge, delete a play or a Player receives [votes](../aventuras/votaciones.md) with points, the change shows straight away. The **"Synchronize Ranking"** button recalculates positions and scores, and remains as an optional check if something doesn't add up.
 
 ### Terms and Conditions consent
 
@@ -99,6 +105,13 @@ The Player opens the Ranking from the **"Ranking"** tile in the [Logbook](../ave
 
 ![The Ranking in the Webapp — leaderboard with each Player's position, name and points, plus a bottom bar with the current Player's data](/img/webapp-bitacora-clasificacion.png)
 
+### Refreshing the list
+
+**Pull the list down** to update it. If the Player opens it again within a few minutes, they see the last copy instantly while it updates: a thin bar at the top shows it.
+
+<!-- 📸 CAPTURA PENDIENTE: /img/webapp-clasificacion-refrescar.png — Clasificación refrescándose al tirar hacia abajo -->
+<!-- 📸 CAPTURA PENDIENTE: /img/webapp-clasificacion-actualizando.png — Clasificación recién abierta con la barra fina de actualización arriba -->
+
 ### Fixed bottom bar
 
 At the bottom of the Ranking screen there is always a fixed bar with the current Player's data (position, name and points), so they can see where they stand without having to look for their name in the list.
@@ -110,7 +123,7 @@ The Player's Ranking has five tabs at the bottom that let you view the leaderboa
 | Tab | What it shows |
 |---|---|
 | **General** | Cumulative ranking of all Players, sorted by total score. |
-| **Daily** | Today's ranking — useful at multi-day events to see who is leading the day. |
+| **Daily** | Today's ranking — useful at multi-day events to see who is leading the day. It only shows those who have played that day. |
 | **Progress** | The Player's progress compared with everyone else (percentage of the Adventure completed). |
 | **List** | An alternative sorted list. |
 | **Global** | A global ranking that can include Players from all the GM's Adventures (if the option is turned on). |

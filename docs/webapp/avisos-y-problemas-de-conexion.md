@@ -26,6 +26,7 @@ Los avisos de la app aparecen **arriba, bajo la barra superior**, con texto gran
 | Tipo de aviso | Cómo se cierra |
 |---|---|
 | **Error o advertencia** (rojo o naranja) | **No desaparece solo**: se queda hasta que pulsas la **X**, para que lo leas con calma. |
+| **Éxito** (verde, con ✓) | Se cierra solo a los pocos segundos. Sale cuando algo ha ido bien: la Aventura se ha descargado, has cambiado tu idioma o tus datos, tu voto se ha guardado, te has unido a un Clan… |
 | **Informativo** | Se cierra solo a los pocos segundos. |
 
 - **Sin avisos repetidos.** Si el mismo aviso se repite, se muestra una sola vez con un contador (por ejemplo, «x3»).
@@ -33,6 +34,8 @@ Los avisos de la app aparecen **arriba, bajo la barra superior**, con texto gran
 - **Un aviso abierto no bloquea nada.** Puedes seguir usando la pantalla que hay debajo.
 
 ![Aviso rojo de la app bajo la barra superior, con el contador x2 y la X para cerrarlo](/img/webapp-avisos-contador.png)
+
+![Aviso verde de éxito: Idioma actualizado](/img/webapp-aviso-exito.png)
 
 <!-- 📸 CAPTURA PENDIENTE: /img/webapp-avisos-varios-cerrar-todos.png — Dos avisos abiertos a la vez con «N avisos más · Cerrar todos» -->
 
@@ -102,7 +105,7 @@ Cierra la app y vuelve a abrirla.
 
 ## 📍 Retos con GPS
 
-Mientras la app busca tu posición, te lo indica en pantalla. Si no la consigue, te explica qué hacer y puedes reintentarlo. Si el problema es el permiso de ubicación, consulta [Permisos de GPS y cámara](./recuperacion-permisos-gps-camara.md).
+Mientras la app busca tu posición, te lo indica en pantalla. Si no la consigue, te explica qué hacer y puedes reintentarlo. Si tu GPS tiene poca precisión, sal a un sitio abierto y pulsa **Volver a intentarlo** (ver [Ubicación del Reto](../retos/ubicacion-del-reto.md#como-lo-ve-el-player)). Si el problema es el permiso de ubicación, consulta [Permisos de GPS y cámara](./recuperacion-permisos-gps-camara.md).
 
 ## 🛠️ Para el Game Master
 

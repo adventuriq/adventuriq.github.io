@@ -13,6 +13,10 @@ Solo el **Game Master** puede crear nuevas Aventuras.
 
 Crear una Aventura es el primer paso para construir tu experiencia gamificada en AdventuriQ. El proceso se realiza desde el Gamifier mediante un asistente guiado de tres pasos que te llevará desde la selección de la licencia hasta tener tu Aventura lista para diseñar.
 
+:::tip ¿No ves alguna opción de este manual?
+El Gamifier tiene un **modo básico**, con lo imprescindible, y un **modo experto**, con todo. Si echas de menos una opción, activa el interruptor **«Modo experto»** de la barra superior (ver [Modo básico y modo experto](../gamifier/modo-basico-y-experto.md)).
+:::
+
 ## 📋 Antes de empezar
 
 Para crear una Aventura necesitas:
@@ -33,9 +37,13 @@ La tarjeta **Game Designers** funciona igual: cuenta las Licencias de Game Desig
 
 ![Tarjetas del resumen de tu cuenta en el listado de Aventuras: Mis Aventuras con el enlace + Nueva Aventura, Saldo de Tokens, Licencias Disponibles y Game Designers](/img/gamifier-listado-resumen-cuenta.png)
 
+Si todavía no tienes ninguna Aventura, el listado te da la bienvenida con los tres pasos para crear la primera y un botón grande **Nueva Aventura**. Si eres Game Designer, verás que debes esperar a que tu Game Master te asigne una.
+
+<!-- 📸 CAPTURA PENDIENTE: /img/gamifier-bienvenida-sin-aventuras.png — Listado de Aventuras vacío con la bienvenida (requiere una cuenta sin Aventuras) -->
+
 ### Seleccionar una Licencia
 
-Al hacer clic en **+ Nueva Aventura** se abre un modal con el listado de tus licencias disponibles. Selecciona la licencia que quieras asignar a tu nueva Aventura y haz clic en **Crear Aventura**.
+Al hacer clic en **+ Nueva Aventura** se abre la ventana **«Elige la licencia de tu Aventura»**, con el listado de tus licencias disponibles. Selecciona la que quieras asignar a tu nueva Aventura y haz clic en **Continuar**: se abre el asistente **Nueva Aventura**, con sus tres pasos.
 
 ![Modal de selección de licencia mostrando las licencias disponibles con columnas de ID, Tipo, Temporalidad y fecha de compra](/img/gamifier-crear-seleccionar-licencia.png)
 
@@ -58,7 +66,7 @@ La licencia queda vinculada a la Aventura en el momento de crearla. Puedes ver q
 
 ### 🌍 Con Plan Mundo: emitir la Licencia al crear la Aventura
 
-Si tienes un **Plan Mundo** activo, no necesitas comprar Licencias para crear Aventuras. Al pulsar **+ Nueva Aventura**, el modal muestra arriba un aviso con tu **Plan Mundo**: el nombre del plan, el espacio usado frente a su límite y la fecha de caducidad, junto al botón **Emitir Licencia Mundo**.
+Si tienes un **Plan Mundo** activo, no necesitas comprar Licencias para crear Aventuras. Al pulsar **+ Nueva Aventura**, la ventana muestra arriba un aviso con tu **Plan Mundo**: el nombre del plan, el espacio usado frente a su límite y la fecha de caducidad, junto al botón **Emitir Licencia Mundo**.
 
 ![Modal Crear Aventura con el aviso del Plan Mundo (nombre del plan, espacio usado frente al límite y caducidad) y el botón Emitir Licencia Mundo encima de la lista de licencias](/img/gamifier-crear-aventura-plan-mundo.png)
 
@@ -67,7 +75,7 @@ Si tienes un **Plan Mundo** activo, no necesitas comprar Licencias para crear Av
 
 ![Ventana Emitir Licencia Mundo con los datos del Plan y la elección del modo de juego Individual o Equipo](/img/gamifier-emitir-licencia-mundo.png)
 
-3. La nueva licencia aparece la primera de la lista y **ya seleccionada** (como Licencia anual del modo que hayas elegido): pulsa **Crear Aventura** y continúa con el asistente.
+3. La nueva licencia aparece la primera de la lista y **ya seleccionada** (como Licencia anual del modo que hayas elegido): pulsa **Continuar** y sigue con el asistente.
 
 ![Modal Crear Aventura con la licencia recién emitida, anual, seleccionada al principio de la lista y el botón Crear Aventura activo](/img/gamifier-crear-aventura-licencia-mundo-emitida.png)
 
@@ -99,12 +107,12 @@ Las Aventuras sin Licencia muestran **«Sin licencia asignada»**.
 
 El primer paso del asistente te pide configurar cuándo estará disponible tu Aventura y en qué idioma se mostrará por defecto.
 
-![Paso 1 del asistente: Fechas e idioma de la Aventura con campos de fecha de inicio, fin, idioma por defecto y zona horaria](/img/gamifier-wizard-paso1-fechas.png)
+![Paso 1 del asistente Nueva Aventura: fechas de inicio y fin, idioma por defecto y zona horaria](/img/gamifier-crear-paso1-fechas.png)
 
 | Campo | Obligatorio | Descripción |
 |---|---|---|
-| **Empieza** | Sí | Fecha y hora en que la Aventura se activará. Los Players no podrán jugar antes de esta fecha. |
-| **Acaba** | Sí | Fecha y hora en que la Aventura finalizará automáticamente. |
+| **Empieza** | Sí | Fecha y hora en que la Aventura se activará. Los Players no podrán jugar antes de esta fecha. Las horas van en formato 24 h. |
+| **Acaba** | Sí | Fecha y hora en que la Aventura finalizará automáticamente. Se propone 30 días después del inicio y no puede ser anterior a él. |
 | **Idioma por defecto** | Sí | Idioma principal de la Aventura. Determina en qué idioma verán el contenido los Players. Pulsa el botón **Idioma por defecto** y elígelo en la ventana de idiomas (con bandera, nombre, código y buscador). Puedes añadir más idiomas después desde el editor. |
 | **Zona Horaria** | No | Por defecto se establece en `Europe/Madrid (UTC+02:00)`. Ajústala si tu Aventura se juega en otra zona geográfica. |
 
@@ -133,44 +141,49 @@ Si necesitas que tu Aventura esté disponible en varios idiomas, podrás añadir
 
 Haz clic en **Siguiente →** para continuar.
 
-## 🏗️ Paso 3 — Estructura de la Aventura
+## 🏗️ Paso 3 — Cómo construirla {#como-construirla}
 
-El último paso te permite elegir cómo empezar a diseñar tu Aventura. Tienes dos opciones:
+El último paso te hace dos preguntas: si tu Aventura usa mapas y cómo quieres construirla.
 
-![Paso 3 del asistente: Estructura de la Aventura con dos opciones — Aventura en blanco y Generar estructura](/img/gamifier-wizard-paso3-estructura.png)
+![Paso 3 del asistente: ¿Tu Aventura necesita mapas?, las tres formas de construirla y el número de Misiones](/img/gamifier-crear-como-construirla.png)
 
-### Aventura en blanco
+### ¿Tu Aventura necesita mapas y Retos geolocalizados?
 
-Crea una Aventura vacía sin ningún contenido. Tú diseñarás las Misiones y los Retos desde cero. Es la opción recomendada si ya tienes claro lo que quieres construir.
+Elige **«Sí, con mapas»** si los Players tienen que ir a un sitio para jugar, o **«No, sin mapas»** si se juega desde cualquier lugar. Es obligatorio responder, pero [puedes cambiarlo cuando quieras](mapas-poi.md#usa-mapas).
 
-### Generar estructura
+### ¿Cómo quieres construirla?
 
-Genera automáticamente Misiones y Retos de ejemplo para que tengas una base sobre la que trabajar. Es útil si quieres explorar las posibilidades de la plataforma o necesitas un punto de partida rápido.
+| Opción | Qué hace | Cuándo elegirla |
+|---|---|---|
+| **Con el asistente, paso a paso** (recomendado) | Abre el [Constructor de Aventuras](constructor-de-aventuras.md), que te acompaña Misión a Misión y Reto a Reto. Solo te pide cuántas Misiones tendrá. | Es tu primera Aventura o quieres que te guíen. |
+| **Aventura en blanco** | Crea la Aventura vacía. Añades tú las Misiones y los Retos. | Ya tienes claro lo que quieres construir. |
+| **Generar estructura** | Crea de una vez Misiones y Retos con textos de ejemplo. | Quieres un punto de partida rápido o explorar la plataforma. |
 
-Al seleccionar **Generar estructura**, aparece un panel de configuración donde puedes indicar cuántos elementos crear:
+Con **Generar estructura** indicas cuántos elementos crear:
 
 | Parámetro | Descripción |
 |---|---|
-| **Núm. Misiones** | Cantidad de Misiones a generar. |
-| **Núm. Pregunta/Respuesta** | Retos de tipo Pregunta/Respuesta por Misión. |
-| **Núm. Check In** | Retos de tipo Llamada a la Acción por Misión. |
-| **Núm. Compartir Foto** | Retos de tipo Compartir Foto por Misión. |
-| **Núm. Respuesta Libre** | Retos de tipo Respuesta Libre por Misión. |
-| **Núm. Trivial** | Retos de tipo Preguntas Encadenadas por Misión. |
-| **Núm. PR en Trivial** | Preguntas dentro de cada Trivial. |
-| **Usar mapas Geolocalizados** | Si se activa, se generarán mapas GPS en lugar de mapas imagen. |
+| **Núm. Misiones** | Misiones a generar (1 de entrada, 30 como máximo). |
+| **Núm. Pregunta / Respuesta** | Retos de Pregunta / Respuesta (3 de entrada). |
+| **Núm. Llamada a la Acción** | Retos de Llamada a la Acción. |
+| **Núm. Subir Foto** | Retos de Subir Foto. |
+| **Núm. Respuesta Libre** | Retos de Respuesta Libre. |
+| **Núm. Preguntas Encadenadas** | Retos de Preguntas Encadenadas. |
+| **Núm. de preguntas en cada Preguntas Encadenadas** | Preguntas dentro de cada uno de esos Retos (50 como máximo). |
 
-Una vez elegida la opción, haz clic en **Crear Aventura** para finalizar.
+Las cantidades de Retos son el **total de la Aventura** (99 como máximo de cada tipo): se reparten por turnos entre las Misiones y quedan ya dentro de ellas, listos para que escribas su contenido.
 
-## ✅ Resultado: tu Aventura en estado Draft
+Cuando lo tengas, haz clic en **Crear Aventura** para finalizar.
 
-Tras hacer clic en **Crear Aventura**, el sistema muestra un mensaje de confirmación: **¡Aventura creada!** A continuación, se abre el editor de la Aventura con toda la configuración lista para que empieces a diseñar.
+## ✅ Resultado: tu Aventura en borrador
+
+Tras hacer clic en **Crear Aventura**, si elegiste el asistente se abre el [Constructor de Aventuras](constructor-de-aventuras.md). Con las otras dos opciones se abre la ficha de la Aventura, donde la tarjeta [Siguientes pasos](constructor-de-aventuras.md#siguientes-pasos) te dice por dónde seguir.
 
 ![Editor de la Aventura recién creada mostrando el estado Draft, fechas, idioma, zona horaria y la licencia asignada](/img/gamifier-aventura-creada-draft.png)
 
 Tu nueva Aventura se crea con estas características:
 
-- **Estado: Draft** — La Aventura no es visible para los Players hasta que la publiques.
+- **Estado: Borrador** (Draft) — La Aventura no es visible para los Players hasta que la publiques.
 - **GamePIN asignado** — Se genera automáticamente un código numérico de 9 dígitos que los Players usarán para unirse.
 - **Licencia vinculada** — La licencia que seleccionaste aparece en el apartado *Licencia de Aventura* del editor.
 - **Indicadores a cero** — Los contadores de jugadores empiezan todos en 0 porque aún no hay Players.
@@ -249,10 +262,11 @@ Si impartes la misma formación a varios grupos, clona la Aventura tras diseñar
 
 Con la Aventura creada, ya puedes empezar a diseñar su contenido:
 
-1. **[Configuración](configuracion.md)** — Ajusta los parámetros generales: visibilidad, controles del Player, condiciones de finalización, etc.
-2. **[Publicar Aventura](publicar-aventura.md)** — Cuando estés listo, cambia el estado de Draft a Published para que los Players puedan acceder.
-3. **Crear Misiones y Retos** — Empieza a diseñar la experiencia añadiendo Misiones y Retos a tu Aventura.
+1. **[Constructor de Aventuras](constructor-de-aventuras.md)** — Completa las Misiones y los Retos con el asistente, o créalos tú desde la ficha.
+2. **[Configuración](configuracion.md)** — Ajusta los parámetros generales: visibilidad, controles del Player, condiciones de finalización, etc.
+3. **[Comprobar Aventura](comprobar-aventura.md)** — Revisa de una vez todo lo que falta.
+4. **[Publicar Aventura](publicar-aventura.md)** — Cuando esté lista, publícala para que los Players puedan acceder.
 
 :::tip Prueba tu Aventura antes de publicar
-Mientras la Aventura esté en estado Draft, puedes probar los Retos tú mismo como Game Designer. Usa los botones **Eliminar mis jugadas** y **Eliminar mis objetos** del editor para reiniciar tus pruebas sin afectar a otros.
+Pulsa **«Probar como Player»** en la tarjeta Siguientes pasos: puedes jugarla aunque esté en Borrador y, como Game Master o Game Designer de la Aventura, no gastas Tokens. Usa los botones **Borrar mis jugadas** y **Borrar mis Objetos** de la ficha para reiniciar tus pruebas sin afectar a otros.
 :::

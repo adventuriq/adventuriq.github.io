@@ -41,6 +41,8 @@ Al hacer clic sobre un Objeto Digital del listado (o al crear uno nuevo), se abr
 
 **Traducciones:** el contenido del Objeto Digital (título, descripción e imagen/vídeo/audio) soporta hasta **10 idiomas** simultáneos. Cada traducción incluye un título, una descripción con editor HTML enriquecido y el contenido multimedia, que puede ser diferente para cada idioma. Para añadir un idioma, haz clic en **+ Nueva traducción**.
 
+**Etiquetas:** en cada traducción puedes ponerle **Tags** al Objeto, con **«Añadir Tag»** o **«Elegir Tag»**. Cada Tag es una pestaña del Baúl del Player. Ver [Etiquetar los Objetos con Tags](../aventuras/objetos-digitales.md#etiquetar-los-objetos-con-tags).
+
 ![Parte inferior del editor mostrando la previsualización de la imagen, los botones de gestión multimedia, y los botones Guardar y Eliminar](/img/gamifier-editor-objeto-digital-parte-inferior.png)
 
 **Acciones:** el botón **Guardar** guarda la configuración y el botón **Eliminar** borra el Objeto Digital de forma permanente junto con todas sus traducciones.
@@ -134,9 +136,11 @@ Combina condiciones de puntos y tiempo para crear Objetos "premium" que solo rec
 
 ## Cómo lo ve el Player 🎮
 
-Cuando el Player completa la Misión y cumple las Condiciones de Obtención de un Objeto Digital, este se presenta a pantalla completa con su imagen, título, descripción y un botón **Continuar** para avanzar. El Objeto también queda guardado en el **Baúl** del Player (accesible desde la Webapp). Si la Misión también tiene una [Notificación](./notificaciones.md) configurada, esta se muestra después de la entrega del Objeto.
+Cuando el Player completa la Misión y cumple las Condiciones de Obtención de un Objeto Digital, ve primero la animación de la Misión (un escudo plateado cuya bandera se convierte en medalla, que puede saltarse tocando la pantalla) y después el Objeto se presenta a pantalla completa con su imagen, título, descripción y un botón **Continuar** para avanzar. El Objeto también queda guardado en el **Baúl** del Player (accesible desde la Webapp). Si la Misión también tiene una [Notificación](./notificaciones.md) configurada, esta se muestra después de la entrega del Objeto.
 
 Cuando el Player consigue **varios Objetos a la vez**, **Continuar** pasa al siguiente y solo sale al llegar al último: los ve todos. Si el Reto que completa la Misión también da un Objeto, después del Objeto del Reto se muestran los de la Misión.
+
+![Animación de entrega de una Misión: escudo plateado con una bandera](/img/webapp-entrega-objetos-mision.png)
 
 ![Vista del Player — Objeto Digital entregado al completar una Misión, con imagen, ID, descripción y botón Continuar](/img/webapp-mision-objeto.png)
 

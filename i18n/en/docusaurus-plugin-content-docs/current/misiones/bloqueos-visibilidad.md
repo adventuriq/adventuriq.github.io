@@ -15,7 +15,7 @@ This page combines the **Game Master's view** (settings in the Gamifier) and the
 
 ## Controls available in the Gamifier 👑
 
-The visibility controls are in the **Options and availability** section of the Mission's details page (you can jump to it from the side index). They are all switches:
+The visibility controls are in the **Options and availability** section of the Mission's details page (you can jump to it from the side index). They are all switches. The visible, playable and Challenge detail ones, with their dates, are advanced: they are only shown in [expert mode](../gamifier/modo-basico-y-experto.md), or also in basic mode if they are already in use.
 
 | Control | Type | Description |
 |---|---|---|

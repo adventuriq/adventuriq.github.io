@@ -33,7 +33,11 @@ The Adventure page is long, so there is no need to scroll through it with the mo
 2. The page jumps straight to that section and the index highlights it so you know where you are.
 3. Edit what you need and click **Save Adventure** in the **fixed footer bar**, which stays with you as you scroll (next to **Delete Adventure**).
 
-The index groups the sections into blocks (**General**, **Access**, **Settings**, **Content**, **Gameplay** and **Missions, Challenges and Items**). Sections that do not apply to your Adventure do not appear in the index.
+The index groups the sections into blocks (**General**, **Access**, **Settings**, **Content**, **Gameplay** and **Missions, Challenges and Items**). Sections that do not apply to your Adventure do not appear in the index. In [basic mode](../gamifier/modo-basico-y-experto.md) the advanced ones are not shown either.
+
+If you try to leave a page with unfinished changes, the **"You have unsaved changes"** window tells you which sections they are in. Choose **Keep editing** to go back and save them, or **Leave without saving** to discard them.
+
+![You have unsaved changes window with the Keep editing and Leave without saving buttons](/img/gamifier-cambios-sin-guardar.png)
 
 :::tip Button colors
 Throughout the Gamifier, button colors have a fixed meaning: **green** to create or add, **blue** to modify or save, **orange** (and shades of violet, gray or cyan when there are several together) for other actions such as duplicating, viewing or downloading, and **red** to delete. Yes/no options are always **toggles**.
@@ -213,7 +217,7 @@ This section holds the toggles that control what the Player sees in their experi
 | **View Daily Ranking** | The day's ranking is hidden |
 | **View Chest** | The Player has no access to the Digital Object Chest |
 | **View Image Gallery** | The Gallery of shared photos is hidden |
-| **View Wall** | The activity Wall is hidden |
+| **View Wall** | The activity Wall is hidden ([expert mode](../gamifier/modo-basico-y-experto.md) option) |
 | **Replay** | The Player cannot restart the Adventure |
 | **Activate email sending** | Controls email notifications |
 | **Enable Word Cloud in logbook** | Shows or hides the Word Cloud in the Logbook |

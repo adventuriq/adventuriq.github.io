@@ -29,6 +29,20 @@ The **"Adventure Digital Objects"** section is at the bottom of the Adventure's 
 
 Each Digital Object is set up with an image (JPG, PNG, GIF), video (MP4), audio (MP3), multilingual translations (title, description with rich HTML) and, optionally, a **Unique code** to keep track of units handed out in the physical world. The Object editor is identical at all three levels — for a full description of every field, see [Digital Object editor](../misiones/objetos-digitales.md#digital-object-editor).
 
+### Labelling Objects with Tags
+
+Each Tag is a **tab in the Player's Chest**: it lets you group the Objects (Trophies, Clues, Discounts…). You set them in the **Tags** block of each of the Object's translations:
+
+![The Tags block of an Adventure Object with two Tags set and the Add Tag and Choose Tag buttons](/img/gamifier-objeto-aventura-tags.png)
+
+- **Create a Tag**: type its name and click **"Add Tag"**.
+- **Use an existing one**: click **"Choose Tag"** and select it in the window that opens.
+- **Remove it**: click the ✕ on the label.
+
+![Window for choosing a Tag, with the Adventure's Tags](/img/gamifier-objeto-aventura-elegir-tag.png)
+
+Tags belong to the whole Adventure: the ones you create here can also be chosen in the Objects of its Missions and Challenges. They are set **per language**, so repeat them in each translation. In a new Object, the block appears after you save it for the first time. To manage all the Tags, go to [Adventure settings](./configuracion.md).
+
 ### The Key type
 
 The **Type of Item** field accepts the value **Key**. A Key behaves like any other Digital Object —same acquisition conditions, same delivery— but it can also **lock Missions and Challenges**: only the Player who gets it can open them. Keys are not stored in the Player's Chest but in the **Keychain**.
@@ -92,7 +106,9 @@ Use Adventure-level Digital Objects to reward the complete experience — for ex
 
 ## What the Player sees 🎮
 
-When the Player completes the Adventure and meets a Digital Object's Acquisition Conditions, the Object is shown full screen with its image, title, description and a **Continue** button. The Object is saved in the Player's **Chest**, which they can open from the Webapp.
+When the Player completes the Adventure and meets a Digital Object's Acquisition Conditions, they first see the Adventure's animation (a golden trophy with a shower of confetti, which can be skipped by tapping the screen) and then the Object is shown full screen with its image, title, description and a **Continue** button. The Object is saved in the Player's **Chest**, which they can open from the Webapp.
+
+![The Adventure's delivery animation: a golden trophy with rays of light](/img/webapp-entrega-objetos-aventura.png)
 
 ## Keep learning
 

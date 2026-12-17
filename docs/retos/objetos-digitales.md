@@ -86,9 +86,11 @@ La condición **"Basada en resultado"** es muy potente para crear sistemas de re
 
 ## Cómo lo ve el Player 🎮
 
-Cuando el Player completa un Reto y cumple las Condiciones de Obtención de un Objeto Digital, este se presenta inmediatamente a pantalla completa con su imagen, título, descripción y un botón **Continuar** para avanzar al siguiente Reto o volver al listado de la Misión. El Objeto queda guardado en el **Baúl** del Player, accesible desde la Webapp.
+Cuando el Player completa un Reto y cumple las Condiciones de Obtención de un Objeto Digital, ve primero la animación del Reto (un regalo dorado que se abre, que puede saltarse tocando la pantalla) y después el Objeto se presenta a pantalla completa con su imagen, título, descripción y un botón **Continuar** para avanzar. El Objeto queda guardado en el **Baúl** del Player, accesible desde la Webapp.
 
 Cuando el Reto entrega **varios Objetos a la vez**, **Continuar** pasa al siguiente y solo sale al llegar al último: el Player los ve todos.
+
+![Animación de entrega de un Reto: el regalo dorado abriéndose, con el texto Toca para saltar](/img/webapp-entrega-objetos-reto.png)
 
 ## Continúa aprendiendo
 

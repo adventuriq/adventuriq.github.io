@@ -19,6 +19,8 @@ El editor de condiciones organiza las reglas en **Grupos**. Cada Grupo funciona 
 
 ### Estructura
 
+Esta opción es avanzada: solo se ve en [modo experto](../gamifier/modo-basico-y-experto.md), o también en modo básico si ya está en uso.
+
 La sección **Condiciones de Finalización de la Misión** muestra:
 
 **Grupo 1 — "Todas estas condiciones deben cumplirse (AND)"**: contiene una tabla con las condiciones configuradas. Cada fila muestra el ID de la condición, su descripción, su valor y botones de editar/eliminar.

@@ -26,6 +26,7 @@ The app's notices appear **at the top, below the top bar**, in large text.
 | Type of notice | How it closes |
 |---|---|
 | **Error or warning** (red or orange) | **It doesn't go away on its own**: it stays until you tap the **X**, so you can read it calmly. |
+| **Success** (green, with ✓) | It closes on its own after a few seconds. It appears when something has gone well: the Adventure has been downloaded, you have changed your language or your details, your vote has been saved, you have joined a Clan… |
 | **Informational** | It closes on its own after a few seconds. |
 
 - **No repeated notices.** If the same notice comes up again, it's shown only once, with a counter (for example, «x3»).
@@ -33,6 +34,8 @@ The app's notices appear **at the top, below the top bar**, in large text.
 - **An open notice doesn't block anything.** You can keep using the screen underneath.
 
 ![Red app notice below the top bar, with the x2 counter and the X to close it](/img/webapp-avisos-contador.png)
+
+![Green success notice: Language updated](/img/webapp-aviso-exito.png)
 
 <!-- 📸 CAPTURA PENDIENTE: /img/webapp-avisos-varios-cerrar-todos.png — Dos avisos abiertos a la vez con «N avisos más · Cerrar todos» -->
 
@@ -102,7 +105,7 @@ Close the app and open it again.
 
 ## 📍 GPS Challenges
 
-While the app is looking for your position, it tells you on screen. If it can't get it, it explains what to do and you can try again. If the problem is the location permission, see [GPS & camera permissions](./recuperacion-permisos-gps-camara.md).
+While the app is looking for your position, it tells you on screen. If it can't get it, it explains what to do and you can try again. If your GPS is not very accurate, go somewhere open and tap **Try again** (see [Challenge location](../retos/ubicacion-del-reto.md#como-lo-ve-el-player)). If the problem is the location permission, see [GPS & camera permissions](./recuperacion-permisos-gps-camara.md).
 
 ## 🛠️ For the Game Master
 

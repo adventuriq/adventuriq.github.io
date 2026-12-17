@@ -41,6 +41,8 @@ When you click a Digital Object in the list (or create a new one), its **details
 
 **Translations:** the Digital Object's content (title, description and image/video/audio) supports up to **10 languages** at once. Each translation includes a title, a description with a rich HTML editor and the media content, which can be different for each language. To add a language, click **+ New Translation**.
 
+**Tags:** in each translation you can give the Object **Tags**, with **"Add Tag"** or **"Choose Tag"**. Each Tag is a tab in the Player's Chest. See [Labelling Objects with Tags](../aventuras/objetos-digitales.md#labelling-objects-with-tags).
+
 ![Bottom part of the editor showing the image preview, the media management buttons and the Save and Delete buttons](/img/gamifier-editor-objeto-digital-parte-inferior.png)
 
 **Actions:** the **Save** button saves the settings and the **Delete** button permanently deletes the Digital Object together with all its translations.
@@ -134,9 +136,11 @@ Combine points and time conditions to create "premium" Objects that only the mos
 
 ## What the Player sees 🎮
 
-When the Player completes the Mission and meets a Digital Object's Acquisition Conditions, the Object is shown in full screen with its image, title, description and a **Continue** button to move on. The Object is also saved in the Player's **Chest** (accessible from the Webapp). If the Mission also has a [Notification](./notificaciones.md) set up, it is shown after the Object is awarded.
+When the Player completes the Mission and meets a Digital Object's Acquisition Conditions, they first see the Mission's animation (a silver shield whose flag turns into a medal, which can be skipped by tapping the screen) and then the Object is shown in full screen with its image, title, description and a **Continue** button to move on. The Object is also saved in the Player's **Chest** (accessible from the Webapp). If the Mission also has a [Notification](./notificaciones.md) set up, it is shown after the Object is awarded.
 
 When the Player gets **several Objects at once**, **Continue** moves on to the next one and only exits after the last: they see them all. If the Challenge that completes the Mission also awards an Object, the Mission's Objects are shown after the Challenge's Object.
+
+![A Mission's delivery animation: a silver shield with a flag](/img/webapp-entrega-objetos-mision.png)
 
 ![Player's view — a Digital Object awarded on completing a Mission, with image, ID, description and the Continue button](/img/webapp-mision-objeto.png)
 

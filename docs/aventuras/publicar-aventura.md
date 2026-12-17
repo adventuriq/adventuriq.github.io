@@ -31,17 +31,17 @@ Antes de cambiar el estado a Published, asegúrate de haber completado estos pun
 | **Tokens suficientes** | Panel de resumen / [Tienda de Tokens](/tokens) | Cada Player consume 1 Token al iniciar la Aventura. Si no hay Tokens, los Players no podrán jugar. |
 | **GamePIN compartido** | Editor de Aventura → Acceso a la Aventura | Los Players necesitan el GamePIN (o el enlace directo / QR) para unirse. |
 
-:::warning El contenido no se valida
-Al publicar, la plataforma comprueba la **Licencia**, los **Tokens** y el **espacio** (ver [¿Por qué no se ha podido publicar?](#-por-qué-no-se-ha-podido-publicar)), pero **no comprueba** si tu Aventura tiene Misiones, Retos o contenido. Puedes publicar una Aventura vacía sin recibir ningún aviso. Repasa el checklist de arriba antes de cambiar el estado.
+:::tip Que lo revise el Gamifier por ti
+Pulsa **[Comprobar Aventura](comprobar-aventura.md)** en la ficha: repasa todas las Misiones, los Retos, los idiomas y las imágenes, y te lleva a arreglar lo que falte. Lo que se queda sin hacer no impide publicar: solo lo impiden la Licencia, los Tokens y el espacio (ver [¿Por qué no se ha podido publicar?](#-por-qué-no-se-ha-podido-publicar)).
 :::
 
 :::tip Prueba antes de publicar
-Mientras la Aventura está en Draft, puedes jugarla como Game Master o Game Designer sin consumir Tokens. Aprovecha para recorrer toda la experiencia y verificar que los Retos, mapas y recompensas funcionan como esperas.
+Mientras la Aventura está en Draft, puedes jugarla como Game Master o Game Designer sin consumir Tokens: pulsa **«Probar como Player»** en la tarjeta [Siguientes pasos](constructor-de-aventuras.md#siguientes-pasos). Aprovecha para recorrer toda la experiencia y verificar que los Retos, mapas y recompensas funcionan como esperas.
 :::
 
 ## 🚀 Cómo publicar una Aventura
 
-Puedes cambiar el estado de una Aventura desde **dos sitios**: directamente en el **listado de Aventuras** o desde el **editor** de la Aventura. En los dos casos el cambio **se guarda al momento**, sin pulsar «Guardar aventura», y una ventana te confirma el resultado.
+Puedes cambiar el estado de una Aventura desde **dos sitios**: directamente en el **listado de Aventuras** o desde el **editor** de la Aventura. En los dos casos el cambio **se guarda al momento**, sin pulsar «Guardar aventura», y una ventana te confirma el resultado. Si es la primera vez o queda algo por revisar, antes verás una [ventana de confirmación](#confirmacion).
 
 ### Desde el listado de Aventuras
 
@@ -72,8 +72,20 @@ Si no las cumple, aparece la ventana **«No se ha podido publicar la Aventura»*
 El guardado automático guarda **la Aventura entera**: si tenías otros cambios a medio hacer en el editor (fechas, textos…), también quedan guardados. Y si la publicación se bloquea, el estado vuelve a **draft**, pero **el resto de cambios sí se han guardado**.
 :::
 
-:::caution No hay confirmación previa
-En cuanto eliges **PUBLISHED** (o **published** en el editor), la Aventura se publica y queda visible para los Players de inmediato (si las fechas lo permiten). Repasa el checklist de arriba antes de cambiar el estado.
+### La confirmación antes de publicar {#confirmacion}
+
+Antes de publicar, el Gamifier revisa la Aventura. Si la Licencia todavía no ha empezado a contar o hay algo pendiente, te lo enseña y te pide confirmación:
+
+![Ventana ¿Publicar la Aventura?: aviso de que empieza a contar la Licencia, una Misión sin Retos y cuántas cosas quedan por revisar](/img/gamifier-publicar-confirmacion-avisos.png)
+
+- **La Licencia**: la primera vez, te recuerda que empieza a contar y durante cuántos días. No se puede deshacer.
+- **Antes de publicar, revisa esto**: Misiones sin Retos, Retos con el texto de ejemplo, Retos que no están en ninguna Misión o fechas ya pasadas.
+- **«Quedan N cosas por revisar. Comprobar Aventura →»**: te lleva a [Comprobar Aventura](comprobar-aventura.md) sin publicar.
+
+Pulsa **Publicar** para seguir adelante o **Cancelar** para dejarla como estaba. Los avisos son una ayuda: puedes publicar igualmente.
+
+:::caution Si no hay nada que avisar, se publica directamente
+Cuando la Licencia ya está en marcha y no queda nada pendiente, la Aventura se publica en cuanto cambias el estado, y los Players pueden verla de inmediato si las fechas lo permiten.
 :::
 
 ## ❓ ¿Por qué no se ha podido publicar?

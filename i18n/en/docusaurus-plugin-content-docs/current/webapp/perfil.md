@@ -7,7 +7,7 @@ keywords: [profile, player, account, avatar, my-adventures, my-objects, gift, qr
 
 # 👤 Player profile
 
-Your **Profile** is your personal space in the Webapp. From here you can edit your details (name, nickname, email, password and avatar), check all the Adventures you take part in along with your stats, see all your Digital Objects, show your personal QR code and set the language for Adventures.
+Your **Profile** is your personal space in the Webapp. From here you can edit your details (name, nickname, email, password and avatar), check all the Adventures you take part in along with your stats, see all your Digital Objects, show your personal QR code, set the language for Adventures and turn off the sounds.
 
 :::info 🎮 Player view
 This page describes what the Player sees in the Webapp. The Game Master has no part in setting up the profile — each Player manages their own.
@@ -93,6 +93,10 @@ Your QR code is created automatically with your account. If your account is olde
 
 ## Preferences tab
 
+![Preferences tab of the Profile: Adventure language and the Sounds switch](/img/webapp-perfil-preferencias-sonidos.png)
+
+### Adventure language
+
 Lets you choose the **language for Adventures** from those available. Your choice is saved to your account, so the language you pick **goes with you on any device**: if you sign in with the same account on another phone, computer or browser, Adventures appear in that language straight away, without you doing anything.
 
 - If an Adventure hasn't been translated into the language you chose, you'll see all of it in that Adventure's **default language**. That's how it's meant to work, not an error.
@@ -109,6 +113,10 @@ This option changes the **content** (titles, descriptions, Missions, Challenges 
 :::
 
 The Webapp interface is available in: Spanish, English, Catalan and French. If your device's language doesn't match any of these, English is used by default.
+
+### Sounds
+
+The **Sounds** switch turns on or off the effects when you get it right, get it wrong and receive Digital Objects. They are on by default and your choice is saved **on that device**: on another phone they will be on again. The Fortune Wheel has its own sound. More details in [Playing and getting around the Adventure](./jugar-y-moverse-por-la-aventura.md#-sounds).
 
 ## About tab
 

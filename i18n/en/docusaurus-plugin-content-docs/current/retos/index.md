@@ -45,10 +45,16 @@ If you create it from a **Mission**'s page (the **+ New Challenge** button in it
 
 ![The Create Challenge - Basic info window: chosen type, the Adventure's default language, Challenge Title, Description and the Create Challenge button](/img/gamifier-reto-crear.png)
 
-- **Created from a Mission**: the Challenge is linked to it and you return to the Mission's page, where it appears in the **Challenges** section.
+- **Created from a Mission**: the Challenge is linked to it and the **"Challenge created"** window appears, where you choose how to carry on: **"Write the content now"** (opens its page), **"Create another Challenge"** or **"Back to the Mission"**.
 - **Created from the Adventure**: the Challenge's page opens straight away.
 
+![The Challenge created window with the Write the content now, Create another Challenge and Back to the Mission options](/img/gamifier-reto-creado.png)
+
+The Challenge starts with a sample text. Until you write your own, you will see it in the lists with the **"Missing content"** label.
+
 To finish setting it up, open the Challenge (edit button in the **Challenges** section): its page shows all the sections (Details, Code, Key, Options, Images, Translations, Location, Digital Objects and the type's own settings). Anything that does not appear at creation time is saved with its default values.
+
+If you prefer to be guided, the [Adventure builder](../aventuras/constructor-de-aventuras.md) helps you create and complete any type of Challenge.
 
 :::tip A Challenge similar to one you already have?
 [Duplicate it](duplicar-retos.md) with all its content and change only what you need.
@@ -87,6 +93,8 @@ Every Challenge page is organized the same way as the Adventure and Mission page
 
 - **Details**: Challenge details, Code Access, Digital Key Access, Options and availability, Images and Translations (the Challenge's title and description).
 - **In play**: Location, Objects, **Challenge settings** (scoring and mechanic options) and **Mechanic texts**.
+
+To place the Challenge on the map, go to **Location**: it is covered in [Challenge location](ubicacion-del-reto.md).
 
 Sections that do not apply do not appear in the index: for example, **Mechanic texts** only appears in Upload Photo when sharing on social media is turned on, and in Augmented Reality only if the Challenge has a question. The bar with **Save** and **Delete** stays fixed at the bottom while you edit.
 

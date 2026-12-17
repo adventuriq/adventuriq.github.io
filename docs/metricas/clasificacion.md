@@ -23,7 +23,13 @@ La Clasificación tiene una cabecera con la imagen y el nombre de la Aventura, e
 
 ![Clasificación en el Gamifier — cabecera con el total de jugadores y Sincronizar Clasificación, filtros como interruptores y tabla con los tres primeros puestos en oro, plata y bronce](/img/gamifier-metricas-clasificacion-tabla.png)
 
-La tabla muestra todos los Players que han interactuado con la Aventura, ordenados por puntuación total descendente. Los tres primeros puestos destacan con una medalla de **oro**, **plata** y **bronce** en la columna **Pos**. Las columnas disponibles son:
+La tabla muestra **solo a los Players que han jugado al menos un Reto**. Para ver a quien se ha unido pero no ha jugado, usa los [filtros rápidos](#filtros-rápidos). El orden es el mismo en el Gamifier y en la Webapp, también en los empates:
+
+1. Más **puntos**.
+2. A igualdad de puntos, menos **tiempo de juego** (la suma del tiempo de los Retos terminados; uno empezado y sin terminar cuenta 0).
+3. Si también empatan en tiempo, quien entró antes en AdventuriQ.
+
+Los tres primeros puestos destacan con una medalla de **oro**, **plata** y **bronce** en la columna **Pos**. Las columnas disponibles son:
 
 | Columna | Descripción |
 |---|---|
@@ -60,7 +66,7 @@ Además, la tabla admite filtrado por columna usando el **asterisco (*)** como c
 
 ### Sincronizar Clasificación
 
-El botón **"Sincronizar Clasificación"** recalcula las posiciones y puntuaciones del ranking. Útil si se han realizado cambios en la configuración de puntos de los Retos o si se sospecha una desincronización entre los datos mostrados y el estado real del juego.
+La Clasificación **se mantiene al día sola**: si corriges la puntuación de un Reto, borras una jugada o un Player recibe [votos](../aventuras/votaciones.md) con puntos, el cambio se ve al momento. El botón **"Sincronizar Clasificación"** recalcula posiciones y puntuaciones, y queda como comprobación opcional si algo no te cuadra.
 
 ### Consentimiento de Términos y Condiciones
 
@@ -99,6 +105,13 @@ El Player accede a la Clasificación desde el cuadrante **"Clasificación"** de 
 
 ![Clasificación en la Webapp — ranking con posición, nombre y puntos de cada Player, más barra inferior con los datos del Player actual](/img/webapp-bitacora-clasificacion.png)
 
+### Refrescar la lista
+
+**Tira de la lista hacia abajo** para actualizarla. Al volver a abrirla a los pocos minutos, el Player ve al instante la última copia mientras se actualiza: lo indica una barra fina en la parte superior.
+
+<!-- 📸 CAPTURA PENDIENTE: /img/webapp-clasificacion-refrescar.png — Clasificación refrescándose al tirar hacia abajo -->
+<!-- 📸 CAPTURA PENDIENTE: /img/webapp-clasificacion-actualizando.png — Clasificación recién abierta con la barra fina de actualización arriba -->
+
 ### Barra inferior fija
 
 En la parte inferior de la pantalla de Clasificación aparece siempre una barra fija con los datos del Player actual (posición, nombre y puntos), para que pueda ver su situación sin necesidad de buscar su nombre en el listado.
@@ -110,7 +123,7 @@ La Clasificación del Player cuenta con cinco pestañas en la parte inferior que
 | Pestaña | Qué muestra |
 |---|---|
 | **General** | Ranking acumulado de todos los Players, ordenado por puntuación total. |
-| **Diaria** | Ranking del día actual — útil en eventos de varios días para ver quién lidera la jornada. |
+| **Diaria** | Ranking del día actual — útil en eventos de varios días para ver quién lidera la jornada. Solo aparece quien ha jugado ese día. |
 | **Progreso** | Vista del avance del Player en relación con los demás (porcentaje de Aventura completado). |
 | **Lista** | Listado ordenado alternativo. |
 | **Global** | Ranking global que puede incluir Players de todas las Aventuras del GM (si la opción está activada). |

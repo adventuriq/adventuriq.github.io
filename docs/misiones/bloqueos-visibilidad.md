@@ -15,7 +15,7 @@ Esta página combina la **vista del Game Master** (configuración en el Gamifier
 
 ## Controles disponibles en el Gamifier 👑
 
-Los controles de visibilidad están en el apartado **Opciones y disponibilidad** de la ficha de la Misión (puedes saltar a él desde el índice lateral). Todos son interruptores:
+Los controles de visibilidad están en el apartado **Opciones y disponibilidad** de la ficha de la Misión (puedes saltar a él desde el índice lateral). Todos son interruptores. Los de visible, jugable y detalle de los Retos, con sus fechas, son avanzados: solo se ven en [modo experto](../gamifier/modo-basico-y-experto.md), o también en básico si ya están en uso.
 
 | Control | Tipo | Descripción |
 |---|---|---|

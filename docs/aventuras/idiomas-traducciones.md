@@ -75,7 +75,7 @@ Si la Aventura no está traducida al idioma del Player, **todo** el contenido (A
 <!-- 📸 CAPTURA PENDIENTE: /img/webapp-mapa-ficha-reto-idioma.png — Mapa con la ficha de un Reto abierta, con el texto en el idioma del Player -->
 
 :::caution El idioma se decide por Aventura, no elemento a elemento
-Si la Aventura está traducida a un idioma pero alguna Misión o algún Reto concreto se quedó sin traducir, ese elemento puede aparecer sin texto. Completa las traducciones de todos los elementos antes de publicar o no ofrezcas ese idioma en la Aventura.
+Si la Aventura está traducida a un idioma pero alguna Misión o algún Reto concreto se quedó sin traducir, ese elemento puede aparecer sin texto. Completa las traducciones de todos los elementos antes de publicar o no ofrezcas ese idioma en la Aventura. Para saber qué falta, usa **[Comprobar Aventura](comprobar-aventura.md)** y filtra por idioma.
 :::
 
 :::note Los premios conservan su idioma

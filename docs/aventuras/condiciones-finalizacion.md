@@ -40,7 +40,7 @@ Cuando se programan varias condiciones simultáneamente, la primera que se cumpl
 
 ## Configuración en el Gamifier 👑
 
-La sección **Condiciones de Finalización** se encuentra en el formulario de edición de la Aventura.
+La sección **Condiciones de Finalización** se encuentra en el formulario de edición de la Aventura. Esta opción es avanzada: solo se ve en [modo experto](../gamifier/modo-basico-y-experto.md), o también en modo básico si ya está en uso.
 
 ![Sección Condiciones de Finalización en el Gamifier — selector de tipo de condición, campo de valor, botón para añadir y botón para añadir nuevo grupo OR](/img/gamifier-aventura-condiciones-finalizacion.png)
 

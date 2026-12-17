@@ -29,6 +29,20 @@ La sección **"Objetos Digitales de la Aventura"** se encuentra en la parte infe
 
 Cada Objeto Digital se configura con imagen (JPG, PNG, GIF), vídeo (MP4), audio (MP3), traducciones multiidioma (título, descripción con HTML enriquecido) y opcionalmente un **Código Único** para control de unidades entregadas a nivel analógico. El editor del Objeto es idéntico en los tres niveles — para una descripción completa de todos los campos, consulta [Editor del Objeto Digital](../misiones/objetos-digitales.md#editor-del-objeto-digital).
 
+### Etiquetar los Objetos con Tags
+
+Cada Tag es una **pestaña en el Baúl** del Player: te sirve para agrupar los Objetos (Trofeos, Pistas, Descuentos…). Se ponen en el bloque **Etiquetas** de cada traducción del Objeto:
+
+![Bloque Etiquetas de un Objeto de la Aventura con dos Tags puestas y los botones Añadir Tag y Elegir Tag](/img/gamifier-objeto-aventura-tags.png)
+
+- **Crear una Tag**: escribe su nombre y pulsa **«Añadir Tag»**.
+- **Usar una que ya existe**: pulsa **«Elegir Tag»** y selecciónala en la ventana **«Elige una Tag»**.
+- **Quitarla**: pulsa la ✕ de la etiqueta.
+
+![Ventana Elige una Tag con las Tags de la Aventura](/img/gamifier-objeto-aventura-elegir-tag.png)
+
+Las Tags son de toda la Aventura: las que crees aquí también las puedes elegir en los Objetos de sus Misiones y Retos. Van **por idioma**, así que repítelas en cada traducción. En un Objeto nuevo, el bloque aparece después de guardarlo por primera vez. Para gestionar todas las Tags, ve a [Configuración de una Aventura](./configuracion.md).
+
 ### El tipo Llave
 
 El campo **Tipo de Objeto** admite el valor **Llave**. Una Llave se comporta como cualquier otro Objeto Digital —mismas condiciones de obtención, misma entrega— pero además sirve para **bloquear Misiones y Retos**: solo el Player que la consiga podrá abrirlos. Las Llaves no se guardan en el Baúl del Player, sino en el **Llavero**.
@@ -92,7 +106,9 @@ Usa los Objetos Digitales a nivel de Aventura para premiar la experiencia comple
 
 ## Cómo lo ve el Player 🎮
 
-Cuando el Player completa la Aventura y cumple las Condiciones de Obtención de un Objeto Digital, este se presenta a pantalla completa con su imagen, título, descripción y un botón **Continuar**. El Objeto queda guardado en el **Baúl** del Player, accesible desde la Webapp.
+Cuando el Player completa la Aventura y cumple las Condiciones de Obtención de un Objeto Digital, ve primero la animación de la Aventura (un trofeo dorado con una lluvia de confeti, que puede saltarse tocando la pantalla) y después el Objeto se presenta a pantalla completa con su imagen, título, descripción y un botón **Continuar**. El Objeto queda guardado en el **Baúl** del Player, accesible desde la Webapp.
+
+![Animación de entrega de la Aventura: trofeo dorado con rayos de luz](/img/webapp-entrega-objetos-aventura.png)
 
 ## Continúa aprendiendo
 

@@ -350,6 +350,9 @@ La branderización **se contrata y se cobra aparte**, y está disponible con **c
 **¿Los Tokens caducan?**
 No, nunca. Los Tokens que compres permanecen en tu cuenta indefinidamente hasta que se usen.
 
+**¿Probar mi Aventura gasta Tokens?**
+No, si la juegas con la cuenta que la gestiona: su Game Master o el Game Designer que la creó. Puedes probarla incluso en Borrador. Cualquier otra cuenta cuenta como un Player más.
+
 **¿Puedo usar Tokens en varias Aventuras distintas?**
 Sí, los Tokens son fungibles. Un Token comprado inicialmente para una Aventura puede usarse en cualquier otra Aventura de tu cuenta.
 

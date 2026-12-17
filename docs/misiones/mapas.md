@@ -27,6 +27,14 @@ Los botones **Guardar cambios** y **Eliminar Mapa** permiten guardar la configur
 
 ![Configuración del mapa de la Misión — tipo de mapa, identificador, mapa imagen con botones de cambiar imagen y biblioteca](/img/gamifier-mision-mapa-configuracion.png)
 
+## Colocar los Retos en el mapa 👑
+
+Con el botón **«Mapa de la Misión»**, en la cabecera de la ficha y junto a su lista de Retos, colocas **todos los Retos de la Misión en un solo mapa**, ves el recorrido a pie entre ellos y, si quieres, los fijas con el móvil estando en el sitio. Está explicado en [Ubicación del Reto](../retos/ubicacion-del-reto.md#mapa-de-la-mision).
+
+![Mapa de la Misión con tres Retos colocados y el recorrido a pie entre ellos](/img/gamifier-mapa-de-la-mision.png)
+
+Al colocar el primer Reto, si la Misión no tiene mapa, se le asigna uno de tipo [Heredado](#mapa-heredado) y el Player empieza a ver sus Retos en él.
+
 ## Tipos de mapa
 
 ### Geolocalización
@@ -111,6 +119,7 @@ En el mapa de geolocalización, el Player puede abrir la ficha de cada punto, ju
 
 ## Continúa aprendiendo
 
+- Colocar cada Reto en su sitio: [Ubicación del Reto](../retos/ubicacion-del-reto.md).
 - Objetos entregados al completar la Misión: [Objetos Digitales](./objetos-digitales.md).
 - Descripción y textos: [Descripción](./descripcion.md).
 - Estilo del mapa, premios en el mapa y abrir la Aventura en el mapa: [Mapa del Player](../aventuras/mapas-poi.md#mapa-del-player).

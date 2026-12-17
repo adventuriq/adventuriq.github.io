@@ -96,6 +96,7 @@ This manual walks you through everything AdventuriQ can do. A few tips to get th
 
 - **Keep it open** while you work in the Gamifier or play in the Webapp.
 - Each page uses an icon to show **who can do what it describes** (👑 Game Master, 🛠️ Game Designer, 🎮 Player).
+- If you can't see an option from here in the Gamifier, turn on **[expert mode](gamifier/modo-basico-y-experto.md)** in the top bar.
 - Use the **search box** in the top bar to find any topic quickly.
 - Remember to click **Save** every time you change something in the Gamifier.
 - Follow the sidebar order to read it start to finish, or jump straight to the topic you need.

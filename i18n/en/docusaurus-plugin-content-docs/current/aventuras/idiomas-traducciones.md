@@ -75,7 +75,7 @@ If the Adventure is not translated into the Player's language, **all** the conte
 <!-- 📸 CAPTURA PENDIENTE: /img/webapp-mapa-ficha-reto-idioma.png — Mapa con la ficha de un Reto abierta, con el texto en el idioma del Player -->
 
 :::caution The language is decided per Adventure, not element by element
-If the Adventure is translated into a language but a particular Mission or Challenge was left untranslated, that element may appear with no text. Complete the translations of every element before publishing, or do not offer that language in the Adventure.
+If the Adventure is translated into a language but a particular Mission or Challenge was left untranslated, that element may appear with no text. Complete the translations of every element before publishing, or do not offer that language in the Adventure. To find out what is missing, use **[Check Adventure](comprobar-aventura.md)** and filter by language.
 :::
 
 :::note Prizes keep their language

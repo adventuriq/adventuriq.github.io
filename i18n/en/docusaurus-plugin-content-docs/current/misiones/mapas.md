@@ -27,6 +27,14 @@ The **Save changes** and **Delete Map** buttons let you save the settings or del
 
 ![Mission map settings — map type, identifier, image map with the change image and media library buttons](/img/gamifier-mision-mapa-configuracion.png)
 
+## Placing the Challenges on the map 👑
+
+With the **"Mission map"** button, in the page header and next to its list of Challenges, you place **all the Mission's Challenges on a single map**, see the walking route between them and, if you like, fix them with your phone while you are at the place. It is explained in [Challenge location](../retos/ubicacion-del-reto.md#mapa-de-la-mision).
+
+![Mission map with three Challenges placed and the walking route between them](/img/gamifier-mapa-de-la-mision.png)
+
+When you place the first Challenge, if the Mission has no map, it is given an [Inherited](#mapa-heredado) one and the Player starts seeing its Challenges on it.
+
 ## Map types
 
 ### Geolocation
@@ -111,6 +119,7 @@ On the geolocation map, the Player can open each point's details, play the Chall
 
 ## Keep learning
 
+- Placing each Challenge where it belongs: [Challenge location](../retos/ubicacion-del-reto.md).
 - Objects awarded on completing the Mission: [Digital Objects](./objetos-digitales.md).
 - Description and texts: [Description](./descripcion.md).
 - Map style, prizes on the map and opening the Adventure on the map: [The Player's map](../aventuras/mapas-poi.md#mapa-del-player).

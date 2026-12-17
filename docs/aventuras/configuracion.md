@@ -33,7 +33,11 @@ La ficha de la Aventura es larga, así que no hace falta recorrerla con la rueda
 2. La página salta directamente a ese apartado y el índice lo marca para que sepas dónde estás.
 3. Edita lo que necesites y pulsa **Guardar Aventura** en la **barra fija del pie**, que te acompaña mientras te desplazas (junto a **Eliminar Aventura**).
 
-El índice agrupa los apartados en bloques (**General**, **Acceso**, **Configuración**, **Contenido**, **Juego** y **Misiones, Retos y Objetos**). Los apartados que no aplican a tu Aventura no aparecen en el índice.
+El índice agrupa los apartados en bloques (**General**, **Acceso**, **Configuración**, **Contenido**, **Juego** y **Misiones, Retos y Objetos**). Los apartados que no aplican a tu Aventura no aparecen en el índice. En [modo básico](../gamifier/modo-basico-y-experto.md) tampoco se ven los avanzados.
+
+Si intentas salir de una ficha con cambios a medias, la ventana **«Tienes cambios sin guardar»** te dice en qué apartados los hay. Elige **Seguir editando** para volver y guardarlos, o **Salir sin guardar** para descartarlos.
+
+![Ventana Tienes cambios sin guardar con los botones Seguir editando y Salir sin guardar](/img/gamifier-cambios-sin-guardar.png)
 
 :::tip Colores de los botones
 En todo el Gamifier los botones tienen un color con significado fijo: **verde** para crear o añadir, **azul** para modificar o guardar, **naranja** (y tonos violeta, gris o cian cuando hay varios juntos) para otras acciones como duplicar, ver o descargar, y **rojo** para eliminar. Las opciones de sí/no son siempre **interruptores**.
@@ -213,7 +217,7 @@ Este apartado contiene los interruptores que controlan qué ve el Player en su e
 | **Visualizar Ranking Diario** | Se oculta el ranking del día |
 | **Visualizar Baúl** | El Player no tendrá acceso al Baúl de Objetos Digitales |
 | **Visualizar Galería de imágenes** | Se oculta la Galería de fotos compartidas |
-| **Visualizar Muro** | Se oculta el Muro de actividad |
+| **Visualizar Muro** | Se oculta el Muro de actividad (opción de [modo experto](../gamifier/modo-basico-y-experto.md)) |
 | **Volver a jugar** | El Player no podrá reiniciar la Aventura |
 | **Activar envío de emails** | Controla las notificaciones por correo |
 | **Activar Nube de Palabras en la bitácora** | Muestra u oculta la Nube de Palabras en la Bitácora |

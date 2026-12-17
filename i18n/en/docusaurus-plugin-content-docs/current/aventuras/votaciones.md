@@ -15,7 +15,7 @@ This page combines the **Game Master's view** (setup in the Gamifier) and the **
 
 ## Turning on Voting 👑
 
-Voting is turned on from the Adventure's page (the **Voting among players** entry in the side index) with the **"Enable voting system"** switch. The first time you turn it on, the system automatically creates **5 default Vote Types** that the Game Master can customize.
+Voting is turned on from the Adventure's page (the **Voting among players** entry in the side index) with the **"Enable voting system"** switch. The first time you turn it on, the system automatically creates **5 default Vote Types** that the Game Master can customize. This is an advanced option: it is only shown in [expert mode](../gamifier/modo-basico-y-experto.md), or also in basic mode if it is already in use.
 
 ![The Voting section in the Gamifier — the on/off toggle and the 5 Vote Types with their icon, name, points to award, active status and Edit button](/img/gamifier-aventura-votaciones-activar.png)
 

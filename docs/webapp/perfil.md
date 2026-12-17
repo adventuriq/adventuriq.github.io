@@ -7,7 +7,7 @@ keywords: [perfil, player, cuenta, avatar, mis-aventuras, mis-objetos, regalar, 
 
 # 👤 Perfil del Player
 
-El **Perfil** es el espacio personal del Player dentro de la Webapp. Desde aquí puedes editar tus datos (nombre, nickname, email, contraseña y avatar), consultar todas las Aventuras en las que participas con sus estadísticas, ver todos tus Objetos Digitales, mostrar tu código QR personal y configurar el idioma de las Aventuras.
+El **Perfil** es el espacio personal del Player dentro de la Webapp. Desde aquí puedes editar tus datos (nombre, nickname, email, contraseña y avatar), consultar todas las Aventuras en las que participas con sus estadísticas, ver todos tus Objetos Digitales, mostrar tu código QR personal, configurar el idioma de las Aventuras y apagar los sonidos.
 
 :::info 🎮 Vista del Player
 Esta página describe la vista del Player en la Webapp. El Game Master no interviene en la configuración del perfil — cada Player gestiona el suyo de forma autónoma.
@@ -93,6 +93,10 @@ El código QR se genera automáticamente con tu cuenta. Si tu cuenta es anterior
 
 ## Pestaña Preferencias
 
+![Pestaña Preferencias del Perfil: Idioma de Aventuras y el interruptor Sonidos](/img/webapp-perfil-preferencias-sonidos.png)
+
+### Idioma de Aventuras
+
 Permite elegir el **idioma de las Aventuras** entre los disponibles. La selección se guarda en tu cuenta, así que el idioma que elijas **te acompaña en cualquier dispositivo**: si entras con la misma cuenta desde otro móvil, otro ordenador u otro navegador, las Aventuras aparecen directamente en ese idioma, sin tocar nada.
 
 - Si una Aventura no está traducida al idioma que has elegido, la verás entera en el **idioma por defecto** de esa Aventura. Es el comportamiento correcto, no un error.
@@ -109,6 +113,10 @@ Esta opción cambia el **contenido** (títulos, descripciones, Misiones, Retos y
 :::
 
 Los idiomas de la interfaz de la Webapp son: Español, Inglés, Català y Francés. Si el idioma de tu dispositivo no coincide con ninguno de estos, se usa Inglés por defecto.
+
+### Sonidos
+
+El interruptor **Sonidos** activa o apaga los efectos al acertar, al fallar y al recibir Objetos Digitales. Vienen activados y la elección se guarda **en ese dispositivo**: en otro móvil volverán a estar activados. La Ruleta de la Fortuna tiene su propio sonido. Más detalles en [Jugar y moverse por la Aventura](./jugar-y-moverse-por-la-aventura.md#-sonidos).
 
 ## Pestaña Acerca de
 

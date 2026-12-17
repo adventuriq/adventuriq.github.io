@@ -11,9 +11,11 @@ In Challenges, there are **more** lock options than in Missions. Locks are alway
 
 
 - **Alphanumeric code or QR**: as in Missions.
-- **Distance to a geographic point**: using the GPS of mobile devices.
+- **Distance to a geographic point**: using the GPS of mobile devices. See [how close the Player has to be](ubicacion-del-reto.md#distancia).
 
 ## Map component options
+
+To place a Challenge on a real map (search for the address, choose how close the Player has to be or fix it from your phone), follow [Challenge location](ubicacion-del-reto.md). The **indoor floor plan** and the **QR** options are set on the Challenge's page, in [expert mode](../gamifier/modo-basico-y-experto.md).
 
 | Option | Description |
 |---|---|

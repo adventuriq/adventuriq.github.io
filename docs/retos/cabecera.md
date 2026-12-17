@@ -32,3 +32,9 @@ Si la Misión tiene desactivado **«Mostrar el detalle de los Retos»**, el Play
 ## Cómo se ve la imagen de cabecera 🎮
 
 La **Imagen cabecera** se usa de fondo a pantalla completa en la portada del Reto y en su pantalla de resultado. En horizontal, si el Reto tiene descripción, la imagen se ve entera en un panel junto al texto, y el Player puede tocarla para ampliarla; al jugar, queda a un lado y el enunciado y las respuestas al otro. Ver [La Webapp en horizontal](../webapp/webapp-en-horizontal.md).
+
+### La imagen mientras responde
+
+En los Retos con pantalla de pregunta, el Player ve también una imagen mientras responde. Por defecto es la misma cabecera. Si quieres otra, desactiva **«Usar la misma imagen de cabecera en la pantalla de la pregunta»** en el [Constructor de Aventuras](../aventuras/constructor-de-aventuras.md#imagen-de-la-pregunta) y elige la **Imagen de la pregunta**. Subir Foto no tiene imagen propia: usa la cabecera.
+
+![Pantalla de un Reto Pregunta / Respuesta en la Webapp: la imagen arriba, la pregunta y las respuestas debajo](/img/webapp-imagen-de-la-pregunta.png)

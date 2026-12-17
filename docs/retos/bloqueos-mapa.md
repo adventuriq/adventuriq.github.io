@@ -11,9 +11,11 @@ En los Retos, las opciones de bloqueo **aumentan** respecto a las Misiones. Los 
 
 
 - **Código Alfanumérico o QR**: como en las Misiones.
-- **Distancia a punto geográfico**: usando el GPS de los dispositivos móviles.
+- **Distancia a punto geográfico**: usando el GPS de los dispositivos móviles. Ver [a qué distancia tiene que estar](ubicacion-del-reto.md#distancia).
 
 ## Opciones del componente Mapa
+
+Para colocar un Reto en un mapa real (buscar la dirección, elegir a qué distancia tiene que estar el Player o fijarlo desde el móvil), sigue [Ubicación del Reto](ubicacion-del-reto.md). El **plano de interior** y las opciones con **QR** se configuran en la ficha del Reto, en [modo experto](../gamifier/modo-basico-y-experto.md).
 
 | Opción | Descripción |
 |---|---|

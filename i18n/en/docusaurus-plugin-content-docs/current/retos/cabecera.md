@@ -32,3 +32,9 @@ If the Mission has **"Show Challenge detail screen"** turned off, the Player goe
 ## How the header image looks 🎮
 
 The **Header image** is used as a full-screen background on the Challenge's cover and on its result screen. In landscape, if the Challenge has a description, the image is shown in full in a panel next to the text, and the Player can tap it to enlarge it; while playing, it stays on one side with the question and the answers on the other. See [The Webapp in landscape](../webapp/webapp-en-horizontal.md).
+
+### The image while answering
+
+In Challenges with a question screen, the Player also sees an image while answering. By default it is the same header. If you want a different one, turn off **"Use the same header image on the question screen"** in the [Adventure builder](../aventuras/constructor-de-aventuras.md#imagen-de-la-pregunta) and choose the **Question image**. Upload Photo has no image of its own: it uses the header.
+
+![Screen of a Question / Answer Challenge in the Webapp: the image at the top, the question and the answers below](/img/webapp-imagen-de-la-pregunta.png)

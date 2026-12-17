@@ -14,10 +14,12 @@ const sidebars: SidebarsConfig = {
       label: '🎮 Aventuras',
       items: [
         'aventuras/crear-aventura',
+        'aventuras/constructor-de-aventuras',
         'aventuras/exportar-importar-aventura',
         'aventuras/configuracion',
         'aventuras/video-portada',
         'aventuras/terminos-y-condiciones',
+        'aventuras/comprobar-aventura',
         'aventuras/publicar-aventura',
         'aventuras/acceder-a-una-aventura',
         'aventuras/jugar-sin-registro',
@@ -56,6 +58,7 @@ const sidebars: SidebarsConfig = {
       items: [
         'retos/index',
         'retos/duplicar-retos',
+        'retos/ubicacion-del-reto',
         'retos/pregunta-respuesta',
         'retos/preguntas-encadenadas',
         'retos/respuesta-libre',
@@ -95,6 +98,7 @@ const sidebars: SidebarsConfig = {
       type: 'category',
       label: '🖥️ Gamifier',
       items: [
+        'gamifier/modo-basico-y-experto',
         'gamifier/biblioteca-de-medios',
         'gamifier/perfil-de-usuario',
         'gamifier/mi-app',
@@ -105,6 +109,7 @@ const sidebars: SidebarsConfig = {
       label: '📱 Webapp',
       items: [
         'webapp/perfil',
+        'webapp/jugar-y-moverse-por-la-aventura',
         'webapp/jugar-sin-conexion',
         'webapp/recuperacion-permisos-gps-camara',
         'webapp/avisos-y-problemas-de-conexion',

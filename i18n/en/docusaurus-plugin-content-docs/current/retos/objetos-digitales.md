@@ -86,9 +86,11 @@ The **"Based on result"** condition is very powerful for building fine-grained r
 
 ## How the Player sees it 🎮
 
-When the Player completes a Challenge and meets a Digital Object's Acquisition Conditions, the Object is shown immediately in full screen with its image, title, description and a **Continue** button to move on to the next Challenge or go back to the Mission list. The Object is saved in the Player's **Chest**, which they can open from the Webapp.
+When the Player completes a Challenge and meets a Digital Object's Acquisition Conditions, they first see the Challenge's animation (a golden gift that opens, which can be skipped by tapping the screen) and then the Object is shown in full screen with its image, title, description and a **Continue** button to move on. The Object is saved in the Player's **Chest**, which they can open from the Webapp.
 
 When the Challenge awards **several Objects at once**, **Continue** moves to the next one and only exits after the last one: the Player sees them all.
+
+![A Challenge's delivery animation: the golden gift opening, with the text Tap to skip](/img/webapp-entrega-objetos-reto.png)
 
 ## Keep learning
 

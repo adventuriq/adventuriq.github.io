@@ -11,7 +11,7 @@ keywords: [challenge, upload-photo, share-photo, gallery, image, video, social m
      alt="Upload Photo Challenge icon"
      className="reto-icon" />
 
-**Upload Photo** is a visual Challenge where the Player takes or selects a photo (or video) from their device. The image is automatically shared in the Adventure's Gallery, visible to all participants. The process is guided in 3 steps to make it easy on any device.
+**Upload Photo** is a visual Challenge where the Player takes or selects a photo (or video) from their device. The image is automatically shared in the Adventure's Gallery, visible to all participants. The process is guided in 2 steps to make it easy on any device.
 
 :::info 🎯 Combined view
 This page combines the **Game Master's view** (setting up the Challenge in the Gamifier) and the **Player's view** (the experience in the Webapp). Each section is marked with 👑 or 🎮 accordingly.
@@ -23,7 +23,7 @@ Typical use cases: team-building activities where teams document their achieveme
 
 The Game Master creates an Upload Photo Challenge inside a Mission. Setup is minimal: they only define the points the Player receives for uploading the photo. There is no automatic validation of the content — any image or video the Player uploads is accepted.
 
-When the Player opens the Challenge, they go through a 3-step guided process: select or take the photo/video, preview it and confirm the upload. The image is uploaded to the server and appears automatically in the Adventure's photo Gallery, which all Players can access.
+When the Player opens the Challenge, they go through a 2-step guided process: select the photo or video, and upload it. The image is uploaded to the server and appears automatically in the Adventure's photo Gallery, which all Players can access.
 
 Optionally, you can add one more step: ask the Player to post that photo on their social media and validate the link to their post. You will find it in [Share on Social Media](#compartir-en-redes-sociales).
 
@@ -53,19 +53,21 @@ Pair this Challenge with a **rich HTML description** in the header to give the P
 
 ### The Challenge screen
 
-When the Player opens the Challenge from the Mission, they see an image preview area (initially with a placeholder icon), a **3-step progress bar** numbered 1, 2, 3 and the **"Select Photo/Video"** button.
+When the Player opens the Challenge from the Mission, they see an image preview area (initially with a placeholder icon), a **2-step progress bar** and the **"Select Photo/Video"** button.
 
-![Mobile view of the Upload Photo Challenge — image placeholder, 3-step bar and the Select Photo/Video button](/img/webapp-reto-subir-foto-mobile.png)
+![Mobile view of the Upload Photo Challenge — image placeholder, 2-step bar and the Select Photo/Video button](/img/webapp-reto-subir-foto-2-fases-mobile.png)
 
 ### Game flow
 
-The process is guided in **3 steps**:
+The process is guided in **2 steps**:
 
 **Step 1 — Select**: the Player taps "Select Photo/Video" and the device offers the options available on that platform: open the photo library, take a photo with the camera, record a video or select a file.
 
-**Step 2 — Preview**: the selected image or video appears in the preview area so the Player can confirm it is the right one.
+**Step 2 — Upload**: the image or video appears in the preview area and the Player confirms it with **"Share Photo/Video"**. A bar shows the upload percentage ("Uploading the photo… 63%") and, when it finishes, they go straight to the Challenge's result. The photo appears in the **Adventure's Gallery**, visible to all participants.
 
-**Step 3 — Send**: the Player confirms the upload. The image is uploaded to the server, the points are awarded and the photo appears automatically in the **Adventure's Gallery**, visible to all participants.
+![Upload Photo Challenge while the image is being uploaded, with the percentage bar](/img/webapp-reto-subir-foto-progreso.png)
+
+With no connection, the photo is saved on the device and sent later (see [Playing offline](../webapp/jugar-sin-conexion.md)).
 
 :::note If the Adventure runs out of space
 So as not to interrupt a game in progress, Players can keep uploading photos and videos even when the Adventure has reached its storage limit, within a **grace margin** (by default, up to 150 % of the License's storage). If the Adventure also exceeds that margin, the Player sees the message **«This Adventure has run out of space and cannot accept any more photos or videos. Let the organizer know.»** and the Challenge is not marked as completed. To avoid this, keep an eye on your Adventures' storage and expand it in time with a [Booster](../aventuras/configuracion.md#-expanding-storage-with-boosters) (see [Storage per Adventure](../tokens.md#-storage-per-adventure)).
@@ -107,9 +109,9 @@ The Player will paste that text as it is. Keep it short, make sure it makes sens
 
 ### What the Player will see 🎮
 
-With this step on, the Challenge's progress bar goes from 3 to **4 steps**: the usual ones (select, preview, send) plus publishing and validating.
+With this step on, the Challenge's progress bar goes from 2 to **3 steps**: the usual ones (select and upload) plus publishing and validating.
 
-After uploading their photo, the Player sees the **"Post your photo on your socials and take part!"** screen with numbered instructions:
+After uploading their photo, the Player goes straight to the **"Post your photo on your socials and take part!"** screen with numbered instructions:
 
 **1 — Copy the text**: they tap the text box ("Tap to copy the text") and it is copied to the clipboard.
 
@@ -123,9 +125,9 @@ After uploading their photo, the Player sees the **"Post your photo on your soci
 
 ![Validation screen where the Player pastes the link to their post](/img/webapp-reto-subir-foto-rrss-validar.png)
 
-Once it is sent, the Player sees the confirmation **"Link received! Post validated."** and all four steps are completed:
+Once it is sent, the Player sees the confirmation **"Link received! Post validated."** and all the steps are completed:
 
-![Link received confirmation with all four steps of the Challenge completed](/img/webapp-reto-subir-foto-rrss-validado.png)
+![Link received confirmation with all the steps of the Challenge completed](/img/webapp-reto-subir-foto-rrss-validado.png)
 
 ### Reviewing the posted links 👑
 

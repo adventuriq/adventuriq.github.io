@@ -45,10 +45,16 @@ Si lo creas desde la ficha de una **Misión** (botón **+ Nuevo Reto** de su apa
 
 ![Ventana Crear Reto - Información básica: tipo elegido, idioma por defecto de la Aventura, Título del Reto, Descripción y botón Crear Reto](/img/gamifier-reto-crear.png)
 
-- **Creado desde una Misión**: el Reto queda enlazado a ella y vuelves a la ficha de la Misión, donde aparece en su apartado **Retos**.
+- **Creado desde una Misión**: el Reto queda enlazado a ella y aparece la ventana **«Reto creado»**, donde eliges cómo seguir: **«Escribir el contenido ahora»** (abre su ficha), **«Crear otro Reto»** o **«Volver a la Misión»**.
 - **Creado desde la Aventura**: se abre directamente la ficha del Reto.
 
+![Ventana Reto creado con las opciones Escribir el contenido ahora, Crear otro Reto y Volver a la Misión](/img/gamifier-reto-creado.png)
+
+El Reto nace con un texto de ejemplo. Hasta que escribas el tuyo, lo verás en los listados con la etiqueta **«Falta contenido»**.
+
 Para terminar de configurarlo, abre el Reto (botón de editar en el apartado **Retos**): su ficha muestra todos los apartados (Datos, Código, Llave, Opciones, Imágenes, Traducciones, Localización, Objetos Digitales y la configuración propia del tipo). Lo que no aparece al crear se guarda con sus valores por defecto.
+
+Si prefieres que te guíen, el [Constructor de Aventuras](../aventuras/constructor-de-aventuras.md) te acompaña para crear y completar cualquier tipo de Reto.
 
 :::tip ¿Un Reto parecido a otro que ya tienes?
 [Duplícalo](duplicar-retos.md) con todo su contenido y cambia solo lo que necesites.
@@ -87,6 +93,8 @@ La ficha de cualquier Reto tiene la misma organización que la de la Aventura y 
 
 - **Ficha**: Datos del Reto, Acceso por Código, Acceso por Llave digital, Opciones y disponibilidad, Imágenes y Traducciones (título y descripción del Reto).
 - **En juego**: Localización, Objetos, **Configuración del Reto** (puntuación y opciones de la mecánica) y **Textos de la mecánica**.
+
+Para colocar el Reto en el mapa, ve a **Localización**: lo tienes en [Ubicación del Reto](ubicacion-del-reto.md).
 
 Los apartados que no aplican no aparecen en el índice: por ejemplo, **Textos de la mecánica** solo aparece en Subir Foto cuando tiene activado compartir en redes sociales, y en Realidad Aumentada solo si el Reto tiene pregunta. La barra con **Guardar** y **Eliminar** queda fija al pie mientras editas.
 

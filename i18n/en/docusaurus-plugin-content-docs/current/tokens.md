@@ -350,6 +350,9 @@ Branding is **contracted and billed separately**, and it's available with **any 
 **Do Tokens expire?**
 No, never. The Tokens you buy stay in your account indefinitely until they're used.
 
+**Does testing my Adventure use Tokens?**
+No, if you play it with the account that manages it: its Game Master or the Game Designer who created it. You can test it even as a Draft. Any other account counts as one more Player.
+
 **Can I use Tokens in several different Adventures?**
 Yes, Tokens are fungible. A Token originally bought for one Adventure can be used in any other Adventure in your account.
 

@@ -11,7 +11,7 @@ keywords: [reto, subir-foto, compartir-foto, galería, imagen, vídeo, redes soc
      alt="Icono del Reto Subir Foto"
      className="reto-icon" />
 
-**Subir Foto** es un Reto visual donde el Player toma o selecciona una foto (o vídeo) desde su dispositivo. La imagen se comparte automáticamente en la Galería de la Aventura, visible para todos los participantes. El proceso está guiado en 3 fases para facilitar la experiencia en cualquier dispositivo.
+**Subir Foto** es un Reto visual donde el Player toma o selecciona una foto (o vídeo) desde su dispositivo. La imagen se comparte automáticamente en la Galería de la Aventura, visible para todos los participantes. El proceso está guiado en 2 fases para facilitar la experiencia en cualquier dispositivo.
 
 :::info 🎯 Vista combinada
 Esta página combina la **vista del Game Master** (configuración del Reto en el Gamifier) y la **vista del Player** (experiencia en la Webapp). Cada sección está marcada con 👑 o 🎮 según corresponda.
@@ -23,7 +23,7 @@ Casos de uso típicos: actividades de team-building donde los equipos documentan
 
 El Game Master crea un Reto de tipo Subir Foto dentro de una Misión. La configuración es mínima: solo define los puntos que recibe el Player al subir la foto. No hay validación automática del contenido — cualquier imagen o vídeo que suba el Player se acepta.
 
-Cuando el Player abre el Reto, ve un proceso guiado en 3 fases: seleccionar o tomar la foto/vídeo, previsualizarla y confirmar el envío. La imagen se sube al servidor y aparece automáticamente en la Galería de fotos de la Aventura, accesible por todos los Players.
+Cuando el Player abre el Reto, ve un proceso guiado en 2 fases: seleccionar la foto o el vídeo, y subirlo. La imagen se sube al servidor y aparece automáticamente en la Galería de fotos de la Aventura, accesible por todos los Players.
 
 Opcionalmente puedes añadir un paso más: pedir al Player que publique esa foto en sus redes sociales y valide el enlace de su publicación. Lo tienes en [Compartir en Redes Sociales](#compartir-en-redes-sociales).
 
@@ -53,19 +53,21 @@ Combina este Reto con una **descripción rica en HTML** en la cabecera para dar 
 
 ### Pantalla del Reto
 
-Cuando el Player abre el Reto desde la Misión, ve un área de previsualización de imagen (inicialmente con un icono de placeholder), una **barra de progreso de 3 fases** numeradas (1, 2, 3) y el botón **"Seleccionar Foto/Vídeo"**.
+Cuando el Player abre el Reto desde la Misión, ve un área de previsualización de imagen (inicialmente con un icono de placeholder), una **barra de progreso de 2 fases** y el botón **"Seleccionar Foto/Vídeo"**.
 
-![Vista móvil del Reto Subir Foto — placeholder de imagen, barra de 3 fases y botón Seleccionar Foto/Vídeo](/img/webapp-reto-subir-foto-mobile.png)
+![Vista móvil del Reto Subir Foto — placeholder de imagen, barra de 2 fases y botón Seleccionar Foto/Vídeo](/img/webapp-reto-subir-foto-2-fases-mobile.png)
 
 ### Flujo de juego
 
-El proceso es guiado en **3 fases**:
+El proceso es guiado en **2 fases**:
 
 **Fase 1 — Seleccionar**: el Player pulsa "Seleccionar Foto/Vídeo" y el dispositivo ofrece las opciones disponibles según la plataforma: acceder a la fototeca, hacer una foto con la cámara, grabar un vídeo o seleccionar un archivo.
 
-**Fase 2 — Previsualizar**: la imagen o vídeo seleccionado aparece en el área de previsualización para que el Player confirme que es la correcta.
+**Fase 2 — Subir**: la imagen o el vídeo aparece en el área de previsualización y el Player lo confirma con **"Compartir Foto/Vídeo"**. Una barra muestra el porcentaje de subida («Subiendo la foto… 63 %») y, al acabar, llega directamente al resultado del Reto. La foto aparece en la **Galería de la Aventura**, visible para todos los participantes.
 
-**Fase 3 — Enviar**: el Player confirma el envío. La imagen se sube al servidor, se asignan los puntos y la foto aparece automáticamente en la **Galería de la Aventura**, visible para todos los participantes.
+![Reto Subir Foto mientras se sube la imagen, con la barra de porcentaje](/img/webapp-reto-subir-foto-progreso.png)
+
+Sin conexión, la foto se guarda en el dispositivo y se envía más tarde (ver [Jugar sin conexión](../webapp/jugar-sin-conexion.md)).
 
 :::note Si la Aventura se queda sin espacio
 Para no cortar una partida en curso, los Players pueden seguir subiendo fotos y vídeos aunque la Aventura haya llegado a su límite de espacio, con un **margen de cortesía** (por defecto, hasta el 150 % del espacio de la Licencia). Si la Aventura supera también ese margen, el Player ve el mensaje **«Esta Aventura se ha quedado sin espacio y no admite más fotos ni vídeos. Avisa a quien la organiza.»** y el Reto no se da por completado. Para evitarlo, revisa el espacio de tus Aventuras y amplíalo a tiempo con un [Booster](../aventuras/configuracion.md#-ampliar-el-espacio-con-boosters) (ver [Almacenamiento por Aventura](../tokens.md#-almacenamiento-por-aventura)).
@@ -107,9 +109,9 @@ El Player va a pegar ese texto tal cual. Que sea corto, que se entienda fuera de
 
 ### Así lo verá el Player 🎮
 
-Con este paso activo, la barra de progreso del Reto pasa de 3 a **4 fases**: a las de siempre (seleccionar, previsualizar, enviar) se le suma la de publicar y validar.
+Con este paso activo, la barra de progreso del Reto pasa de 2 a **3 fases**: a las de siempre (seleccionar y subir) se le suma la de publicar y validar.
 
-Tras subir su foto, el Player ve la pantalla **"¡Publica tu foto en tus redes y participa!"** con las instrucciones numeradas:
+Tras subir su foto, el Player llega directamente a la pantalla **"¡Publica tu foto en tus redes y participa!"** con las instrucciones numeradas:
 
 **1 — Copiar el texto**: toca el cuadro del texto ("Toca para copiar el texto") y se copia al portapapeles.
 
@@ -123,9 +125,9 @@ Tras subir su foto, el Player ve la pantalla **"¡Publica tu foto en tus redes y
 
 ![Pantalla de validación donde el Player pega el enlace de su publicación](/img/webapp-reto-subir-foto-rrss-validar.png)
 
-Al enviarlo, el Player ve la confirmación **"¡Enlace recibido! Publicación validada."** y las cuatro fases quedan completadas:
+Al enviarlo, el Player ve la confirmación **"¡Enlace recibido! Publicación validada."** y todas las fases quedan completadas:
 
-![Confirmación de enlace recibido con las cuatro fases del Reto completadas](/img/webapp-reto-subir-foto-rrss-validado.png)
+![Confirmación de enlace recibido con todas las fases del Reto completadas](/img/webapp-reto-subir-foto-rrss-validado.png)
 
 ### Revisar los enlaces publicados 👑
 

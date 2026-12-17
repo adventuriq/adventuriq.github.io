@@ -31,17 +31,17 @@ Before changing the status to Published, make sure you have covered these points
 | **Enough Tokens** | Summary panel / [Token Store](/tokens) | Each Player uses 1 Token when starting the Adventure. Without Tokens, Players will not be able to play. |
 | **GamePIN shared** | Adventure editor → Adventure Access | Players need the GamePIN (or the direct link / QR) to join. |
 
-:::warning Content is not validated
-When you publish, the platform checks the **License**, the **Tokens** and the **storage** (see [Why could it not be published?](#-why-could-it-not-be-published)), but it **does not check** whether your Adventure has Missions, Challenges or content. You can publish an empty Adventure without any warning. Go through the checklist above before changing the status.
+:::tip Let the Gamifier review it for you
+Click **[Check Adventure](comprobar-aventura.md)** on the Adventure page: it goes through every Mission, Challenge, language and image, and takes you to fix whatever is missing. Things left undone don't stop you from publishing: only the License, the Tokens and the storage do (see [Why could it not be published?](#-why-could-it-not-be-published)).
 :::
 
 :::tip Test before publishing
-While the Adventure is in Draft, you can play it as a Game Master or Game Designer without using Tokens. Take the chance to go through the whole experience and check that Challenges, maps and rewards work as you expect.
+While the Adventure is in Draft, you can play it as a Game Master or Game Designer without using Tokens: click **"Test as Player"** on the [Next steps](constructor-de-aventuras.md#siguientes-pasos) card. Take the chance to go through the whole experience and check that Challenges, maps and rewards work as you expect.
 :::
 
 ## 🚀 How to publish an Adventure
 
-You can change an Adventure's status from **two places**: directly in the **Adventures list** or from the Adventure's **editor**. In both cases the change **is saved instantly**, without clicking "Save Adventure", and a window confirms the result.
+You can change an Adventure's status from **two places**: directly in the **Adventures list** or from the Adventure's **editor**. In both cases the change **is saved instantly**, without clicking "Save Adventure", and a window confirms the result. If it is the first time or something is left to review, you will see a [confirmation window](#confirmacion) first.
 
 ### From the Adventures list
 
@@ -72,8 +72,20 @@ If it does not, the **"The Adventure could not be published"** window appears wi
 The automatic save stores **the whole Adventure**: if you had other unfinished changes in the editor (dates, texts…), they are saved too. And if publishing is blocked, the status goes back to **draft**, but **the rest of the changes are saved**.
 :::
 
-:::caution There is no prior confirmation
-As soon as you choose **PUBLISHED** (or **published** in the editor), the Adventure is published and becomes visible to Players immediately (if the dates allow it). Go through the checklist above before changing the status.
+### The confirmation before publishing {#confirmacion}
+
+Before publishing, the Gamifier reviews the Adventure. If the License has not started counting yet or something is pending, it shows you and asks you to confirm:
+
+![The Publish the Adventure? window: notice that the License starts counting, a Mission with no Challenges and how many things are left to review](/img/gamifier-publicar-confirmacion-avisos.png)
+
+- **The License**: the first time, it reminds you that it starts counting and for how many days. This cannot be undone.
+- **Before publishing, check this**: Missions with no Challenges, Challenges with the sample text, Challenges that are not in any Mission or dates already past.
+- **"N things left to review. Check Adventure →"**: takes you to [Check Adventure](comprobar-aventura.md) without publishing.
+
+Click **Publish** to go ahead or **Cancel** to leave it as it was. The warnings are there to help: you can publish anyway.
+
+:::caution If there is nothing to warn about, it publishes straight away
+When the License is already running and nothing is pending, the Adventure is published as soon as you change the status, and Players can see it immediately if the dates allow it.
 :::
 
 ## ❓ Why could it not be published?

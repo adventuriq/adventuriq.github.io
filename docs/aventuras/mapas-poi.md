@@ -13,6 +13,14 @@ Cada Aventura puede tener un **mapa asociado** que se muestra al Player en la We
 Esta página combina la **vista del Game Master** (configuración en el Gamifier) y la **vista del Player** (experiencia en la Webapp). Cada sección está marcada con 👑 o 🎮 según corresponda.
 :::
 
+## ¿Tu Aventura usa mapas? 👑 {#usa-mapas}
+
+Al [crear la Aventura](crear-aventura.md#como-construirla) indicas si usará mapas. Puedes cambiarlo cuando quieras en la ficha, en **Opciones de la Aventura**, con el interruptor **«Esta Aventura usa mapas y GPS»** (también desde la cabecera del [Constructor](constructor-de-aventuras.md#mapas)).
+
+![Opciones de la Aventura con el interruptor Esta Aventura usa mapas y GPS activado](/img/gamifier-usa-mapas-interruptor.png)
+
+Con el interruptor apagado, el [modo básico](../gamifier/modo-basico-y-experto.md) oculta el mapa y la localización de la Aventura, sus Misiones y sus Retos. No se borra nada, lo que ya está en uso se sigue viendo y en modo experto lo ves todo.
+
 ## Tipos de mapa 👑
 
 Al crear un mapa para la Aventura, el Game Master elige entre tres tipos:
@@ -85,9 +93,13 @@ Cada POI se configura con los siguientes campos:
 | **Título** | Nombre del punto de interés visible en el mapa. |
 | **Descripción** | Texto descriptivo que se muestra al pulsar el marcador. |
 | **Imagen** | Imagen asociada al POI. |
-| **Coordenadas** | Latitud y Longitud para posicionar el marcador en el mapa. |
+| **Localización** | El punto del mapa. Busca la dirección, haz clic en el mapa o pega unas coordenadas, y pulsa **Guardar ubicación**. Funciona igual que en [los Retos](../retos/ubicacion-del-reto.md#ficha), sin círculo ni distancia. |
 
-Los POI se crean y gestionan desde el apartado **POIs** de la ficha de la Aventura (entrada **POIs** del índice lateral), con el botón **+ Nuevo POI**. Cada POI tiene su propia ficha con cabecera e índice lateral, igual que la Aventura. Se pueden crear tantos como sean necesarios para enriquecer la experiencia del mapa.
+Los POI se crean y gestionan desde el apartado **POIs** de la ficha de la Aventura (entrada **POIs** del índice lateral), con el botón **+ Nuevo POI**. Cada POI tiene su propia ficha con cabecera e índice lateral, igual que la Aventura. Se pueden crear tantos como sean necesarios para enriquecer la experiencia del mapa. El apartado **POIs** solo se ve en [modo experto](../gamifier/modo-basico-y-experto.md), o también en básico si ya tienes alguno.
+
+Los POI **no son obligatorios**. Si los usas, [Comprobar Aventura](comprobar-aventura.md) revisa que cada uno tenga título en todos los idiomas y esté colocado en el mapa (si no, el Player no lo ve).
+
+![Comprobar Aventura en un Punto de Interés: falta el título en inglés y no está colocado en el mapa](/img/gamifier-comprobar-aventura-poi.png)
 
 :::tip 👑 Para el Game Master
 Usa los POI para señalar puntos de referencia, servicios (baños, cafetería, punto de información), ubicaciones de interés cultural o cualquier lugar relevante que el Player deba conocer pero donde no haya un Reto que completar. En una gymkana urbana, por ejemplo, un POI puede marcar "Aquí hay una fuente" o "Punto de encuentro".
@@ -282,6 +294,7 @@ El punto tiene que estar en **España (incluidas Canarias), Andorra o Portugal**
 
 ## Continúa aprendiendo
 
+- Colocar los Retos en el mapa: [Ubicación del Reto](../retos/ubicacion-del-reto.md).
 - Mapas a nivel de Misión: [Mapas de Misión](../misiones/mapas.md).
 - Configuración general de la Aventura: [Configuración de una Aventura](./configuracion.md).
 - Premio en el mapa de un Reto concreto: [Bloqueos y Mapa del Reto](../retos/bloqueos-mapa.md#premio-en-el-mapa).

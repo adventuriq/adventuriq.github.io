@@ -40,7 +40,7 @@ When several conditions are set at the same time, the first one to be met ends t
 
 ## Setup in the Gamifier 👑
 
-The **End Conditions** section is in the Adventure's edit form.
+The **End Conditions** section is in the Adventure's edit form. This is an advanced option: it is only shown in [expert mode](../gamifier/modo-basico-y-experto.md), or also in basic mode if it is already in use.
 
 ![The End Conditions section in the Gamifier — condition type selector, value field, add button and button to add a new OR group](/img/gamifier-aventura-condiciones-finalizacion.png)
 

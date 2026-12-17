@@ -16,7 +16,7 @@ AdventuriQ es una plataforma tecnológica de **Gamificación** que permite crear
 
 Con AdventuriQ puedes diseñar experiencias interactivas completas: desde yincanas turísticas hasta formaciones corporativas gamificadas, pasando por eventos de team building o actividades educativas.
 
-## Los cuatro roles
+## Los tres roles
 
 Dependiendo de lo que necesites hacer, usarás AdventuriQ con uno de estos roles:
 
@@ -96,6 +96,7 @@ Este manual te guiará por todas las funcionalidades de AdventuriQ. Algunos cons
 
 - **Tenlo a mano** mientras navegas por el Gamifier o juegas en la Webapp.
 - Cada página indica con un icono **quién puede hacer lo que se describe** (👑 Game Master, 🛠️ Game Designer, 🎮 Player).
+- Si no ves en el Gamifier una opción que sale aquí, activa el **[modo experto](gamifier/modo-basico-y-experto.md)** en la barra superior.
 - Usa el **buscador** de la barra superior para encontrar cualquier tema rápidamente.
 - Recuerda hacer clic en **Guardar** cada vez que modifiques algo en el Gamifier.
 - Sigue el orden del menú lateral para una lectura progresiva, o salta directamente al tema que necesites.

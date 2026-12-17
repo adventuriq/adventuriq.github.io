@@ -13,6 +13,14 @@ Every Adventure can have an **Associated Map** that is shown to the Player in th
 This page combines the **Game Master's view** (setup in the Gamifier) and the **Player's view** (the experience in the Webapp). Each section is marked with 👑 or 🎮 accordingly.
 :::
 
+## Does your Adventure use maps? 👑 {#usa-mapas}
+
+When you [create the Adventure](crear-aventura.md#como-construirla) you say whether it will use maps. You can change it whenever you want on its page, in **Adventure Options**, with the **"This Adventure uses maps and GPS"** switch (also from the header of the [builder](constructor-de-aventuras.md#mapas)).
+
+![Adventure Options with the This Adventure uses maps and GPS switch turned on](/img/gamifier-usa-mapas-interruptor.png)
+
+With the switch off, [basic mode](../gamifier/modo-basico-y-experto.md) hides the map and location of the Adventure, its Missions and its Challenges. Nothing is deleted, whatever is already in use stays visible and in expert mode you see everything.
+
 ## Map types 👑
 
 When creating a map for the Adventure, the Game Master chooses between three types:
@@ -85,9 +93,13 @@ Each POI is set up with the following fields:
 | **Title** | Name of the point of interest, shown on the map. |
 | **Description** | Descriptive text shown when the marker is tapped. |
 | **Image** | Image associated with the POI. |
-| **Coordinates** | Latitude and Longitude to place the marker on the map. |
+| **Location** | The point on the map. Search for the address, click on the map or paste coordinates, and click **Save location**. It works the same way as in [Challenges](../retos/ubicacion-del-reto.md#ficha), with no circle or distance. |
 
-POIs are created and managed in the **POIs** section of the Adventure page (the **POIs** entry in the side index), with the **+ New POI** button. Each POI has its own page with a header and side index, just like the Adventure. You can create as many as you need to enrich the map experience.
+POIs are created and managed in the **POIs** section of the Adventure page (the **POIs** entry in the side index), with the **+ New POI** button. Each POI has its own page with a header and side index, just like the Adventure. You can create as many as you need to enrich the map experience. The **POIs** section is only shown in [expert mode](../gamifier/modo-basico-y-experto.md), or also in basic mode if you already have one.
+
+POIs are **not required**. If you use them, [Check Adventure](comprobar-aventura.md) checks that each one has a title in every language and is placed on the map (otherwise the Player doesn't see it).
+
+![Check Adventure on a Point of Interest: the title in English is missing and it is not placed on the map](/img/gamifier-comprobar-aventura-poi.png)
 
 :::tip 👑 For the Game Master
 Use POIs to mark landmarks, facilities (toilets, café, information point), places of cultural interest or any relevant spot the Player should know about but where there is no Challenge to complete. In an urban treasure hunt, for example, a POI can mark "There is a fountain here" or "Meeting point".
@@ -282,6 +294,7 @@ The point has to be in **Spain (including the Canary Islands), Andorra or Portug
 
 ## Keep learning
 
+- Placing the Challenges on the map: [Challenge location](../retos/ubicacion-del-reto.md).
 - Maps at Mission level: [Mission maps](../misiones/mapas.md).
 - General Adventure settings: [Adventure settings](./configuracion.md).
 - The prize on the map for a specific Challenge: [Challenge locks and map](../retos/bloqueos-mapa.md#premio-en-el-mapa).

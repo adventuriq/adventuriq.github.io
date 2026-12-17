@@ -19,6 +19,8 @@ The conditions editor organizes the rules into **Groups**. Each Group works as a
 
 ### Structure
 
+This is an advanced option: it is only shown in [expert mode](../gamifier/modo-basico-y-experto.md), or also in basic mode if it is already in use.
+
 The **Mission End Conditions** section shows:
 
 **Group 1 — "All these conditions must be met (AND)"**: contains a table with the configured conditions. Each row shows the condition's ID, its description, its value and edit/delete buttons.

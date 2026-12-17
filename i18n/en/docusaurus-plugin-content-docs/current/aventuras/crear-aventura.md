@@ -13,6 +13,10 @@ Only the **Game Master** can create new Adventures.
 
 Creating an Adventure is the first step in building your gamified experience in AdventuriQ. You do it in the Gamifier with a guided three-step wizard that takes you from choosing the license to having your Adventure ready to design.
 
+:::tip Can't see an option from this manual?
+The Gamifier has a **basic mode**, with what you need to get going, and an **expert mode**, with everything. If an option seems to be missing, turn on the **"Expert mode"** switch in the top bar (see [Basic mode and expert mode](../gamifier/modo-basico-y-experto.md)).
+:::
+
 ## 📋 Before you start
 
 To create an Adventure you need:
@@ -33,9 +37,13 @@ The **Game Designers** card works the same way: it counts the unassigned Game De
 
 ![Account summary cards in the Adventure list: My Adventures with the + New Adventure link, Token Balance, Available Licenses and Game Designers](/img/gamifier-listado-resumen-cuenta.png)
 
+If you don't have any Adventures yet, the list welcomes you with the three steps to create your first one and a large **New Adventure** button. If you are a Game Designer, you will see that you have to wait for your Game Master to assign you one.
+
+<!-- 📸 CAPTURA PENDIENTE: /img/gamifier-bienvenida-sin-aventuras.png — Listado de Aventuras vacío con la bienvenida (requiere una cuenta sin Aventuras) -->
+
 ### Selecting a License
 
-When you click **+ New Adventure**, a dialog opens with the list of your available licenses. Select the license you want to assign to your new Adventure and click **Create Adventure**.
+When you click **+ New Adventure**, the **"Choose the licence for your Adventure"** window opens with the list of your available licenses. Select the one you want to assign to your new Adventure and click **Continue**: the **New Adventure** wizard opens, with its three steps.
 
 ![License selection dialog showing the available licenses with ID, Type, Billing Period and purchase date columns](/img/gamifier-crear-seleccionar-licencia.png)
 
@@ -58,7 +66,7 @@ The license is linked to the Adventure the moment you create it. You can see whi
 
 ### 🌍 With a Mundo Plan: issuing the License as you create the Adventure
 
-If you have an active **Mundo Plan**, you do not need to buy Licenses to create Adventures. When you click **+ New Adventure**, the dialog shows a notice at the top with your **Mundo Plan**: the plan name, the storage used against its limit and the expiry date, next to the **Issue Mundo License** button.
+If you have an active **Mundo Plan**, you do not need to buy Licenses to create Adventures. When you click **+ New Adventure**, the window shows a notice at the top with your **Mundo Plan**: the plan name, the storage used against its limit and the expiry date, next to the **Issue Mundo License** button.
 
 ![Create Adventure dialog with the Mundo Plan notice (plan name, storage used against the limit and expiry) and the Issue Mundo License button above the list of licenses](/img/gamifier-crear-aventura-plan-mundo.png)
 
@@ -67,7 +75,7 @@ If you have an active **Mundo Plan**, you do not need to buy Licenses to create 
 
 ![Issue Mundo License window with the Plan details and the choice of Individual or Team game mode](/img/gamifier-emitir-licencia-mundo.png)
 
-3. The new license appears first in the list and **already selected** (as a Yearly license in the mode you chose): click **Create Adventure** and carry on with the wizard.
+3. The new license appears first in the list and **already selected** (as a Yearly license in the mode you chose): click **Continue** and carry on with the wizard.
 
 ![Create Adventure dialog with the newly issued yearly license selected at the top of the list and the Create Adventure button enabled](/img/gamifier-crear-aventura-licencia-mundo-emitida.png)
 
@@ -99,12 +107,12 @@ Adventures without a License show **"No license assigned"**.
 
 The first step of the wizard asks you to set when your Adventure will be available and which language it will be shown in by default.
 
-![Wizard step 1: Adventure dates and language, with start date, end date, default language and time zone fields](/img/gamifier-wizard-paso1-fechas.png)
+![Step 1 of the New Adventure wizard: start and end dates, default language and time zone](/img/gamifier-crear-paso1-fechas.png)
 
 | Field | Required | Description |
 |---|---|---|
-| **Starts** | Yes | Date and time when the Adventure becomes active. Players cannot play before this date. |
-| **Ends** | Yes | Date and time when the Adventure ends automatically. |
+| **Starts** | Yes | Date and time when the Adventure becomes active. Players cannot play before this date. Times use the 24-hour format. |
+| **Ends** | Yes | Date and time when the Adventure ends automatically. It is set to 30 days after the start by default and cannot be earlier than it. |
 | **Default language** | Yes | The Adventure's main language. It determines which language Players see the content in. Click the **Default language** button and pick it in the language window (with flag, name, code and search). You can add more languages later from the editor. |
 | **Time Zone** | No | Defaults to `Europe/Madrid (UTC+02:00)`. Change it if your Adventure is played in another part of the world. |
 
@@ -133,38 +141,43 @@ If you need your Adventure to be available in several languages, you can add tra
 
 Click **Next →** to continue.
 
-## 🏗️ Step 3 — Adventure structure
+## 🏗️ Step 3 — How to build it {#como-construirla}
 
-The last step lets you choose how to start designing your Adventure. You have two options:
+The last step asks you two questions: whether your Adventure uses maps and how you want to build it.
 
-![Wizard step 3: Adventure structure with two options — Blank Adventure and Generate structure](/img/gamifier-wizard-paso3-estructura.png)
+![Wizard step 3: Does your Adventure need maps?, the three ways to build it and the number of Missions](/img/gamifier-crear-como-construirla.png)
 
-### Blank Adventure
+### Does your Adventure need maps and geolocated Challenges?
 
-Creates an empty Adventure with no content. You design the Missions and Challenges from scratch. This is the recommended option if you already know what you want to build.
+Choose **"Yes, with maps"** if Players have to go to a place to play, or **"No, without maps"** if it is played from anywhere. You have to answer, but [you can change it whenever you want](mapas-poi.md#usa-mapas).
 
-### Generate structure
+### How do you want to build it?
 
-Automatically generates sample Missions and Challenges so you have a base to work on. It is useful if you want to explore what the platform can do or need a quick starting point.
+| Option | What it does | When to choose it |
+|---|---|---|
+| **With the assistant, step by step** (recommended) | Opens the [Adventure builder](constructor-de-aventuras.md), which guides you Mission by Mission and Challenge by Challenge. It only asks how many Missions there will be. | It is your first Adventure or you want to be guided. |
+| **Blank Adventure** | Creates an empty Adventure. You add the Missions and Challenges yourself. | You already know what you want to build. |
+| **Generate structure** | Creates Missions and Challenges with sample texts in one go. | You want a quick starting point or to explore the platform. |
 
-When you select **Generate structure**, a settings panel appears where you can say how many items to create:
+With **Generate structure** you say how many items to create:
 
 | Parameter | Description |
 |---|---|
-| **No. of Missions** | Number of Missions to generate. |
-| **No. of Q&A** | Question / Answer Challenges per Mission. |
-| **No. of Call to Action** | Call to Action Challenges per Mission. |
-| **No. of Upload Photo** | Upload Photo Challenges per Mission. |
-| **No. of Free Response** | Open Response Challenges per Mission. |
-| **No. of Linked Questions** | Linked Questions Challenges per Mission. |
-| **No. of questions in each Linked Questions** | Questions inside each Linked Questions Challenge. |
-| **Use geolocated maps** | If turned on, GPS maps are generated instead of image maps. |
+| **No. of Missions** | Missions to generate (1 by default, 30 at most). |
+| **No. of Q&A** | Question / Answer Challenges (3 by default). |
+| **No. of Call to Action** | Call to Action Challenges. |
+| **No. of Upload Photo** | Upload Photo Challenges. |
+| **No. of Free Response** | Open Response Challenges. |
+| **No. of Linked Questions** | Linked Questions Challenges. |
+| **No. of questions in each Linked Questions** | Questions inside each of those Challenges (50 at most). |
 
-Once you have chosen an option, click **Create Adventure** to finish.
+The numbers of Challenges are the **total for the Adventure** (99 at most of each type): they are shared out in turns among the Missions and are already inside them, ready for you to write their content.
 
-## ✅ Result: your Adventure in Draft status
+When you are done, click **Create Adventure** to finish.
 
-After you click **Create Adventure**, the system shows a confirmation message: **Adventure created!** The Adventure editor then opens with all the settings ready for you to start designing.
+## ✅ Result: your Adventure as a draft
+
+After you click **Create Adventure**, if you chose the assistant the [Adventure builder](constructor-de-aventuras.md) opens. With the other two options the Adventure page opens, where the [Next steps](constructor-de-aventuras.md#siguientes-pasos) card tells you how to carry on.
 
 ![Editor of the newly created Adventure showing the Draft status, dates, language, time zone and the assigned license](/img/gamifier-aventura-creada-draft.png)
 
@@ -249,10 +262,11 @@ If you run the same training for several groups, clone the Adventure once you ha
 
 With the Adventure created, you can start designing its content:
 
-1. **[Settings](configuracion.md)** — Adjust the general parameters: visibility, Player controls, End Conditions, and so on.
-2. **[Publishing an Adventure](publicar-aventura.md)** — When you are ready, change the status from Draft to Published so Players can get in.
-3. **Creating Missions and Challenges** — Start designing the experience by adding Missions and Challenges to your Adventure.
+1. **[Adventure builder](constructor-de-aventuras.md)** — Complete the Missions and Challenges with the assistant, or create them yourself from the Adventure page.
+2. **[Settings](configuracion.md)** — Adjust the general parameters: visibility, Player controls, End Conditions, and so on.
+3. **[Check Adventure](comprobar-aventura.md)** — Review everything that is missing in one go.
+4. **[Publishing an Adventure](publicar-aventura.md)** — When it is ready, publish it so Players can get in.
 
 :::tip Test your Adventure before publishing
-While the Adventure is in Draft status, you can try the Challenges yourself as Game Designer. Use the **Delete my plays** and **Delete my items** buttons in the editor to reset your tests without affecting anyone else.
+Click **"Test as Player"** on the Next steps card: you can play it even while it is a Draft and, as the Adventure's Game Master or Game Designer, you don't use Tokens. Use the **Delete my plays** and **Delete my Items** buttons on the page to reset your tests without affecting anyone else.
 :::
