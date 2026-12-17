@@ -1,57 +1,81 @@
 ---
 sidebar_position: 2
-title: ⚠️ Important Warnings
-description: Warnings and precautions you should know before creating or playing Adventures in AdventuriQ.
-keywords: [warnings, cautions, save, tokens, formats, images, adventuriq, permissions, browser]
+title: ⚠️ Warnings and recommendations
+description: The few things that can really go wrong when creating or playing Adventures in AdventuriQ (saving, file names, storage and Tokens) and tips to make them work better.
+keywords: [warnings, recommendations, save, file names, storage, tokens, images, formats, location, challenge order, permissions, connection, offline, back button, adventuriq]
 ---
 
-# ⚠️ Important Warnings
+# ⚠️ Warnings and recommendations
 
 :::info 🌐 Who should read this
 **All roles**: Game Master, Game Designer and Player.
 :::
 
-Before you create or play Adventures, go through these warnings. Knowing them in advance will save you trouble and help you get the most out of AdventuriQ.
+Few things can really go wrong. They are at the top. Below them you have tips to make your Adventure work better.
 
-## 📝 When creating and setting up Adventures
+## ⚠️ Warnings
 
-These warnings are for the **Game Master** and the **Game Designer** working in the Gamifier.
+These are for the people who create Adventures in the Gamifier: the **Game Master** and the **Game Designer**.
+
+### Save before you leave
 
 :::warning Always save your changes
-Every time you change something in the Gamifier, click **Save** before leaving the section. Unsaved changes are lost without warning.
+Each section of a page (Adventure, Mission, Challenge, Location…) has its own **Save** button. Click it before you leave.
 :::
 
-- Every image you upload must have a **different file name**. If two images share a name, one will overwrite the other.
-- Images must be **JPEG, PNG or GIF** and no larger than **100 KB** each.
-- Audio files must be in **.mp3** format.
-- The order of the Challenges inside a Mission depends on whether they have been solved or not, both in the Gamifier and in the Webapp.
+On almost every page, if you leave with unfinished changes, the **"You have unsaved changes"** window tells you which parts are missing and lets you **Keep editing** or **Leave without saving**. If you close or reload the tab, the browser asks you. But not every page has that notice, so don't rely on it alone.
 
-:::tip LAT/LONG coordinates
-To enter geographic coordinates in your Challenges or Missions, copy them straight from **Google Maps**. That way you avoid format errors and make sure the point on the map is exact.
+Some things **save themselves**: an image when you upload it, the Adventure's status when you change it and each step of the [Adventure builder](aventuras/constructor-de-aventuras.md) when you click **Next**.
+
+### A different name for each file
+
+- If you upload a file with the **same name** as another one in **the same Adventure**, the new one **replaces** the old one **without asking**, everywhere it was used. This doesn't happen between different Adventures.
+- The name can only contain **unaccented letters, numbers, hyphens (`-`), underscores (`_`) and periods**, with no spaces. Otherwise, the file isn't uploaded and you will see "Invalid file name".
+
+In the [Media Library](gamifier/biblioteca-de-medios.md) you can see which names your Adventure already uses and **Rename** files.
+
+### The Adventure's storage has a limit
+
+Each Adventure has storage space for its images, videos and audio files, which depends on its License. Once it reaches **100%** you **can't upload anything else** and "Storage limit reached" appears.
+
+To carry on, delete files you don't use or expand the storage with a [Booster](aventuras/configuracion.md#-expanding-storage-with-boosters). More details in [Storage per Adventure](tokens.md#-storage-per-adventure).
+
+### Each Player spends one Token
+
+:::warning When it is spent
+Each Player spends **one Token** the **first time** they start playing an Adventure. It comes out of the balance of the **Adventure's owner**, never the Player's. Coming back to continue the same game doesn't spend another one.
 :::
 
-## 🎮 During the game
+- **Players without an account also spend one**: one per Player. If the same person comes back from another device, they count as a new one. See [Play without sign-up](aventuras/jugar-sin-registro.md).
+- **After a Raze**, if the Player plays again, they spend a new Token. The exception is Adventures with a [single-use access Token](tokens-acceso-unico.md): the Token is spent when the code is redeemed, and playing again after a Raze doesn't spend another one.
+- **With an active Luna Plan or Mundo Plan** no Tokens are spent.
 
-These warnings affect **Players** and **Game Masters** supervising games in progress.
-
-:::danger Don't use the browser's "Back" button
-Never press the browser's **Back** button while playing an Adventure. Doing so can corrupt the player's data or show incorrect information. Always use the navigation controls inside the Webapp itself.
+:::info Who doesn't spend Tokens when testing
+Only two accounts: the Adventure's **owner** and its **creator**, that is, whoever created it or the [Game Designer](game-designer.md) you have assigned it to. They can test it even as a Draft. **Any other account spends a Token**, even if it belongs to a Game Master or a Game Designer.
 :::
 
-:::warning Browser permissions
-Before you start playing, make sure you give the browser permission to access the **Camera**, **GPS** and any other resource the Challenges need. Without these permissions, the Challenges that require them won't work properly.
-:::
+You will find every case in [What does and doesn't consume a Token](tokens.md#what-does-and-doesnt-consume-a-token).
 
-:::warning Token consumption
-Each Player spends **one Token for every game** they start in an Adventure. This includes replaying an Adventure whose game data has been wiped (Raze). Keep this in mind when planning your Adventures.
-:::
+## 💡 Recommendations
 
-:::info Tokens and test roles
-Tokens are **not spent** if you play with a user who has the **Game Master** role or who is the **Game Designer** assigned to that Adventure. Take advantage of this to test your Adventures before publishing them.
-:::
+### When creating the Adventure
 
-- The Webapp needs a **good-quality Internet connection** the first time you enter an Adventure (to download it) and for everything that happens live: Arena mode, voting, Gallery and Wall. Once downloaded, **the Adventure can be played offline** and your moves are sent automatically when the Internet comes back. See [Playing offline](webapp/jugar-sin-conexion.md).
-- If the system shows a connectivity error, try moving a few meters and **reload** the page. That usually fixes it.
+- **Use light images**, of around **100 KB**. It isn't required, but you use less storage and Players download the Adventure sooner.
+- **Choose the right format.** Images in **JPEG, PNG or GIF** (the Media Library also accepts WebP), audio in **MP3** and video preferably in **MP4**, a few seconds long and under **10 MB** (see [Cover video](aventuras/video-portada.md)).
+- **Place Challenges with the search box.** Search for the address, click on the map, use **"Use my location"** or paste coordinates or a long Google Maps link. You can also place all of a Mission's Challenges at once or do it with your phone on the spot. See [Challenge location](retos/ubicacion-del-reto.md).
+- **You decide the order of the Challenges**, with the **Order** field of each Challenge in the Mission. The Gamifier always respects it. In the Webapp, the list shows the pending Challenges first and the solved ones at the end, each group in your order; **Next Challenge** and [Challenge by Challenge](aventuras/mapas-poi.md#reto-a-reto) follow it too.
+- **Check and test before publishing.** [Check Adventure](aventuras/comprobar-aventura.md) tells you what is missing. Then play it with your own account.
+
+### When playing
+
+- **Allow the camera and GPS.** The Webapp asks for them when a Challenge needs them: tap **Allow**. If you said no, go to **GPS & camera permissions** in the menu. See [how to recover them](webapp/recuperacion-permisos-gps-camara.md).
+- **Have a good connection the first time** you enter an Adventure, so it can be downloaded. After that you can [play offline](webapp/jugar-sin-conexion.md) and your plays are sent automatically when the Internet comes back.
+- **Some things always need a connection**: Arena mode, voting, the Gallery, the Wall, maps, YouTube videos and embedded content. So do joining a Clan, redeeming an access Token and accepting the Terms and Conditions: do it before you lose signal.
+- **You can use the "Back" button** of the browser or the phone. If you are halfway through a Challenge, the Webapp first asks you **"Leave the Challenge?"**; if you leave, nothing is sent and the Challenge [stays pending](webapp/jugar-y-moverse-por-la-aventura.md#-leaving-a-challenge-halfway).
+
+:::tip If a connection notice appears
+Find somewhere with better signal and tap **Retry**, or wait: the Webapp checks again by itself. **Your plays are not lost.** There is no need to reload the page and, if you do it inside a Challenge, the answer you haven't sent yet is discarded. See [App notices and connection problems](webapp/avisos-y-problemas-de-conexion.md).
+:::
 
 ---
 

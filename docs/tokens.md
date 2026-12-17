@@ -260,10 +260,11 @@ Sustituye la Licencia Individual por la de Equipo: 36 € / mes o 400 € / año
 |---|---|---|
 | ✅ | Un Player inicia una partida nueva en una Aventura | **Sí** |
 | ✅ | Un Player entra por primera vez en una Aventura protegida con **código de acceso, QR o Token de acceso único** | **Sí** (1 Token, igual que sin bloqueo) |
+| ✅ | Un Player juega [sin registrarse](aventuras/jugar-sin-registro.md) | **Sí** (1 Token por Player) |
 | ✅ | Un Player reinicia su partida (si la Aventura permite volver a jugar) y empieza de nuevo | **Sí** |
 | ❌ | Un Player continúa una partida ya empezada | No |
 | ❌ | El Game Master hace un Raze (reset del progreso de los Players) | No |
-| ❌ | El Game Master o Game Designer prueban la Aventura | No |
+| ❌ | Juegas con la cuenta que **creó** la Aventura (o con la del Game Designer al que se la has asignado) o con la de su **propietario** | No |
 | ❌ | Cualquier partida en una Aventura cubierta por un **Plan Luna o Plan Mundo** activo | No (el límite es el espacio contratado) |
 
 Puedes seguir tu saldo y cada suma y resta de Tokens en tu [perfil del Gamifier](./gamifier/perfil-de-usuario.md#movimientos-de-tokens), pestaña **Historial › Movimientos de tokens**. En la ficha de una Aventura, un guion (**-**) en el saldo de Tokens significa que tu cuenta todavía no tiene ningún movimiento, no que el saldo sea cero.
@@ -351,7 +352,7 @@ La branderización **se contrata y se cobra aparte**, y está disponible con **c
 No, nunca. Los Tokens que compres permanecen en tu cuenta indefinidamente hasta que se usen.
 
 **¿Probar mi Aventura gasta Tokens?**
-No, si la juegas con la cuenta que la gestiona: su Game Master o el Game Designer que la creó. Puedes probarla incluso en Borrador. Cualquier otra cuenta cuenta como un Player más.
+No, si la juegas con la cuenta que la **creó** (o la del Game Designer al que se la has asignado) o con la de su **propietario**. Puedes probarla incluso en Borrador. Cualquier otra cuenta gasta un Token como un Player más, aunque sea de un Game Master o de un Game Designer.
 
 **¿Puedo usar Tokens en varias Aventuras distintas?**
 Sí, los Tokens son fungibles. Un Token comprado inicialmente para una Aventura puede usarse en cualquier otra Aventura de tu cuenta.
@@ -381,7 +382,7 @@ Es una personalización de la Webapp que ven los Players: colores corporativos y
 No. El Raze solo resetea el progreso de la Aventura — no consume ni devuelve Tokens. Es una herramienta para "limpiar" el estado de una Aventura sin coste adicional.
 
 **¿Qué pasa si un Player quiere repetir la Aventura tras un Raze?**
-Consumirá un Token nuevo al iniciar la nueva partida. Cada partida es un ticket de entrada independiente, lo que te permite presupuestar con total transparencia.
+Consumirá un Token nuevo al iniciar la nueva partida. Cada partida es un ticket de entrada independiente, lo que te permite presupuestar con total transparencia. La excepción son las Aventuras con [Token de acceso único](tokens-acceso-unico.md): el Token se gasta al canjear el código, y volver a jugar tras un Raze no gasta otro.
 
 **¿Puedo pasar de pay-per-use a plan anual después?**
 Sí, en cualquier momento. [Contacta con nosotros](mailto:start@adventuriq.com?subject=Cambio%20a%20plan%20anual) y te ayudamos a migrar al plan que mejor se adapte a tu caso.

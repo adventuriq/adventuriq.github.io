@@ -36,7 +36,7 @@ Pulsa **[Comprobar Aventura](comprobar-aventura.md)** en la ficha: repasa todas 
 :::
 
 :::tip Prueba antes de publicar
-Mientras la Aventura está en Draft, puedes jugarla como Game Master o Game Designer sin consumir Tokens: pulsa **«Probar como Player»** en la tarjeta [Siguientes pasos](constructor-de-aventuras.md#siguientes-pasos). Aprovecha para recorrer toda la experiencia y verificar que los Retos, mapas y recompensas funcionan como esperas.
+Mientras la Aventura está en Draft, puedes jugarla con tu cuenta, si eres su Game Master o su Game Designer, sin consumir Tokens: pulsa **«Probar como Player»** en la tarjeta [Siguientes pasos](constructor-de-aventuras.md#siguientes-pasos). Aprovecha para recorrer toda la experiencia y verificar que los Retos, mapas y recompensas funcionan como esperas.
 :::
 
 ## 🚀 Cómo publicar una Aventura

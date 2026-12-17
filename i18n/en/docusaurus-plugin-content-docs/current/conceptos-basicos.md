@@ -105,10 +105,10 @@ The Game Master finds the GamePIN in the Adventure's settings in the Gamifier, a
 AdventuriQ uses two things to manage access to the platform:
 
 - **License**: lets the Game Master **create Adventures**. Without an active license, no new Adventures can be created.
-- **Token**: lets the Player **play an Adventure**. Each Player uses up **one Token for every game** they start (including replaying an Adventure after a Raze).
+- **Token**: lets the Player **play an Adventure**. Each Player uses up **one Token for every game** they start (including replaying an Adventure after a Raze, except in those that use a [single-use access Token](tokens-acceso-unico.md)).
 
-:::info Tokens and test roles
-Tokens are **not spent** when you play as a user with the **Game Master** role, or as the **Game Designer** assigned to that Adventure. Take advantage of this to test your Adventures before publishing them.
+:::info Testing doesn't spend Tokens
+Tokens are **not spent** when you play with the account of the Adventure's **owner** or of the **Game Designer** you have assigned it to. Take advantage of this to test your Adventures before publishing them. Any other account spends a Token, even if it belongs to a Game Master.
 :::
 
 ## 👥 Clans (optional)

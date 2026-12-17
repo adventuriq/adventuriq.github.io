@@ -1,57 +1,81 @@
 ---
 sidebar_position: 2
-title: ⚠️ Advertencias Importantes
-description: Advertencias y precauciones que debes conocer antes de crear o jugar Aventuras en AdventuriQ.
-keywords: [advertencias, warnings, guardar, tokens, formatos, imágenes, adventuriq, permisos, navegador]
+title: ⚠️ Advertencias y recomendaciones
+description: Lo poco que de verdad puede salir mal al crear o jugar Aventuras en AdventuriQ (guardar, nombres de archivo, espacio y Tokens) y consejos para que funcionen mejor.
+keywords: [advertencias, recomendaciones, guardar, nombres de archivo, espacio, tokens, imágenes, formatos, ubicación, orden de retos, permisos, conexión, sin conexión, botón atrás, adventuriq]
 ---
 
-# ⚠️ Advertencias Importantes
+# ⚠️ Advertencias y recomendaciones
 
 :::info 🌐 Quién debe leer esto
 **Todos los roles**: Game Master, Game Designer y Player.
 :::
 
-Antes de crear o jugar Aventuras, revisa estas advertencias. Conocerlas de antemano te ahorrará problemas y te ayudará a sacar el máximo partido a AdventuriQ.
+Hay pocas cosas que de verdad pueden salir mal. Están arriba. Debajo tienes consejos para que tu Aventura funcione mejor.
 
-## 📝 Al crear y configurar Aventuras
+## ⚠️ Advertencias
 
-Estas advertencias van dirigidas al **Game Master** y al **Game Designer** que trabajan en el Gamifier.
+Son para quien crea Aventuras en el Gamifier: el **Game Master** y el **Game Designer**.
+
+### Guarda antes de salir
 
 :::warning Guarda siempre tus cambios
-Cada vez que modifiques algo en el Gamifier, haz clic en **Guardar** antes de salir de la sección. Los cambios no guardados se pierden sin aviso.
+Cada apartado de una ficha (Aventura, Misión, Reto, Localización…) tiene su botón **Guardar**. Púlsalo antes de salir.
 :::
 
-- Todas las imágenes que subas deben tener **nombres de archivo diferentes**. Si dos imágenes comparten nombre, una sobrescribirá a la otra.
-- Las imágenes deben ser **JPEG, PNG o GIF** y no pesar más de **100 KB** cada una.
-- Los archivos de audio deben estar en formato **.mp3**.
-- El orden de los Retos dentro de una Misión responde a si están resueltos o no, tanto en el Gamifier como en la Webapp.
+En casi todas las fichas, si sales con cambios a medias, la ventana **«Tienes cambios sin guardar»** te dice qué partes faltan y te deja **Seguir editando** o **Salir sin guardar**. Si cierras o recargas la pestaña, te pregunta el navegador. Pero no todas las fichas tienen ese aviso, así que no te fíes solo de él.
 
-:::tip Coordenadas LAT/LONG
-Para introducir coordenadas geográficas en tus Retos o Misiones, cópialas directamente desde **Google Maps**. Así evitas errores de formato y te aseguras de que el punto del mapa sea exacto.
+Algunas cosas **se guardan solas**: una imagen al subirla, el estado de la Aventura al cambiarlo y cada paso del [Constructor de Aventuras](aventuras/constructor-de-aventuras.md) al pulsar **Siguiente**.
+
+### Un nombre distinto para cada archivo
+
+- Si subes un archivo con el **mismo nombre** que otro de **la misma Aventura**, el nuevo **sustituye** al anterior **sin preguntar**, en todos los sitios donde se usaba. Entre Aventuras distintas no pasa.
+- El nombre solo puede tener **letras sin tildes, números, guiones (`-`), guiones bajos (`_`) y puntos**, sin espacios. Si no, el archivo no se sube y verás «Nombre de archivo no válido».
+
+En la [Biblioteca de Medios](gamifier/biblioteca-de-medios.md) ves qué nombres usa ya tu Aventura y puedes **Renombrar** archivos.
+
+### El espacio de la Aventura tiene un límite
+
+Cada Aventura tiene un espacio para sus imágenes, vídeos y audios, que depende de su Licencia. Al llegar al **100 %** ya **no puedes subir nada más** y aparece «Límite de espacio alcanzado».
+
+Para seguir, borra archivos que no uses o amplía el espacio con un [Booster](aventuras/configuracion.md#-ampliar-el-espacio-con-boosters). Más detalles en [Almacenamiento por Aventura](tokens.md#-almacenamiento-por-aventura).
+
+### Cada Player gasta un Token
+
+:::warning Cuándo se gasta
+Cada Player gasta **un Token** la **primera vez** que empieza a jugar una Aventura. Sale del saldo del **propietario de la Aventura**, nunca del Player. Volver a entrar para seguir la misma partida no gasta otro.
 :::
 
-## 🎮 Durante el juego
+- **Los Players sin registro también gastan**: uno por Player. Si el mismo vuelve desde otro dispositivo, cuenta como uno nuevo. Ver [Jugar sin registro](aventuras/jugar-sin-registro.md).
+- **Tras un Raze**, si el Player vuelve a jugar, gasta un Token nuevo. La excepción son las Aventuras con [Token de acceso único](tokens-acceso-unico.md): el Token se gasta al canjear el código y volver a jugar tras un Raze no gasta otro.
+- **Con un Plan Luna o un Plan Mundo activo** no se gastan Tokens.
 
-Estas advertencias afectan a **Players** y a **Game Masters** que supervisan partidas en curso.
-
-:::danger No uses el botón "Atrás" del navegador
-No pulses nunca el botón **Atrás** del navegador mientras juegas una Aventura. Hacerlo puede corromper los datos del jugador o mostrar información incorrecta. Usa siempre los controles de navegación dentro de la propia Webapp.
+:::info Quién no gasta Tokens al probar
+Solo dos cuentas: la del **propietario** de la Aventura y la de su **creador**, es decir, quien la creó o el [Game Designer](game-designer.md) al que se la hayas asignado. Pueden probarla incluso en Borrador. **Cualquier otra cuenta gasta un Token**, aunque sea de un Game Master o de un Game Designer.
 :::
 
-:::warning Permisos del navegador
-Antes de empezar a jugar, asegúrate de dar permisos al navegador para acceder a **Cámara**, **GPS** y cualquier otro recurso que necesiten los Retos. Sin estos permisos, los Retos que los requieran no funcionarán correctamente.
-:::
+Tienes todos los casos en [Qué consume y qué no consume un Token](tokens.md#qué-consume-y-qué-no-consume-un-token).
 
-:::warning Consumo de Tokens
-Cada Player gasta **un Token por cada partida** que inicia en una Aventura. Esto incluye repetir una Aventura cuyos datos de juego se hayan borrado (Raze). Tenlo en cuenta al planificar tus Aventuras.
-:::
+## 💡 Recomendaciones
 
-:::info Tokens y roles de prueba
-Los Tokens **no se gastan** si juegas con un usuario que tenga rol de **Game Master** o que sea el **Game Designer** asignado a esa Aventura. Aprovecha esto para probar tus Aventuras antes de publicarlas.
-:::
+### Al crear la Aventura
 
-- La Webapp necesita una **conexión a Internet con suficiente calidad** la primera vez que entras en una Aventura (para descargarla) y para todo lo que es en directo: Modo Arena, votaciones, Galería y Muro. Una vez descargada, **la Aventura se puede jugar sin conexión** y tus jugadas se envían solas cuando vuelve Internet. Consulta [Jugar sin conexión](webapp/jugar-sin-conexion.md).
-- Si el sistema muestra algún error de conectividad, prueba a moverte unos metros y haz un **reload** de la página. Normalmente se resuelve así.
+- **Usa imágenes ligeras**, de unos **100 KB**. No es obligatorio, pero gastas menos espacio y los Players descargan la Aventura antes.
+- **Elige bien el formato.** Imágenes en **JPEG, PNG o GIF** (la Biblioteca de Medios admite también WebP), audio en **MP3** y vídeo preferiblemente en **MP4**, de pocos segundos y menos de **10 MB** (ver [Vídeo de portada](aventuras/video-portada.md)).
+- **Coloca los Retos con el buscador.** Busca la dirección, pulsa en el mapa, usa **«Usar mi ubicación»** o pega unas coordenadas o un enlace largo de Google Maps. También puedes colocar todos los de una Misión a la vez o hacerlo con el móvil en el propio sitio. Ver [Ubicación del Reto](retos/ubicacion-del-reto.md).
+- **El orden de los Retos lo decides tú**, con el campo **Orden** de cada Reto en la Misión. El Gamifier siempre lo respeta. En la Webapp, la lista muestra primero los Retos pendientes y al final los resueltos, cada grupo en tu orden; **Siguiente Reto** y [Reto a Reto](aventuras/mapas-poi.md#reto-a-reto) también lo siguen.
+- **Comprueba y prueba antes de publicar.** [Comprobar Aventura](aventuras/comprobar-aventura.md) te dice qué falta. Después, juégala con tu propia cuenta.
+
+### Al jugar
+
+- **Permite la cámara y el GPS.** La Webapp te los pide cuando un Reto los necesita: pulsa **Permitir**. Si dijiste que no, entra en el menú, en **Permisos de GPS y cámara**. Ver [cómo recuperarlos](webapp/recuperacion-permisos-gps-camara.md).
+- **Ten buena conexión la primera vez** que entras en una Aventura, para descargarla. Después puedes [jugar sin conexión](webapp/jugar-sin-conexion.md) y tus jugadas se envían solas cuando vuelve Internet.
+- **Hay cosas que siempre necesitan conexión**: el Modo Arena, las votaciones, la Galería, el Muro, los mapas, los vídeos de YouTube y los contenidos incrustados. También unirte a un Clan, canjear un Token de acceso y aceptar los Términos y Condiciones: hazlo antes de quedarte sin cobertura.
+- **Puedes usar el botón «Atrás»** del navegador o del móvil. Si estás a medias de un Reto, la Webapp te pregunta antes **«¿Salir del Reto?»**; si sales, no se envía nada y el Reto [queda pendiente](webapp/jugar-y-moverse-por-la-aventura.md#-salir-de-un-reto-a-medias).
+
+:::tip Si aparece un aviso de conexión
+Busca un sitio con más cobertura y pulsa **Reintentar**, o espera: la Webapp vuelve a comprobarlo sola. **Tus jugadas no se pierden.** No hace falta recargar la página y, si lo haces dentro de un Reto, se descarta la respuesta que aún no has enviado. Ver [Avisos y problemas de conexión](webapp/avisos-y-problemas-de-conexion.md).
+:::
 
 ---
 

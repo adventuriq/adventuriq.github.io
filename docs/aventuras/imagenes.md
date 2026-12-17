@@ -13,6 +13,7 @@ Las imágenes que se muestran en el **listado de Aventuras** son la lista visual
 - Haciendo **TAP** encima de la imagen, se obtiene una visibilidad del 100%.
 - Los formatos gráficos permitidos son: **JPEG, PNG y GIF**.
 - Los tamaños de las imágenes son recomendados.
+- Procura que cada imagen pese unos **100 KB**. No es obligatorio, pero gastas menos espacio de la Licencia y los Players descargan la Aventura antes.
 
 :::caution
 Dependiendo del dispositivo donde se juegue, las imágenes pueden aparecer cortadas. Siempre valida en la Web App cómo quedan los contenidos.

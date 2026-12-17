@@ -35,7 +35,7 @@ La ficha de la Aventura es larga, así que no hace falta recorrerla con la rueda
 
 El índice agrupa los apartados en bloques (**General**, **Acceso**, **Configuración**, **Contenido**, **Juego** y **Misiones, Retos y Objetos**). Los apartados que no aplican a tu Aventura no aparecen en el índice. En [modo básico](../gamifier/modo-basico-y-experto.md) tampoco se ven los avanzados.
 
-Si intentas salir de una ficha con cambios a medias, la ventana **«Tienes cambios sin guardar»** te dice en qué apartados los hay. Elige **Seguir editando** para volver y guardarlos, o **Salir sin guardar** para descartarlos.
+En casi todas las fichas, si intentas salir con cambios a medias, la ventana **«Tienes cambios sin guardar»** te dice en qué apartados los hay. Elige **Seguir editando** para volver y guardarlos, o **Salir sin guardar** para descartarlos.
 
 ![Ventana Tienes cambios sin guardar con los botones Seguir editando y Salir sin guardar](/img/gamifier-cambios-sin-guardar.png)
 
@@ -289,7 +289,7 @@ Una vez publicada, el Player accede a la Aventura desde la Webapp introduciendo 
 Todo lo que configuras en el Gamifier tiene impacto directo en esta experiencia: las fechas determinan cuándo puede jugar, los toggles de visibilidad controlan qué secciones aparecen en su Bitácora, y las imágenes definen la identidad visual de la Aventura.
 
 :::tip Pruébalo tú mismo
-Antes de publicar tu Aventura, juégala con un usuario con rol de Game Master o Game Designer asignado. No gastarás Tokens y podrás verificar que todo se ve y funciona como esperas.
+Antes de publicar tu Aventura, juégala con tu propia cuenta de Game Master (la propietaria de la Aventura) o con la del Game Designer asignado. No gastarás Tokens y podrás verificar que todo se ve y funciona como esperas.
 :::
 
 ## 📚 Continúa aprendiendo

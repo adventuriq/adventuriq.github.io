@@ -99,7 +99,7 @@ Desactivar un Token canjeado impide entrar con él, pero **no lo libera**: sigue
 :::
 
 :::note Se cobra una sola vez
-Cada Token canjeado te cuesta **1 Token una sola vez**, aunque el Player vuelva a introducir el código. Si dos personas intentan canjear el mismo código a la vez, solo lo consigue la primera.
+Cada Token canjeado te cuesta **1 Token una sola vez**, aunque el Player vuelva a introducir el código o vuelva a jugar tras un Raze. Si dos personas intentan canjear el mismo código a la vez, solo lo consigue la primera.
 :::
 
 Pueden ver y gestionar los Tokens de una Aventura su **propietario**, su **creador** y los **Game Designers** del Game Master o asignados a la Aventura.

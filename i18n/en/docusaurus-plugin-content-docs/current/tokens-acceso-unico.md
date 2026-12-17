@@ -99,7 +99,7 @@ Deactivating a redeemed Token stops anyone from entering with it, but it **doesn
 :::
 
 :::note You're charged only once
-Each redeemed Token costs you **1 Token only once**, even if the Player enters the code again. If two people try to redeem the same code at the same time, only the first one succeeds.
+Each redeemed Token costs you **1 Token only once**, even if the Player enters the code again or plays again after a Raze. If two people try to redeem the same code at the same time, only the first one succeeds.
 :::
 
 An Adventure's Tokens can be viewed and managed by its **owner**, its **creator** and the **Game Designers** belonging to the Game Master or assigned to the Adventure.

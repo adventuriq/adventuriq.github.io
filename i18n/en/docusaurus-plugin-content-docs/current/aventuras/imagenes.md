@@ -13,6 +13,7 @@ The images shown in the **Adventure list** make up the visual list of Adventures
 - **Tapping** the image shows it at 100% visibility.
 - The allowed image formats are: **JPEG, PNG and GIF**.
 - The image sizes given are recommendations.
+- Try to keep each image at around **100 KB**. It isn't required, but you use less of the License's storage and Players download the Adventure sooner.
 
 :::caution
 Depending on the device used to play, images may appear cropped. Always check in the Webapp how the content looks.

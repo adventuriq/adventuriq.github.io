@@ -260,10 +260,11 @@ Replace the Individual License with the Team one: €36 / month or €400 / year
 |---|---|---|
 | ✅ | A Player starts a new game in an Adventure | **Yes** |
 | ✅ | A Player enters an Adventure protected with an **access code, QR code or single-use access Token** for the first time | **Yes** (1 Token, same as without a lock) |
+| ✅ | A Player plays [without signing up](aventuras/jugar-sin-registro.md) | **Yes** (1 Token per Player) |
 | ✅ | A Player restarts their game (if the Adventure allows replaying) and starts over | **Yes** |
 | ❌ | A Player continues a game already in progress | No |
 | ❌ | The Game Master does a Raze (resetting the Players' progress) | No |
-| ❌ | The Game Master or Game Designer test the Adventure | No |
+| ❌ | You play with the account that **created** the Adventure (or that of the Game Designer you assigned it to) or with its **owner's** account | No |
 | ❌ | Any game in an Adventure covered by an active **Luna Plan or Mundo Plan** | No (the limit is the contracted storage) |
 
 You can track your balance and every Token added or deducted in your [Gamifier profile](./gamifier/perfil-de-usuario.md#token-movements), under the **History › Token movements** tab. On an Adventure's details page, a dash (**-**) in the Token balance means your account doesn't have any movements yet, not that the balance is zero.
@@ -351,7 +352,7 @@ Branding is **contracted and billed separately**, and it's available with **any 
 No, never. The Tokens you buy stay in your account indefinitely until they're used.
 
 **Does testing my Adventure use Tokens?**
-No, if you play it with the account that manages it: its Game Master or the Game Designer who created it. You can test it even as a Draft. Any other account counts as one more Player.
+No, if you play it with the account that **created** it (or that of the Game Designer you assigned it to) or with its **owner's** account. You can test it even as a Draft. Any other account spends a Token like one more Player, even if it belongs to a Game Master or a Game Designer.
 
 **Can I use Tokens in several different Adventures?**
 Yes, Tokens are fungible. A Token originally bought for one Adventure can be used in any other Adventure in your account.
@@ -381,7 +382,7 @@ It's a customization of the Webapp your Players see: your organization's corpora
 No. A Raze only resets the Adventure's progress — it neither consumes nor refunds Tokens. It's a tool to "clean up" an Adventure's state at no extra cost.
 
 **What happens if a Player wants to replay the Adventure after a Raze?**
-They'll consume a new Token when starting the new game. Each game is a separate entry ticket, which lets you budget with complete transparency.
+They'll consume a new Token when starting the new game. Each game is a separate entry ticket, which lets you budget with complete transparency. The exception is Adventures with a [single-use access Token](tokens-acceso-unico.md): the Token is spent when the code is redeemed, and playing again after a Raze doesn't spend another one.
 
 **Can I switch from pay-per-use to an annual plan later?**
 Yes, at any time. [Contact us](mailto:start@adventuriq.com?subject=Cambio%20a%20plan%20anual) and we'll help you move to the plan that best fits your case.

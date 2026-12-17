@@ -36,7 +36,7 @@ Click **[Check Adventure](comprobar-aventura.md)** on the Adventure page: it goe
 :::
 
 :::tip Test before publishing
-While the Adventure is in Draft, you can play it as a Game Master or Game Designer without using Tokens: click **"Test as Player"** on the [Next steps](constructor-de-aventuras.md#siguientes-pasos) card. Take the chance to go through the whole experience and check that Challenges, maps and rewards work as you expect.
+While the Adventure is in Draft, you can play it with your account, if you are its Game Master or its Game Designer, without using Tokens: click **"Test as Player"** on the [Next steps](constructor-de-aventuras.md#siguientes-pasos) card. Take the chance to go through the whole experience and check that Challenges, maps and rewards work as you expect.
 :::
 
 ## 🚀 How to publish an Adventure

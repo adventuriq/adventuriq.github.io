@@ -105,10 +105,10 @@ El Game Master encuentra el GamePIN en la configuración de la Aventura dentro d
 AdventuriQ utiliza dos elementos para gestionar el acceso a la plataforma:
 
 - **Licencia**: permite al Game Master **crear Aventuras**. Sin licencia activa, no se pueden crear nuevas Aventuras.
-- **Token**: permite al Player **jugar una Aventura**. Cada Player consume **un Token por cada partida** que inicia (incluido repetir una Aventura tras un Raze).
+- **Token**: permite al Player **jugar una Aventura**. Cada Player consume **un Token por cada partida** que inicia (incluido repetir una Aventura tras un Raze, salvo en las que usan [Token de acceso único](tokens-acceso-unico.md)).
 
-:::info Tokens y roles de prueba
-Los Tokens **no se gastan** si juegas con un usuario que tenga rol de **Game Master** o que sea el **Game Designer** asignado a esa Aventura. Aprovecha esto para probar tus Aventuras antes de publicarlas.
+:::info Probar no gasta Tokens
+Los Tokens **no se gastan** si juegas con la cuenta del **propietario** de la Aventura o con la del **Game Designer** al que se la has asignado. Aprovecha esto para probar tus Aventuras antes de publicarlas. Cualquier otra cuenta gasta un Token, aunque sea de un Game Master.
 :::
 
 ## 👥 Clanes (opcional)

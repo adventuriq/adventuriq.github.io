@@ -35,7 +35,7 @@ The Adventure page is long, so there is no need to scroll through it with the mo
 
 The index groups the sections into blocks (**General**, **Access**, **Settings**, **Content**, **Gameplay** and **Missions, Challenges and Items**). Sections that do not apply to your Adventure do not appear in the index. In [basic mode](../gamifier/modo-basico-y-experto.md) the advanced ones are not shown either.
 
-If you try to leave a page with unfinished changes, the **"You have unsaved changes"** window tells you which sections they are in. Choose **Keep editing** to go back and save them, or **Leave without saving** to discard them.
+On almost every page, if you try to leave with unfinished changes, the **"You have unsaved changes"** window tells you which sections they are in. Choose **Keep editing** to go back and save them, or **Leave without saving** to discard them.
 
 ![You have unsaved changes window with the Keep editing and Leave without saving buttons](/img/gamifier-cambios-sin-guardar.png)
 
@@ -289,7 +289,7 @@ Once published, the Player gets into the Adventure from the Webapp by entering t
 Everything you set up in the Gamifier has a direct impact on this experience: the dates determine when they can play, the visibility toggles control which sections appear in their Logbook, and the images define the Adventure's visual identity.
 
 :::tip Try it yourself
-Before publishing your Adventure, play it with a user who has the Game Master role or is an assigned Game Designer. You will not spend Tokens and you can check that everything looks and works as you expect.
+Before publishing your Adventure, play it with your own Game Master account (the Adventure's owner) or with the assigned Game Designer's. You will not spend Tokens and you can check that everything looks and works as you expect.
 :::
 
 ## 📚 Keep learning
