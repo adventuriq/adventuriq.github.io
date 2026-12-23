@@ -39,7 +39,7 @@ flowchart LR
 
 ## 📄 Licencias de Aventura
 
-Una **Licencia** es lo que activa tu Aventura en la plataforma. Sin ella, la Aventura permanece en Borrador (Draft) y no es accesible para los Players.
+Una **Licencia** es lo que activa tu Aventura en la plataforma. Sin ella, la Aventura permanece en Borrador y no es accesible para los Players.
 
 ### Plan Creador {#plan-creador}
 
@@ -208,7 +208,7 @@ A diferencia de las Licencias de Aventura, que empiezan a contar al publicar, el
 ### Aparcar una Aventura
 
 1. Abre la Aventura desde el listado de Aventuras.
-2. Si está publicada, cambia su estado a **Draft** y guarda: con la Aventura publicada, las Licencias Parking aparecen desactivadas en el selector con el texto «Despublica la Aventura para poder asignarle un Parking.».
+2. Si está publicada, cambia su estado a **Borrador** y guarda: con la Aventura publicada, las Licencias Parking aparecen desactivadas en el selector con el texto «Despublica la Aventura para poder asignarle un Parking.».
 
 ![Selector de Licencias en una Aventura publicada: la Licencia Parking Aventura (Anual) aparece desactivada con el texto Despublica la Aventura para poder asignarle un Parking](/img/gamifier-licencia-parking-selector-publicada.png)
 3. En el apartado **Licencia de Aventura**, pulsa **Asignar licencia**.
@@ -244,7 +244,7 @@ En el [listado de Aventuras](aventuras/crear-aventura.md#-fechas-de-la-licencia-
 
 1. Abre la Aventura aparcada y pulsa **Asignar licencia**.
 2. Elige una **Licencia de Aventura** (mensual o anual) y guarda.
-3. Cambia el estado a **Published**. Desde ese momento empieza a contar la nueva Licencia.
+3. Cambia el estado a **Publicada**. Desde ese momento empieza a contar la nueva Licencia.
 
 Si no tienes ninguna libre, [cómprala desde la propia ficha](#renovar): se aplica sola.
 

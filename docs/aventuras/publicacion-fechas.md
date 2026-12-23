@@ -10,8 +10,8 @@ title: Publicación y Fechas
 
 Una Aventura puede estar en dos estados:
 
-- **Published (Publicado)**: Los jugadores pueden jugar, siempre que esté dentro del rango de fechas configurado.
-- **Draft (Borrador)**: Solo jugable por los Administradores.
+- **Publicada**: Los jugadores pueden jugar, siempre que esté dentro del rango de fechas configurado.
+- **Borrador**: Solo jugable por su Game Master y los Game Designers asignados.
 
 El estado se cambia desde el listado de Aventuras o desde el editor, y se guarda al momento. Ver [Publicar una Aventura](./publicar-aventura.md).
 

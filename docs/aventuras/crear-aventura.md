@@ -200,11 +200,11 @@ Cuando lo tengas, haz clic en **Crear Aventura** para finalizar.
 
 Tras hacer clic en **Crear Aventura**, si elegiste el asistente se abre el [Constructor de Aventuras](constructor-de-aventuras.md). Con **Aventura en blanco** se abre la ficha de la Aventura, donde la tarjeta [Siguientes pasos](constructor-de-aventuras.md#siguientes-pasos) te dice por dónde seguir.
 
-![Editor de la Aventura recién creada mostrando el estado Draft, fechas, idioma, zona horaria y la licencia asignada](/img/gamifier-aventura-creada-draft.png)
+![Editor de la Aventura recién creada mostrando el estado Borrador, fechas, idioma, zona horaria y la licencia asignada](/img/gamifier-aventura-creada-draft.png)
 
 Tu nueva Aventura se crea con estas características:
 
-- **Estado: Borrador** (Draft) — La Aventura no es visible para los Players hasta que la publiques.
+- **Estado: Borrador** — La Aventura no es visible para los Players hasta que la publiques.
 - **GamePIN asignado** — Se genera automáticamente un código numérico de 9 dígitos que los Players usarán para unirse.
 - **Licencia vinculada** — La licencia que seleccionaste aparece en el apartado *Licencia de Aventura* del editor.
 - **Indicadores a cero** — Los contadores de jugadores empiezan todos en 0 porque aún no hay Players.

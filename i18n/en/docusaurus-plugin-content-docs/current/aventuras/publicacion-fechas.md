@@ -11,7 +11,7 @@ title: Publishing and Dates
 An Adventure can be in one of two states:
 
 - **Published**: players can play, as long as it is within the configured date range.
-- **Draft**: only playable by administrators.
+- **Draft**: only playable by its Game Master and the assigned Game Designers.
 
 The status is changed from the Adventure list or from the editor, and it is saved immediately. See [Publishing an Adventure](./publicar-aventura.md).
 

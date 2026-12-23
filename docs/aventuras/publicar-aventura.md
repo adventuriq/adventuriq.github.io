@@ -1,18 +1,18 @@
 ---
 sidebar_position: 3
 title: 📢 Publicar una Aventura
-description: Cómo publicar una Aventura en AdventuriQ para que los Players puedan jugarla — ciclo de vida Draft → Published, checklist previo, qué ocurre al publicar y cómo despublicar.
+description: Cómo publicar una Aventura en AdventuriQ para que los Players puedan jugarla — ciclo de vida Borrador → Publicada, checklist previo, qué ocurre al publicar y cómo despublicar.
 keywords: [aventura, publicar, published, draft, estado, licencia, caducidad, gamepin, gamifier, adventuriq]
 ---
 
 # 📢 Publicar una Aventura
 
 :::info 👑 Quién puede hacer esto
-Solo el **Game Master** puede cambiar el estado de una Aventura entre Draft y Published.
+Solo el **Game Master** puede cambiar el estado de una Aventura entre **Borrador** y **Publicada**.
 :::
 <!-- REVISAR: confirmar si un Game Designer asignado también ve el campo Estado (FSD 2026-10-30 cambiar-estado-aventura-desde-listado) -->
 
-Publicar una Aventura es el paso que la hace accesible a los Players. Hasta ese momento, la Aventura permanece en **Draft** y solo es visible para el Game Master y los Game Designers asignados. El ciclo habitual es:
+Publicar una Aventura es el paso que la hace accesible a los Players. Hasta ese momento, la Aventura permanece en **Borrador** y solo es visible para el Game Master y los Game Designers asignados. El ciclo habitual es:
 
 1. **Crear** la Aventura (ver [Crear una Aventura](crear-aventura.md)).
 2. **Configurar** su contenido: Misiones, Retos, recompensas, mapas, etc.
@@ -20,7 +20,7 @@ Publicar una Aventura es el paso que la hace accesible a los Players. Hasta ese 
 
 ## ✅ Antes de publicar — Checklist
 
-Antes de cambiar el estado a Published, asegúrate de haber completado estos puntos:
+Antes de cambiar el estado a **Publicada**, asegúrate de haber completado estos puntos:
 
 | Elemento | Dónde se configura | Por qué es importante |
 |---|---|---|
@@ -36,7 +36,7 @@ Pulsa **[Comprobar Aventura](comprobar-aventura.md)** en la ficha: repasa todas 
 :::
 
 :::tip Prueba antes de publicar
-Mientras la Aventura está en Draft, puedes jugarla con tu cuenta, si eres su Game Master o su Game Designer, sin consumir Tokens: pulsa **«Probar como Player»** en la tarjeta [Siguientes pasos](constructor-de-aventuras.md#siguientes-pasos). Si la App no tiene tu sesión abierta, te lleva a la pantalla de acceso para que [entres con tu cuenta](jugar-sin-registro.md#probar-en-borrador). Aprovecha para recorrer toda la experiencia y verificar que los Retos, mapas y recompensas funcionan como esperas.
+Mientras la Aventura está en Borrador, puedes jugarla con tu cuenta, si eres su Game Master o su Game Designer, sin consumir Tokens: pulsa **«Probar como Player»** en la tarjeta [Siguientes pasos](constructor-de-aventuras.md#siguientes-pasos). Si la App no tiene tu sesión abierta, te lleva a la pantalla de acceso para que [entres con tu cuenta](jugar-sin-registro.md#probar-en-borrador). Aprovecha para recorrer toda la experiencia y verificar que los Retos, mapas y recompensas funcionan como esperas.
 :::
 
 ## 🚀 Cómo publicar una Aventura
@@ -47,29 +47,29 @@ Puedes cambiar el estado de una Aventura desde **dos sitios**: directamente en e
 
 1. En el menú lateral del Gamifier, entra en **Aventuras**.
 2. Localiza la Aventura. A la derecha de su fila, junto al número de Players, verás un desplegable con el estado actual (en verde si está publicada).
-3. Elige **PUBLISHED**. Mientras se guarda aparece un pequeño indicador de carga junto al desplegable.
+3. Elige **Publicada**. Mientras se guarda aparece un pequeño indicador de carga junto al desplegable.
 
 ![Fila del listado de Aventuras con el desplegable de la columna Estado](/img/gamifier-listado-estado-desplegable.png)
 
-4. Si la Aventura cumple las condiciones, aparece la ventana **«Estado actualizado»**: *La Aventura «[título]» está ahora en estado PUBLISHED.* Pulsa **OK**.
+4. Si la Aventura cumple las condiciones, aparece la ventana **«Estado actualizado»**: *La Aventura «[título]» está ahora en estado PUBLICADA.* Pulsa **OK**.
 
 ![Ventana Estado actualizado sobre el listado de Aventuras tras publicar una Aventura](/img/gamifier-listado-estado-publicada-ok.png)
 
-Si no las cumple, aparece la ventana **«No se ha podido publicar la Aventura»** con los motivos y el desplegable vuelve a **DRAFT** (ver [¿Por qué no se ha podido publicar?](#-por-qué-no-se-ha-podido-publicar)).
+Si no las cumple, aparece la ventana **«No se ha podido publicar la Aventura»** con los motivos y el desplegable vuelve a **Borrador** (ver [¿Por qué no se ha podido publicar?](#-por-qué-no-se-ha-podido-publicar)).
 
 ### Desde el editor de la Aventura
 
 1. Entra en **Aventuras** y haz clic en la Aventura para abrir el editor.
-2. Localiza el campo **Estado** (justo debajo de las fechas) y elige **published**.
+2. Localiza el campo **Estado** (justo debajo de las fechas) y elige **Publicada**.
 
-![Editor de la Aventura con el campo Estado en "draft" — la Aventura aún no es visible para los Players](/img/gamifier-estado-draft.png)
+![Editor de la Aventura con el campo Estado en Borrador — la Aventura aún no es visible para los Players](/img/gamifier-estado-draft.png)
 
-3. **No hace falta pulsar «Guardar aventura»**: la Aventura se guarda sola en ese momento y aparece la ventana **«Estado actualizado»**: *La Aventura está ahora en estado PUBLISHED. También se han guardado el resto de cambios del formulario.*
+3. **No hace falta pulsar «Guardar aventura»**: la Aventura se guarda sola en ese momento y aparece la ventana **«Estado actualizado»**: *La Aventura está ahora en estado PUBLICADA. También se han guardado el resto de cambios del formulario.*
 
 ![Ventana Estado actualizado en el editor de la Aventura, indicando que también se han guardado el resto de cambios del formulario](/img/gamifier-editor-estado-autoguardado.png)
 
 :::warning Al cambiar el estado se guarda todo el formulario
-El guardado automático guarda **la Aventura entera**: si tenías otros cambios a medio hacer en el editor (fechas, textos…), también quedan guardados. Y si la publicación se bloquea, el estado vuelve a **draft**, pero **el resto de cambios sí se han guardado**.
+El guardado automático guarda **la Aventura entera**: si tenías otros cambios a medio hacer en el editor (fechas, textos…), también quedan guardados. Y si la publicación se bloquea, el estado vuelve a **Borrador**, pero **el resto de cambios sí se han guardado**.
 :::
 
 :::tip Publicarla al pagar
@@ -94,7 +94,7 @@ Cuando la Licencia ya está en marcha y no queda nada pendiente, la Aventura se 
 
 ## ❓ ¿Por qué no se ha podido publicar?
 
-Para pasar de **Draft** a **Published**, la Aventura tiene que cumplir estas condiciones. Si falla alguna, la ventana **«No se ha podido publicar la Aventura»** te muestra **todas** las que no se cumplen (no solo la primera) y la Aventura se queda en Draft:
+Para pasar de **Borrador** a **Publicada**, la Aventura tiene que cumplir estas condiciones. Si falla alguna, la ventana **«No se ha podido publicar la Aventura»** te muestra **todas** las que no se cumplen (no solo la primera) y la Aventura se queda en Borrador:
 
 | Condición | Mensaje si no se cumple | Cómo solucionarlo |
 |---|---|---|
@@ -112,7 +112,7 @@ Una Aventura con una Licencia recién asignada, que todavía no había empezado 
 
 ## 📌 Qué ocurre al publicar
 
-Cuando cambias el estado a **published**, se producen varios efectos:
+Cuando cambias el estado a **Publicada**, se producen varios efectos:
 
 ### La caducidad de la licencia arranca
 
@@ -129,7 +129,7 @@ Al publicar por primera vez, la licencia asignada a la Aventura comienza su peri
 Consulta los detalles y precios en [Tokens y Licencias](/tokens).
 
 :::danger La caducidad es irreversible
-Una vez que publicas la Aventura, el contador de la licencia comienza y **no se detiene**. Aunque vuelvas a poner la Aventura en Draft, la fecha de caducidad sigue corriendo. Planifica bien el momento de la primera publicación.
+Una vez que publicas la Aventura, el contador de la licencia comienza y **no se detiene**. Aunque vuelvas a poner la Aventura en Borrador, la fecha de caducidad sigue corriendo. Planifica bien el momento de la primera publicación.
 :::
 
 ### El GamePIN se activa
@@ -150,9 +150,9 @@ Si se te acaban con la Aventura publicada, quien ya jugaba continúa y los Playe
 
 Las fotos y los vídeos de los Players también ocupan. Si la Aventura supera el espacio de su Licencia, **sigue publicada 3 días** para que lo soluciones (ver [Al llegar al límite de espacio](configuracion.md#limite-de-espacio)).
 
-## 🔄 Despublicar una Aventura (volver a Draft)
+## 🔄 Despublicar una Aventura (volver a Borrador)
 
-Puedes devolver una Aventura publicada al estado **Draft** en cualquier momento, desde el **listado de Aventuras** (desplegable de estado de su fila → **DRAFT**) o desde el **editor** (campo **Estado** → **draft**). Volver a Draft no tiene condiciones y, como al publicar, se guarda al momento y aparece la ventana «Estado actualizado». Al volver a Draft:
+Puedes devolver una Aventura publicada al estado **Borrador** en cualquier momento, desde el **listado de Aventuras** (desplegable de estado de su fila → **Borrador**) o desde el **editor** (campo **Estado** → **Borrador**). Volver a Borrador no tiene condiciones y, como al publicar, se guarda al momento y aparece la ventana «Estado actualizado». Al volver a Borrador:
 
 - Los **Players que ya se unieron** conservan su progreso, pero no podrán continuar jugando hasta que vuelvas a publicar.
 - Los **nuevos Players** no podrán unirse con el GamePIN.
@@ -160,11 +160,11 @@ Puedes devolver una Aventura publicada al estado **Draft** en cualquier momento,
 - Los Players que estén jugando en ese momento **no reciben ningún aviso** — simplemente dejarán de poder avanzar.
 
 :::tip ¿Cuándo despublicar?
-Volver a Draft es útil si detectas un error en los Retos o necesitas hacer ajustes sin que los Players se vean afectados.
+Volver a Borrador es útil si detectas un error en los Retos o necesitas hacer ajustes sin que los Players se vean afectados.
 :::
 
 :::warning La caducidad no se pausa
-Recuerda que al volver a Draft la caducidad de la licencia **sigue corriendo**. No uses Draft como forma de "pausar" la Aventura a largo plazo.
+Recuerda que al volver a Borrador la caducidad de la licencia **sigue corriendo**. No uses Borrador como forma de "pausar" la Aventura a largo plazo.
 :::
 
 ## 📅 Fechas y ventana de juego
@@ -173,10 +173,10 @@ Las fechas **Empieza** y **Acaba** trabajan junto con el estado para determinar 
 
 | Estado | Dentro de fechas | Fuera de fechas |
 |---|---|---|
-| **Published** | ✅ Los Players pueden jugar | ❌ Los Players no pueden acceder |
-| **Draft** | ❌ Solo Game Master y Game Designers | ❌ Solo Game Master y Game Designers |
+| **Publicada** | ✅ Los Players pueden jugar | ❌ Los Players no pueden acceder |
+| **Borrador** | ❌ Solo Game Master y Game Designers | ❌ Solo Game Master y Game Designers |
 
-Para que un Player pueda jugar, se deben cumplir **ambas condiciones**: que la Aventura esté en Published **y** que la fecha actual esté dentro del intervalo Empieza–Acaba.
+Para que un Player pueda jugar, se deben cumplir **ambas condiciones**: que la Aventura esté Publicada **y** que la fecha actual esté dentro del intervalo Empieza–Acaba.
 
 Si un Player accede fuera de la ventana de fechas, verá un mensaje según el caso:
 
@@ -184,7 +184,7 @@ Si un Player accede fuera de la ventana de fechas, verá un mensaje según el ca
 - **Después de la fecha de fin** → el Player ve el mensaje **"Finalizada"**.
 
 :::tip
-Las fechas se pueden modificar en cualquier momento desde el editor, tanto en Draft como en Published. Si necesitas ampliar el periodo de juego, simplemente ajusta la fecha de **Acaba**.
+Las fechas se pueden modificar en cualquier momento desde el editor, tanto en Borrador como Publicada. Si necesitas ampliar el periodo de juego, simplemente ajusta la fecha de **Acaba**.
 :::
 
 ## 🔜 Siguientes pasos

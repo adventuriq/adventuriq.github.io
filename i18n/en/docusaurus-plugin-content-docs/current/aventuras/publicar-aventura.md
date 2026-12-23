@@ -47,7 +47,7 @@ You can change an Adventure's status from **two places**: directly in the **Adve
 
 1. In the Gamifier's side menu, go to **Adventures**.
 2. Find the Adventure. On the right of its row, next to the number of Players, you will see a drop-down with the current status (in green if it is published).
-3. Choose **PUBLISHED**. While it saves, a small loading indicator appears next to the drop-down.
+3. Choose **Published**. While it saves, a small loading indicator appears next to the drop-down.
 
 ![Row of the Adventures list with the drop-down in the Status column](/img/gamifier-listado-estado-desplegable.png)
 
@@ -55,21 +55,21 @@ You can change an Adventure's status from **two places**: directly in the **Adve
 
 ![Status updated window over the Adventures list after publishing an Adventure](/img/gamifier-listado-estado-publicada-ok.png)
 
-If it does not, the **"The Adventure could not be published"** window appears with the reasons, and the drop-down goes back to **DRAFT** (see [Why could it not be published?](#-why-could-it-not-be-published)).
+If it does not, the **"The Adventure could not be published"** window appears with the reasons, and the drop-down goes back to **Draft** (see [Why could it not be published?](#-why-could-it-not-be-published)).
 
 ### From the Adventure editor
 
 1. Go to **Adventures** and click the Adventure to open the editor.
-2. Find the **Status** field (just below the dates) and choose **published**.
+2. Find the **Status** field (just below the dates) and choose **Published**.
 
-![Adventure editor with the Status field set to "draft" — the Adventure is not yet visible to Players](/img/gamifier-estado-draft.png)
+![Adventure editor with the Status field set to Draft — the Adventure is not yet visible to Players](/img/gamifier-estado-draft.png)
 
 3. **There is no need to click "Save Adventure"**: the Adventure saves itself at that moment and the **"Status updated"** window appears: *The Adventure is now PUBLISHED. The rest of the changes in the form have also been saved.*
 
 ![Status updated window in the Adventure editor, stating that the rest of the changes in the form have also been saved](/img/gamifier-editor-estado-autoguardado.png)
 
 :::warning Changing the status saves the whole form
-The automatic save stores **the whole Adventure**: if you had other unfinished changes in the editor (dates, texts…), they are saved too. And if publishing is blocked, the status goes back to **draft**, but **the rest of the changes are saved**.
+The automatic save stores **the whole Adventure**: if you had other unfinished changes in the editor (dates, texts…), they are saved too. And if publishing is blocked, the status goes back to **Draft**, but **the rest of the changes are saved**.
 :::
 
 :::tip Publishing as you pay
@@ -112,7 +112,7 @@ An Adventure with a newly assigned License, whose period had not started countin
 
 ## 📌 What happens when you publish
 
-When you change the status to **published**, several things happen:
+When you change the status to **Published**, several things happen:
 
 ### The license expiry clock starts
 
@@ -152,7 +152,7 @@ Players' photos and videos take up space too. If the Adventure exceeds its Licen
 
 ## 🔄 Unpublishing an Adventure (back to Draft)
 
-You can return a published Adventure to **Draft** at any time, from the **Adventures list** (status drop-down in its row → **DRAFT**) or from the **editor** (**Status** field → **draft**). Going back to Draft has no conditions and, as with publishing, it is saved instantly and the "Status updated" window appears. When it goes back to Draft:
+You can return a published Adventure to **Draft** at any time, from the **Adventures list** (status drop-down in its row → **Draft**) or from the **editor** (**Status** field → **Draft**). Going back to Draft has no conditions and, as with publishing, it is saved instantly and the "Status updated" window appears. When it goes back to Draft:
 
 - **Players who had already joined** keep their progress, but cannot keep playing until you publish again.
 - **New Players** cannot join with the GamePIN.

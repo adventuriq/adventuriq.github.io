@@ -108,7 +108,7 @@ El primer apartado de la ficha, **Datos generales**, recoge los campos básicos 
 | Campo | Descripción |
 |---|---|
 | **Empieza / Acaba** | Fechas y horas que delimitan cuándo la Aventura es jugable. Fuera de este intervalo, los Players no pueden acceder. |
-| **Estado** | **Published** (jugable por Players) o **Draft** (solo jugable por Game Masters y Game Designers asignados). Al cambiarlo, la Aventura **se guarda sola** (con el resto del formulario) y una ventana confirma el resultado. También se puede cambiar desde el listado de Aventuras. Ver [Publicar una Aventura](publicar-aventura.md). |
+| **Estado** | **Publicada** (jugable por Players) o **Borrador** (solo jugable por Game Masters y Game Designers asignados). Al cambiarlo, la Aventura **se guarda sola** (con el resto del formulario) y una ventana confirma el resultado. También se puede cambiar desde el listado de Aventuras. Ver [Publicar una Aventura](publicar-aventura.md). |
 | **Idioma por defecto** | Idioma principal de la Aventura. Se pueden añadir hasta 9 traducciones adicionales (10 idiomas en total). |
 | **Zona Horaria** | Zona horaria que aplica a las fechas de la Aventura. |
 | **Licencia de Aventura** | Apartado propio con la Licencia activa (tipo, fecha de compra y caducidad), los Tokens restantes, el **Espacio** ocupado frente al límite de la Licencia, los **Boosters** aplicados y los botones **Asignar licencia**, **Aplicar booster** y el de compra, que cambia según la Aventura (ver [Comprar o renovar la Licencia](#comprar-o-renovar)). |
@@ -208,8 +208,8 @@ Si no lo solucionas, se despublica la noche del último día, y para volver a pu
 Pueden seguir subiendo fotos y vídeos hasta la mitad más de lo contratado: con 75 MB, hasta 112 MB (ver [Subir Foto](../retos/subir-foto.md)).
 :::
 
-:::warning Estado Draft vs Published
-Mientras la Aventura esté en **Draft**, solo tú y los Game Designers asignados podréis jugarla (sin gastar Tokens). Cambia a **Published** cuando esté lista para los Players.
+:::warning Estado Borrador o Publicada
+Mientras la Aventura esté en **Borrador**, solo tú y los Game Designers asignados podréis jugarla (sin gastar Tokens). Cambia a **Publicada** cuando esté lista para los Players.
 :::
 
 :::tip
@@ -349,7 +349,7 @@ Cada aspecto de la configuración tiene su página dedicada con explicación det
 
 | Sección | Qué encontrarás |
 |---|---|
-| [Publicación y fechas](publicacion-fechas.md) | Estado Draft/Published, automatización temporal |
+| [Publicación y fechas](publicacion-fechas.md) | Estado Borrador/Publicada, automatización temporal |
 | [Acceso a la Aventura](game-pin-bloqueos.md) | GamePIN, enlace directo, QR, bloqueos por código |
 | [Jugar sin registro (nickname)](jugar-sin-registro.md) | Acceso por nickname, sin crear cuenta |
 | [Opciones de la Aventura](visibilidad-controles.md) | Toggles de visibilidad para la Bitácora del Player |

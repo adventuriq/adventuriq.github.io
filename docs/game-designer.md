@@ -23,7 +23,7 @@ Un Game Designer tiene acceso al Gamifier con permisos orientados al **diseño d
 
 - Editar las Aventuras que el Game Master le haya asignado (Misiones, Retos, configuración, contenido).
 - Acceder a la Clasificación y al Game Board de las Aventuras asignadas para monitorizar el progreso.
-- Jugar las Aventuras asignadas en estado **Draft** sin consumir Token — ideal para testear el contenido antes de publicar.
+- Jugar las Aventuras asignadas en estado **Borrador** sin consumir Token — ideal para testear el contenido antes de publicar.
 - Usar los botones **"Eliminar mis jugadas"** y **"Eliminar mis objetos"** para reiniciar sus propias partidas de test.
 
 ## Qué NO puede hacer un Game Designer
@@ -33,7 +33,7 @@ Las limitaciones del Game Designer garantizan que el control de la cuenta perman
 - **No puede crear Aventuras** — solo el GM puede crear nuevas Aventuras y luego asignarlas al GD.
 - **No puede comprar Tokens ni Licencias** — la gestión económica es exclusiva del GM.
 - **No puede gestionar otros Game Designers** — no puede invitar ni desvincular GDs.
-- **No puede publicar Aventuras** — la publicación (cambiar de Draft a Published) requiere autorización del GM.
+- **No puede publicar Aventuras** — la publicación (cambiar de Borrador a Publicada) requiere autorización del GM.
 - **No puede acceder a la tienda** de AdventuriQ.
 - **No puede usar el botón Raze** — la eliminación masiva de estados de juego está reservada al GM.
 
