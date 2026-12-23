@@ -59,7 +59,7 @@ No se pueden tener activados a la vez el "Bloqueo por código de acceso" (códig
 Cada Token generado es una cadena alfanumérica de **9 caracteres en mayúsculas**, única por Aventura. El sistema genera los códigos automáticamente — no se pueden elegir manualmente.
 
 :::info Límite de generación según tu saldo
-El número máximo de códigos que puedes generar está limitado por tu saldo de Tokens de precompra (los mismos que compras a 1 € en la [tienda de Tokens](./tokens.md)). Generar códigos **no consume** tu saldo — solo establece el tope. El consumo real del Token ocurre cuando el Player accede a la Aventura por primera vez, siguiendo el flujo estándar.
+El número máximo de códigos que puedes generar está limitado por tu saldo de Tokens de precompra (los mismos que compras [sueltos o en packs](./tokens.md#packs-de-tokens)). Generar códigos **no consume** tu saldo — solo establece el tope. El consumo real del Token ocurre cuando el Player accede a la Aventura por primera vez, siguiendo el flujo estándar.
 :::
 
 ### La tabla de Tokens

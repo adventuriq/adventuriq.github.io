@@ -25,18 +25,21 @@ Cada apartado de una ficha (Aventura, Misión, Reto, Localización…) tiene su 
 
 En casi todas las fichas, si sales con cambios a medias, la ventana **«Tienes cambios sin guardar»** te dice qué partes faltan y te deja **Seguir editando** o **Salir sin guardar**. Si cierras o recargas la pestaña, te pregunta el navegador. Pero no todas las fichas tienen ese aviso, así que no te fíes solo de él.
 
+Si algo no se ha podido guardar, verás un **aviso rojo** con el motivo: no salgas de la pantalla (ver [Si algo no se guarda](aventuras/configuracion.md#si-algo-no-se-guarda)).
+
 Algunas cosas **se guardan solas**: una imagen al subirla, el estado de la Aventura al cambiarlo y cada paso del [Constructor de Aventuras](aventuras/constructor-de-aventuras.md) al pulsar **Siguiente**.
 
 ### Un nombre distinto para cada archivo
 
 - Si subes un archivo con el **mismo nombre** que otro de **la misma Aventura**, el nuevo **sustituye** al anterior **sin preguntar**, en todos los sitios donde se usaba. Entre Aventuras distintas no pasa.
-- El nombre solo puede tener **letras sin tildes, números, guiones (`-`), guiones bajos (`_`) y puntos**, sin espacios. Si no, el archivo no se sube y verás «Nombre de archivo no válido».
 
 En la [Biblioteca de Medios](gamifier/biblioteca-de-medios.md) ves qué nombres usa ya tu Aventura y puedes **Renombrar** archivos.
 
 ### El espacio de la Aventura tiene un límite
 
 Cada Aventura tiene un espacio para sus imágenes, vídeos y audios, que depende de su Licencia. Al llegar al **100 %** ya **no puedes subir nada más** y aparece «Límite de espacio alcanzado».
+
+Si una Aventura **publicada** lo supera, por ejemplo con las fotos de los Players, tienes **3 días** para solucionarlo antes de que se despublique. Te avisamos por correo y en tu Perfil.
 
 Para seguir, borra archivos que no uses o amplía el espacio con un [Booster](aventuras/configuracion.md#-ampliar-el-espacio-con-boosters). Más detalles en [Almacenamiento por Aventura](tokens.md#-almacenamiento-por-aventura).
 
@@ -48,7 +51,8 @@ Cada Player gasta **un Token** la **primera vez** que empieza a jugar una Aventu
 
 - **Los Players sin registro también gastan**: uno por Player. Si el mismo vuelve desde otro dispositivo, cuenta como uno nuevo. Ver [Jugar sin registro](aventuras/jugar-sin-registro.md).
 - **Tras un Raze**, si el Player vuelve a jugar, gasta un Token nuevo. La excepción son las Aventuras con [Token de acceso único](tokens-acceso-unico.md): el Token se gasta al canjear el código y volver a jugar tras un Raze no gasta otro.
-- **Con un Plan Luna o un Plan Mundo activo** no se gastan Tokens.
+- **Con un Plan Luna o un Plan Mundo activo**, o con la **[Licencia Gratis](licencia-gratis.md)**, no se gastan Tokens.
+- **Si te quedas sin Tokens**, quien ya jugaba continúa, pero los Players nuevos no pueden entrar. Tienes 7 días para comprar más antes de que tus Aventuras se despubliquen (ver [qué pasa sin Tokens](tokens.md#sin-tokens)).
 
 :::info Quién no gasta Tokens al probar
 Solo dos cuentas: la del **propietario** de la Aventura y la de su **creador**, es decir, quien la creó o el [Game Designer](game-designer.md) al que se la hayas asignado. Pueden probarla incluso en Borrador. **Cualquier otra cuenta gasta un Token**, aunque sea de un Game Master o de un Game Designer.

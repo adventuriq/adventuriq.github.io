@@ -28,7 +28,7 @@ Before changing the status to Published, make sure you have covered these points
 | **At least one Mission with Challenges** | Adventure editor → Missions | With no Missions or Challenges, Players will enter an empty Adventure. |
 | **Title and description** | Adventure editor → Content | It is the first thing Players see when they get in. |
 | **Cover image** | Adventure editor → Images | It appears on the Adventure's start screen in the Webapp. |
-| **Enough Tokens** | Summary panel / [Token Store](/tokens) | Each Player uses 1 Token when starting the Adventure. Without Tokens, Players will not be able to play. |
+| **Enough Tokens** | Summary panel / [Token Store](/tokens) | Each new Player uses 1 Token when starting the Adventure. Without Tokens you can't publish and new Players can't join. You don't need them with the [Free License](../licencia-gratis.md) or a Luna or Mundo Plan. |
 | **GamePIN shared** | Adventure editor → Adventure Access | Players need the GamePIN (or the direct link / QR) to join. |
 
 :::tip Let the Gamifier review it for you
@@ -36,7 +36,7 @@ Click **[Check Adventure](comprobar-aventura.md)** on the Adventure page: it goe
 :::
 
 :::tip Test before publishing
-While the Adventure is in Draft, you can play it with your account, if you are its Game Master or its Game Designer, without using Tokens: click **"Test as Player"** on the [Next steps](constructor-de-aventuras.md#siguientes-pasos) card. Take the chance to go through the whole experience and check that Challenges, maps and rewards work as you expect.
+While the Adventure is in Draft, you can play it with your account, if you are its Game Master or its Game Designer, without using Tokens: click **"Test as Player"** on the [Next steps](constructor-de-aventuras.md#siguientes-pasos) card. If the App doesn't have your session open, it takes you to the login screen so you can [log in with your account](jugar-sin-registro.md#probar-en-borrador). Take the chance to go through the whole experience and check that Challenges, maps and rewards work as you expect.
 :::
 
 ## 🚀 How to publish an Adventure
@@ -72,13 +72,17 @@ If it does not, the **"The Adventure could not be published"** window appears wi
 The automatic save stores **the whole Adventure**: if you had other unfinished changes in the editor (dates, texts…), they are saved too. And if publishing is blocked, the status goes back to **draft**, but **the rest of the changes are saved**.
 :::
 
+:::tip Publishing as you pay
+If you buy the license [from the Adventure page](../tokens.md#renovar), it can be published automatically as soon as the payment is confirmed.
+:::
+
 ### The confirmation before publishing {#confirmacion}
 
 Before publishing, the Gamifier reviews the Adventure. If the License has not started counting yet or something is pending, it shows you and asks you to confirm:
 
 ![The Publish the Adventure? window: notice that the License starts counting, a Mission with no Challenges and how many things are left to review](/img/gamifier-publicar-confirmacion-avisos.png)
 
-- **The License**: the first time, it reminds you that it starts counting and for how many days. This cannot be undone.
+- **The License**: the first time, it reminds you that it starts counting and for how many days. This cannot be undone. If the license is going to expire **before the "Ends" date**, it warns you too: on that day the Adventure will no longer be published.
 - **Before publishing, check this**: Missions with no Challenges, Challenges with the sample text, Challenges that are not in any Mission or dates already past.
 - **"N things left to review. Check Adventure →"**: takes you to [Check Adventure](comprobar-aventura.md) without publishing.
 
@@ -95,8 +99,8 @@ To go from **Draft** to **Published**, the Adventure has to meet these condition
 | Condition | Message if not met | How to fix it |
 |---|---|---|
 | Having a License assigned | "It has no License assigned." | Assign a License in the editor's **Adventure License** section. |
-| The License must not have expired | "Its License has expired." | Assign a new License (see [Tokens and Licenses](/tokens)). |
-| Its owner must have Tokens available (does not apply with the Luna Plan or Mundo Plan) | "Its owner has no Tokens available." | Buy Tokens in the [Store](/tokens). |
+| The License must not have expired | "Its License has expired." | [Renew the License](../tokens.md#renovar) from the Adventure page. |
+| Its owner must have Tokens available (does not apply with the Luna Plan, Mundo Plan or Free License) | "Its owner has no Tokens available." | [Buy Tokens](../tokens.md#comprar). |
 | Not using more storage than its License allows | "It uses more storage than its License allows." | Delete files you do not use from the [Media Library](../gamifier/biblioteca-de-medios.md) or extend the storage with a [Booster](configuracion.md#-expanding-storage-with-boosters). |
 | Not being parked with a Parking | "It is parked with a Parking: assign an Adventure license to it to be able to publish it." | Assign an Adventure License (see [Parking License](../tokens.md#-parking-license-parking-an-adventure)). |
 
@@ -112,14 +116,17 @@ When you change the status to **published**, several things happen:
 
 ### The license expiry clock starts
 
-When you publish for the first time, the license assigned to the Adventure starts its validity period. The same happens if you assign a new license (for example, when renewing) to an Adventure that **is already published**: it starts counting at that moment. You can see the expiry date in the editor's **Adventure License** section, where the **Expires on** field shows the exact expiry date.
+When you publish for the first time, the license assigned to the Adventure starts its validity period. If the Adventure **is already published** when you apply the license, it starts counting at that moment; when you renew, the days you had left are added. You can see the expiry date in the editor's **Adventure License** section, where the **Expires on** field shows the exact expiry date.
 
 | License type | Duration from publication |
 |---|---|
-| ANNUAL license | 12 months |
-| MONTHLY license | 30 days |
+| Creator plan, 1 year | 12 months |
+| Creator plan, 1 month | 31 days |
+| [Free License](../licencia-gratis.md) | 10 days |
+| Previous plan, annual | 12 months |
+| Previous plan, monthly | 31 days |
 
-This applies to all four license variants (individual and team). See the details and prices in [Tokens and Licenses](/tokens).
+See the details and prices in [Tokens and Licenses](/tokens).
 
 :::danger Expiry cannot be undone
 Once you publish the Adventure, the license clock starts and **does not stop**. Even if you put the Adventure back in Draft, the expiry date keeps running. Plan the moment of the first publication carefully.
@@ -135,7 +142,13 @@ If the current date is within the period set in **Starts** and **Ends**, Players
 
 ### Tokens are used
 
-Each Player who taps **Go** on the Adventure's start screen will use **1 Token** from your balance, including those who get in with an access code, QR or single-use access Token. Make sure you have enough Tokens before sharing the GamePIN. If your Adventure is covered by a **Luna Plan or Mundo Plan**, it does not use Tokens and the block for lack of Tokens does not affect you.
+Each Player who taps **Go** on the Adventure's start screen will use **1 Token** from your balance, including those who get in with an access code, QR or single-use access Token. Make sure you have enough Tokens before sharing the GamePIN. If your Adventure is covered by a **Luna Plan or Mundo Plan**, or has the **Free License**, it does not use Tokens and the block for lack of Tokens does not affect you.
+
+If you run out while the Adventure is published, anyone already playing carries on and new Players wait until you buy more. You have 7 days before it is unpublished (see [What happens if I run out of Tokens?](../tokens.md#sin-tokens)).
+
+### If it later goes over its storage
+
+Players' photos and videos take up space too. If the Adventure exceeds its License's storage, it **stays published for 3 days** so you can fix it (see [When you reach the storage limit](configuracion.md#limite-de-espacio)).
 
 ## 🔄 Unpublishing an Adventure (back to Draft)
 

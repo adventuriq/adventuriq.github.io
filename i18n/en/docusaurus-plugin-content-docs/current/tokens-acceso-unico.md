@@ -59,7 +59,7 @@ You can't have "Lock access by code" (a shared code) and "Access tokens per play
 Each generated Token is an alphanumeric string of **9 uppercase characters**, unique per Adventure. The system generates the codes automatically — you can't choose them manually.
 
 :::info Generation limit based on your balance
-The maximum number of codes you can generate is limited by your balance of prepaid Tokens (the same ones you buy at €1 in the [Token store](./tokens.md)). Generating codes **doesn't consume** your balance — it only sets the cap. The Token is actually consumed when the Player accesses the Adventure for the first time, following the standard flow.
+The maximum number of codes you can generate is limited by your balance of prepaid Tokens (the same ones you buy [singly or in packs](./tokens.md#packs-de-tokens)). Generating codes **doesn't consume** your balance — it only sets the cap. The Token is actually consumed when the Player accesses the Adventure for the first time, following the standard flow.
 :::
 
 ### The Token table

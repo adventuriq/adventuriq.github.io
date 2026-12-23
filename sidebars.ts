@@ -7,6 +7,8 @@ const sidebars: SidebarsConfig = {
     'conceptos-basicos',
     'game-designer',
     'instalar-la-app',
+    'recuperar-la-contrasena',
+    'licencia-gratis',
     'tokens',
     'tokens-acceso-unico',
     {

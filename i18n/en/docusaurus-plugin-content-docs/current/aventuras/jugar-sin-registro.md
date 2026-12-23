@@ -98,6 +98,16 @@ From that same screen, a Player who already has an AdventuriQ account can log in
 
 If they open the link again from the same device, they go straight in with all their progress. And if they had logged out, they get their account back by typing the same nickname on that same device.
 
+## 🧪 Testing it while it is a Draft {#probar-en-borrador}
+
+The nickname only works once the Adventure is **published**. While it is a Draft, only its **Game Master** and its **Game Designer** can open it, with their account.
+
+That's why, if you click **"Test as Player"** or open the link and the App doesn't have your session open, it doesn't ask for a nickname: it takes you to the login screen with a notice. Log in with your Game Master or Game Designer account and the Adventure opens so you can test it, without using Tokens.
+
+![Webapp login screen with the notice This Adventure is still a Draft](/img/webapp-aviso-borrador-sin-sesion.png)
+
+A Player who opens that link while logged in will see that the Adventure is still a Draft and will stay on their list.
+
 ## 🏟️ In an Arena mode game
 
 This is where it makes the biggest difference. With the option turned on, starting a live game is instant:
@@ -113,7 +123,7 @@ From there on, the game runs exactly as it does with registered Players.
 ![The Arena mode viewer's waiting room with the Game PIN, the QR code and the nickname of a guest Player already in](/img/modo-arena/arena-lobby-invitado.png)
 
 :::tip Try it before the event
-Turn on the option, open the Adventure's link on your phone and join as a guest. In thirty seconds you will know exactly what your Players will see on the day of the event.
+Publish the Adventure, turn on the option, open the Adventure's link on your phone and join as a guest. In thirty seconds you will know exactly what your Players will see on the day of the event.
 :::
 
 ## 📚 Keep learning

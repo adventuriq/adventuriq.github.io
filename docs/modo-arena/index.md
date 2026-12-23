@@ -55,6 +55,10 @@ Para lanzar una Aventura en Modo Arena tienes que cumplir estos requisitos:
 - Al menos **un Reto compatible** en las Misiones activas de la Aventura (ver más abajo).
 - Una **pantalla grande o proyector** para el visor y **un móvil por Player**.
 
+:::note Con la Licencia Gratis, 10 Players
+Los Players de una partida en Modo Arena también cuentan para el [límite de la Licencia Gratis](../licencia-gratis.md). Los que no caben ven que la Aventura ha llegado al límite de jugadores.
+:::
+
 :::tip Entrada sin registro para los Players
 Activa **[Jugar sin registro (nickname)](../aventuras/jugar-sin-registro.md)** en las Opciones de la Aventura y tus Players entrarán a la sala de espera escaneando el QR y tecleando solo un nickname, sin crear cuenta. Es la forma más rápida de arrancar una partida con un grupo numeroso.
 :::

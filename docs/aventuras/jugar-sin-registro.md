@@ -98,6 +98,16 @@ Desde esa misma pantalla, el Player que ya tenga cuenta de AdventuriQ puede inic
 
 Si vuelve a abrir el enlace desde el mismo dispositivo, entra directo y con todo su progreso. Y si había cerrado sesión, recupera su cuenta tecleando el mismo nickname desde ese mismo dispositivo.
 
+## 🧪 Probarla mientras está en Borrador {#probar-en-borrador}
+
+El nickname solo funciona con la Aventura **publicada**. Mientras está en Borrador, solo la pueden abrir su **Game Master** y su **Game Designer**, con su cuenta.
+
+Por eso, si pulsas **«Probar como Player»** o abres el enlace y la App no tiene tu sesión abierta, no te pide un nickname: te lleva a la pantalla de acceso con un aviso. Entra con tu cuenta de Game Master o Game Designer y la Aventura se abre para probarla, sin gastar Tokens.
+
+![Pantalla de acceso de la Webapp con el aviso Esta Aventura todavía está en Borrador](/img/webapp-aviso-borrador-sin-sesion.png)
+
+Un Player que abra ese enlace con su sesión iniciada verá que la Aventura todavía está en Borrador y se quedará en su listado.
+
 ## 🏟️ En una partida de Modo Arena
 
 Es donde más se nota. Con la opción activada, el arranque de una partida en directo es inmediato:
@@ -113,7 +123,7 @@ A partir de ahí la partida transcurre exactamente igual que con Players registr
 ![Sala de espera del visor de Modo Arena con el Game PIN, el QR y el nickname de un Player invitado ya dentro](/img/modo-arena/arena-lobby-invitado.png)
 
 :::tip Pruébalo antes del evento
-Activa la opción, abre el enlace de la Aventura en el móvil y entra como invitado. En treinta segundos sabrás exactamente qué van a ver tus Players el día del evento.
+Publica la Aventura, activa la opción, abre el enlace de la Aventura en el móvil y entra como invitado. En treinta segundos sabrás exactamente qué van a ver tus Players el día del evento.
 :::
 
 ## 📚 Continúa aprendiendo

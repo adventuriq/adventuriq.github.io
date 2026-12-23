@@ -55,6 +55,10 @@ To launch an Adventure in Arena mode, you need to meet these requirements:
 - At least **one compatible Challenge** in the Adventure's active Missions (see below).
 - A **big screen or projector** for the viewer and **one phone per Player**.
 
+:::note 10 Players with the Free License
+Players in an Arena mode game also count towards the [Free License limit](../licencia-gratis.md). Those who don't fit see that the Adventure has reached its player limit.
+:::
+
 :::tip Entry without sign-up for Players
 Turn on **[Play without sign-up (nickname)](../aventuras/jugar-sin-registro.md)** in the Adventure Options and your Players will get into the waiting room by scanning the QR code and typing just a nickname, without creating an account. It is the quickest way to get a game going with a large group.
 :::

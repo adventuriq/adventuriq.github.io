@@ -1,8 +1,8 @@
 ---
 sidebar_position: 4
 title: 🪙 Tokens and Licenses
-description: How Tokens and Licenses work in AdventuriQ — prices, annual plans, benefits and frequently asked questions about the platform's business model.
-keywords: [tokens, licenses, prices, luna plan, mundo plan, parking, booster, storage, notifications, email, inactive adventures, backup, adventuriq, gamification, cost, budget, pay per use, branding]
+description: How Tokens and Licenses work in AdventuriQ — the Creator plan, Token packs, renewals, annual plans and frequently asked questions about the platform's business model.
+keywords: [tokens, licenses, prices, creator plan, token packs, renew license, free license, luna plan, mundo plan, parking, booster, storage, notifications, email, inactive adventures, backup, adventuriq, gamification, cost, budget, pay per use, branding]
 ---
 
 # 🪙 Tokens and Licenses
@@ -13,6 +13,10 @@ keywords: [tokens, licenses, prices, luna plan, mundo plan, parking, booster, st
 
 AdventuriQ works with a simple, transparent model based on two elements: **Licenses** (to create Adventures) and **Tokens** (so Players can play). Here's everything you need to know to plan your investment.
 
+:::tip 🎁 Want to try before you pay?
+With the **[Free License](licencia-gratis.md)** you create an Adventure and up to 10 Players can play it, with no card and without using Tokens.
+:::
+
 ## 💡 AdventuriQ's economics in 30 seconds
 
 AdventuriQ's business model comes down to two steps: the Game Master gets a License to activate their Adventure and buys the Tokens they need for their Players. Each Player consumes one Token when they start their game.
@@ -20,8 +24,8 @@ AdventuriQ's business model comes down to two steps: the Game Master gets a Lice
 ```mermaid
 flowchart LR
     GM["👑 Game Master"]
-    LIC["📄 License<br/>Individual or Team<br/>Monthly or Annual"]
-    TOK["🎟️ Tokens<br/>€1 / Player"]
+    LIC["📄 Creator plan<br/>1 month or 1 year"]
+    TOK["🎟️ Tokens<br/>1 per Player"]
     AVE["🎮 Adventure<br/>active"]
     PL["👤 Player<br/>plays"]
 
@@ -37,23 +41,49 @@ flowchart LR
 
 A **License** is what activates your Adventure on the platform. Without one, the Adventure stays in Draft status and Players can't access it.
 
-AdventuriQ offers four types of License per Adventure, depending on the **game mode** (individual or team) and the **duration** (monthly or annual):
+### Creator plan {#plan-creador}
 
-| Type | Price | Duration | Game mode | Available rankings |
-|---|---|---|---|---|
-| **Monthly License (individual)** | €18 / month | 30 days from publication | Individual | Player ranking |
-| **Monthly License (team)** | €36 / month | 30 days from publication | Team | Player ranking + team ranking |
-| **Annual License (individual)** | €200 / year | 12 months from publication | Individual | Player ranking |
-| **Annual License (team)** | €400 / year | 12 months from publication | Team | Player ranking + team ranking |
+This is the License for publishing an Adventure. It covers both **individual** and **team** play.
 
-On top of these four, there is the **[Parking License](#-parking-license-parking-an-adventure)** (monthly or annual), which isn't for playing but for **keeping** an Adventure you're not using, at a lower cost.
+| Creator plan | Price | Duration from publishing |
+|---|---|---|
+| **1 month** | €19 | 31 days |
+| **1 year** | €190 (you save €38) | 12 months |
 
-You choose between **Individual and Team** when you [create the Adventure](aventuras/crear-aventura.md), and that determines whether Players compete only individually or also grouped into teams (Clans). With a Team License, in addition to the individual ranking, rankings are generated per team and for each player within their team.
+*Prices exclude taxes.* It includes **1 published Adventure** and **75 MB** of space.
+
+:::warning Tokens are sold separately
+The Creator plan **doesn't include Tokens**: each new Player uses 1, and without Tokens you can't publish the Adventure.
+:::
+
+It's a **one-time payment**, not a subscription: it doesn't renew itself.
+
+:::note Did you buy a License before?
+The monthly and annual Licenses, individual or team, that you already had **are still valid until they expire**. You'll recognize them by the **"Previous plan"** tag.
+:::
+
+There are two other Licenses: the **[Free License](licencia-gratis.md)**, to try things out with up to 10 Players, and the **[Parking License](#-parking-license-parking-an-adventure)**, which isn't for playing but for **keeping** an Adventure you're not using, at a lower cost.
+
+### Buying from the Gamifier {#comprar}
+
+The **"Plans and Tokens"** window shows you the prices without leaving the Gamifier.
+
+![Plans and Tokens window: Creator plan for 1 month and 1 year, and Tokens singly and in packs, each with its Buy button](/img/gamifier-planes-y-tokens.png)
+
+1. Open it from the **Adventure list** ("Buy Tokens" or "Buy Licenses") or from your **[Profile](gamifier/perfil-de-usuario.md#tu-plan)** ("See the Creator plan" or "Buy tokens").
+2. Click **Buy** on whatever you need. The store opens in another tab.
+3. Pay **with the same email as your AdventuriQ account**: that way the purchase reaches the Gamifier on its own.
+
+Licenses bought this way stay **unused** until you put them in an Adventure ([how to do it](#usar-licencia)). The exception is the Free License: if your Adventure has it, the Creator plan is applied to it automatically.
+
+:::tip The easiest way: buy from the Adventure
+If you already know which Adventure it's for, buy it [from its page](#renovar): it is applied automatically and can be published as you pay.
+:::
 
 :::tip 🕐 Expiry starts when you publish, not when you buy
 You can buy your License today and take the days or weeks you need to build your Adventure. The clock only starts ticking when you **publish the Adventure** and Players can start playing it. No rush, no time pressure while you create.
 
-If you **renew** the License of an Adventure that is already published, the new License starts counting from the moment you assign it.
+If the Adventure **is already published**, the days start counting as soon as the License is applied to it. When you [renew](#renovar) before it expires, the days you had left are added.
 :::
 
 ### License statuses
@@ -66,7 +96,7 @@ If you **renew** the License of an Adventure that is already published, the new 
 
 ### What happens when a License expires?
 
-When a License expires, Players can no longer access the Adventure: in the automatic check that runs every night, the published Adventure is **unpublished** and you receive an email explaining why. The **settings and content stay intact** — all you have to do is activate a new License to make it playable again.
+When a License expires, Players can no longer access the Adventure: in the automatic check that runs every night, the published Adventure is **unpublished** and you receive an email explaining why. The **settings and content stay intact** — all you have to do is [renew the License](#renovar) to make it playable again.
 
 If you won't be playing it for a while but want to keep it exactly as it is (with the Players' progress and photos), assign it a [Parking License](#-parking-license-parking-an-adventure).
 
@@ -77,12 +107,66 @@ AdventuriQ emails you in advance before the expiry date, so you can renew withou
 The License is managed from the [Adventure settings](aventuras/configuracion.md) in the Gamifier.
 
 :::tip How to choose your License
-- **Individual** if each Player competes on their own. **Team** if you want Players to play grouped into teams (Clans) with a team ranking.
-- **Monthly** if your Adventure lasts 1-3 months: maximum flexibility, you only pay for what you use.
-- **Annual** if your Adventure will be active for 4 months or more: you skip managing renewals and optimize cost.
+- **[Free License](licencia-gratis.md)** to try things out with a small group.
+- **1-month Creator plan** for an event or a campaign of a few months: you only pay for what you use.
+- **1-year Creator plan** if the Adventure will be active almost all year: it costs the same as 10 months.
 - **[Luna or Mundo Plans](#-alternative-annual-plans)** if you need unlimited Players or several Adventures.
 - **[Webapp branding](#branderizacion-del-webapp)** if you want Players to play with your visual identity: it's a separate service you can add to any License or Plan.
 :::
+
+## 🔄 Renewing an Adventure's license {#renovar}
+
+From the Adventure page you buy everything it needs in **a single payment**: license, Boosters and Tokens. Once the payment is confirmed it is applied automatically, with nothing to assign by hand.
+
+:::info 👑 Who can do this
+The Adventure's **owner**. Game Designers don't buy. Adventures under a Luna or Mundo Plan don't need a license.
+:::
+
+1. Open the Adventure page and go to **Adventure License**.
+2. Click **"Renew license and Boosters"**. If the Adventure has the Free License, the button is called **"Move to the Creator plan"**; if it has no valid license, **"See plans"**.
+
+![Purchase window from the Adventure page: 1 year selected, one space Booster, the Tokens, Publish the Adventure after payment turned on and the total](/img/gamifier-renovar-licencia.png)
+
+3. Under **"What do you want to buy?"**, choose **1 month** or **1 year**. Below it you see the date it will expire. If you have days left, they **are added** to the new ones.
+4. Under **"Space Boosters"**, choose how many you want, 20 at most.
+5. Under **"Tokens"**, add the ones you need.
+6. Leave **"Publish the Adventure after payment"** on, or turn it off if you are still preparing it. It only appears if it isn't published yet.
+7. Click **"Go to payment"**. The store opens with everything in the cart.
+8. Pay **with the same email as your account**. In a couple of minutes it is applied automatically and you get an email with the result: how long the license is valid, the Boosters applied and whether it has been published.
+
+:::warning Boosters don't move to the new license
+If your current license has Boosters and you want to keep them, you have to buy them again. The window already adds them for you.
+:::
+
+:::note If it isn't published when you pay
+With 0 Tokens, or if the files take up more than the license allows, the license **is applied anyway** but the Adventure stays a Draft. The email tells you why.
+:::
+
+### Buying only Boosters
+
+In the same window, choose **"Boosters only"**, say how many and click **"Go to payment"**. Once the payment is confirmed, the Adventure has the new space. If your license's days haven't started counting yet, the window only offers you Boosters: there is no need to renew it.
+
+### If you haven't paid yet
+
+The page shows **"Purchase awaiting payment"**. Click **"Go to payment"** to return to the cart, or **"Cancel the purchase"** if you have changed your mind.
+
+![Purchase awaiting payment notice on the Adventure page, with the Go to payment and Cancel the purchase buttons](/img/gamifier-compra-pendiente.png)
+
+The purchase is kept for **15 days**. If you pay later than that, the license stays "unused" and you apply it as explained below.
+
+### Using a license you have already bought {#usar-licencia}
+
+If you bought the license directly in the store, you get an email telling you it is ready and letting you choose the Adventure and, on your Adventures' pages, the **"You have an unused license"** notice.
+
+![You have an unused license notice on the Adventure page, with the Use it in this Adventure and publish button](/img/gamifier-licencia-sin-usar.png)
+
+1. Click the Adventure's button in the email, or **"Use it in this Adventure and publish"** on its page.
+2. Check the days and the space, and decide whether to **publish it now**.
+3. Confirm. The license stays in that Adventure and is no longer available for the others.
+
+![Use the license you bought window: 31 days, space and the Publish the Adventure now switch](/img/gamifier-usar-licencia-comprada.png)
+
+You can also pick it by hand with [Assign license](aventuras/configuracion.md#-assigning-a-license).
 
 ## 📧 Email notifications
 
@@ -94,7 +178,7 @@ AdventuriQ writes to you **before** something runs out, so you can act in time a
 | A **Game Designer License** is about to expire | About 7 days before |
 | Your **Luna or Mundo Plan** is about to expire | About 30 days before |
 | You're **low on Tokens** (5 or fewer) or have **run out**, and you have published Adventures that consume them | The moment a Player spends the Token that crosses the threshold |
-| A **published Adventure** (or your Plan) reaches **85%** of its storage, or **100%** | As soon as it happens |
+| A **published Adventure** (or your Plan) reaches **85%** of its storage, or **100%** | As soon as it happens. If it goes over while published, the email includes the **deadline** to fix it (see [Storage per Adventure](#-storage-per-adventure)) |
 | You have **Boosters** bought more than 3 days ago that you haven't applied yet | A few days after the purchase |
 
 - All notifications arrive **together in a single email**, in your preferred language (Spanish or English), with a button that takes you straight to the Adventure or to your Profile.
@@ -104,7 +188,7 @@ AdventuriQ writes to you **before** something runs out, so you can act in time a
 <!-- 📸 CAPTURA PENDIENTE: /img/tokens-correo-avisos.png — Correo «Tienes 3 avisos sobre tu cuenta» con varios bloques (Tokens, Licencia, Booster) -->
 
 :::tip From the email to the fix in one click
-If you get, for example, "The license for *My Adventure* expires on 21/11/2026", click **Open the Adventure** in the email and assign a new License from the **Adventure License** section of its details page. From then on you won't get any more notifications about that License.
+If you get, for example, "The license for *My Adventure* expires on 21/11/2026", click **Open the Adventure** in the email and [renew the License](#renovar) from the **Adventure License** section of its details page. From then on you won't get any more notifications about that License.
 :::
 
 ## 🚗 Parking License: parking an Adventure
@@ -162,6 +246,8 @@ In the [Adventure list](aventuras/crear-aventura.md#-license-dates-in-the-advent
 2. Choose an **Adventure License** (monthly or annual) and save.
 3. Change the status to **Published**. The new License starts counting from that moment.
 
+If you don't have a free one, [buy it from the Adventure page itself](#renovar): it is applied automatically.
+
 If you try to publish a parked Adventure without changing its License, the reasons window tells you: "It is parked with a Parking: assign an Adventure license to it to be able to publish it." (see [Why couldn't it be published?](aventuras/publicar-aventura.md#-why-could-it-not-be-published)).
 
 ![The Adventure could not be published window with the reason It is parked with a Parking](/img/gamifier-publicar-motivo-parking.png)
@@ -204,55 +290,78 @@ The ZIP backup keeps the whole design (Missions, Challenges, Objects, texts, map
 
 Adventures in accounts with a **Luna or Mundo Plan** are not deleted. The period starts counting from when the Adventure's last License or Parking expires, but never before 16 November 2026.
 
+The **[Free License](licencia-gratis.md#-when-it-ends)** has its own time limits: 60 days, and a ZIP copy for 90.
+
 ## 🎟️ Game Tokens
 
 A **Token** is each Player's entry ticket to an Adventure. Every time a Player starts a new game, they consume one Token.
 
 | Aspect | Detail |
 |---|---|
-| **Price** | €1 per Token |
+| **Price** | €1 per Token, or less if you buy a [pack](#packs-de-tokens) |
 | **Who consumes it** | The Player, when tapping "Go" to start the Adventure |
 | **When it's consumed** | Once per new game: the first time the Player opens the Adventure and loads its Missions. Not when signing up, not when adding the Adventure by GamePIN, and not when unlocking it with a code |
 
+### Token packs {#packs-de-tokens}
+
+| Pack | Price | Per Token |
+|---|---|---|
+| **1 Token** (you choose how many) | €1 | €1 |
+| **50 Tokens** | €45 | €0.90 |
+| **200 Tokens** | €160 | €0.80 |
+| **1,000 Tokens** | €700 | €0.70 |
+
+*Prices exclude taxes.* You buy them in the ["Plans and Tokens"](#comprar) window or at the same time as you [renew the License](#renovar).
+
 ### A concrete example
 
-Imagine you want to launch a team building Adventure for 30 people **in individual mode**. Depending on the duration and use, these are the three typical setups:
+Imagine you want to launch a team building Adventure for 30 people. Depending on the duration and use, these are the three typical setups:
 
 **Scenario A — One-off event (1 month):**
 
 | Item | Units | Cost |
 |---|---|---|
-| Monthly License (individual) | 1 | €18 |
+| Creator plan, 1 month | 1 | €19 |
 | Tokens for Players | 30 | €30 |
-| **Total** | | **€48** |
+| **Total** | | **€49** |
 
 **Scenario B — 3-month campaign:**
 
 | Item | Units | Cost |
 |---|---|---|
-| Monthly License (individual) × 3 | 3 | €54 |
+| Creator plan, 1 month × 3 | 3 | €57 |
 | Tokens for Players | 30 | €30 |
-| **Total** | | **€84** |
+| **Total** | | **€87** |
 
 **Scenario C — Adventure active all year round:**
 
 | Item | Units | Cost |
 |---|---|---|
-| Annual License (individual) | 1 | €200 |
+| Creator plan, 1 year | 1 | €190 |
 | Tokens for Players | 30 | €30 |
-| **Total** | | **€230** |
+| **Total** | | **€220** |
 
 *Prices exclude taxes. Applicable taxes are calculated during checkout according to current legislation and the billing country.*
 
-:::note What if you need Team mode?
-Replace the Individual License with the Team one: €36 / month or €400 / year. The cost of Tokens stays the same.
+:::note What if they play in teams?
+It costs the same: the Creator plan covers individual and team play.
 :::
 
 :::tip Three advantages of Tokens
 - **They don't expire**: the Tokens you buy today are still valid in a year, two, or however long you need.
 - **They're fungible**: a Token bought for Adventure A can be used in Adventure B. They aren't tied to a specific Adventure.
-- **Flat, transparent price**: €1 per Token, no tiers, no fine print, no hidden costs.
+- **Cheaper in packs**: €1 if you buy them singly and from €0.70 in packs, with no hidden costs.
 :::
+
+### What happens if I run out of Tokens? {#sin-tokens}
+
+Your published Adventures **don't close all of a sudden**:
+
+- **Anyone already playing** carries on as normal.
+- **New Players** can't join: they see that the Adventure [has reached its player limit](aventuras/acceder-a-una-aventura.md#limite-de-jugadores). As soon as you buy Tokens, they get in.
+- You have **7 days** of leeway. If they go by and you still have no Tokens, the Adventures are unpublished.
+
+Your [Profile](gamifier/perfil-de-usuario.md#warnings) tells you how many Players were left out and in which Adventure. None of this affects Adventures with a **Luna or Mundo Plan**, which don't use Tokens.
 
 ### What does and doesn't consume a Token
 
@@ -266,6 +375,7 @@ Replace the Individual License with the Team one: €36 / month or €400 / year
 | ❌ | The Game Master does a Raze (resetting the Players' progress) | No |
 | ❌ | You play with the account that **created** the Adventure (or that of the Game Designer you assigned it to) or with its **owner's** account | No |
 | ❌ | Any game in an Adventure covered by an active **Luna Plan or Mundo Plan** | No (the limit is the contracted storage) |
+| ❌ | Any game in an Adventure with the **[Free License](licencia-gratis.md)** | No (the limit is 10 Players) |
 
 You can track your balance and every Token added or deducted in your [Gamifier profile](./gamifier/perfil-de-usuario.md#token-movements), under the **History › Token movements** tab. On an Adventure's details page, a dash (**-**) in the Token balance means your account doesn't have any movements yet, not that the balance is zero.
 
@@ -339,9 +449,9 @@ Branding is **contracted and billed separately**, and it's available with **any 
 
 | Scenario | Best option |
 |---|---|
-| One-off event, 1-3 months, Players compete individually | **Monthly License (individual)** + Tokens |
-| One-off event, 1-3 months, Players compete in teams | **Monthly License (team)** + Tokens |
-| Adventure active all year round, known Players | **Annual License (individual or team)** + Tokens |
+| You want to try AdventuriQ with a small group | **[Free License](licencia-gratis.md)** |
+| One-off event or a campaign of a few months | **Creator plan, 1 month** + Tokens |
+| Adventure active all year round, known Players | **Creator plan, 1 year** + Tokens |
 | Stable Adventure with many Players a year | **Luna Plan** |
 | Multiple Adventures in a professional catalog | **Mundo Plan** |
 | You want your brand in the game (colors, logo and domain) | **Webapp branding**, with any of the options above |
@@ -361,19 +471,25 @@ Yes, Tokens are fungible. A Token originally bought for one Adventure can be use
 They stay in your account with no expiry, ready for future Adventures. No penalty, nothing lost.
 
 **Are there volume discounts on Tokens?**
-No — the price is flat: €1 per Token regardless of the quantity. If you're after volume, consider the [annual plans](#-alternative-annual-plans), which include flat-rate Tokens.
+Yes: the [packs](#packs-de-tokens) of 50, 200 and 1,000 Tokens work out cheaper than buying them singly. If you're going to have lots of Players all year, consider the [annual plans](#-alternative-annual-plans), which include flat-rate Tokens.
 
-**Monthly License or Annual License — which suits me?**
-If your Adventure will be active for 1-3 months, the Monthly License gives you maximum flexibility. From the fourth month on, the Annual License starts to pay off and saves you managing renewals. If you're going to have lots of Players, consider the [annual plans](#-alternative-annual-plans).
+**1 month or 1 year — which suits me?**
+The 1-month plan gives you maximum flexibility: you only pay for the months you use. The 1-year plan costs the same as 10 months, so it pays off if the Adventure will be active almost all year, and you can forget about renewing. If you're going to have lots of Players, consider the [annual plans](#-alternative-annual-plans).
 
-**What's the difference between an Individual and a Team License?**
-The Individual License only generates a player ranking. The Team License adds rankings per team and for each player within their team, and includes team (Clan) management from the Gamifier. You choose when you [create the Adventure](aventuras/crear-aventura.md), and it determines the game mode.
+**Do I need a different License to play in teams?**
+No. The Creator plan covers both modes and you choose in the Adventure itself (see [Teams](aventuras/equipos-clanes.md)). In team play, on top of the player ranking, there is a team ranking and one for each player within their team.
+
+**Does the Creator plan renew itself?**
+No. It's a one-time payment: we don't charge you anything else unless you buy it. We let you know when the date is getting close, and you can [renew it from the Adventure](#renovar) without losing the days you have left.
+
+**What about the Licenses I bought before?**
+They work the same way until they expire, and you'll recognize them by the **"Previous plan"** tag.
 
 **What happens if my License expires?**
-Players can't access the Adventure until a new License is activated. The settings and content stay intact — all you have to do is activate a new License to make it playable again. AdventuriQ emails you in advance before this happens (see [Email notifications](#-email-notifications)).
+Players can't access the Adventure until a new License is activated. The settings and content stay intact — all you have to do is [renew it from the Adventure page](#renovar). AdventuriQ emails you in advance before this happens (see [Email notifications](#-email-notifications)).
 
 **When does the License expiry start counting?**
-The expiry kicks in when you **publish your Adventure** (the moment Players can start playing it), not when you buy the License or while you're building it. This means you can get the License in advance and work on your Adventure at your own pace — the clock only starts when you publish. If you assign a new License to an Adventure that **is already published** (for example, to renew it), the clock starts at that moment; if the Adventure is in draft, it waits until you publish it.
+The expiry kicks in when you **publish your Adventure** (the moment Players can start playing it), not when you buy the License or while you're building it. This means you can get the License in advance and work on your Adventure at your own pace — the clock only starts when you publish. If the License is applied to an Adventure that **is already published** (for example, when renewing), the clock starts at that moment; if the Adventure is in draft, it waits until you publish it.
 
 **What is Webapp branding?**
 It's a customization of the Webapp your Players see: your organization's corporate colors and logo, on your own domain or on an AdventuriQ subdomain. It reinforces your brand in every game. It's a service that is **contracted and billed separately** and that you can add to any License or Plan.
@@ -397,10 +513,14 @@ Each Adventure License includes a **storage limit** for media files (images, vid
 
 If an Adventure reaches **100%** of its storage, the Game Master can no longer upload files, from any form or from the Media Library. When they try, the **"Storage limit reached"** notice appears. To keep uploading, delete files you don't use from the Media Library or expand the License's storage with a [Booster](aventuras/configuracion.md#-expanding-storage-with-boosters) (+100 MB each).
 
+:::warning If the Adventure goes over its storage, you have 3 days
+This can happen, for example, with the Players' photos. The Adventure **stays published for 3 full days**: if it goes over on the 21st, until the 24th inclusive. We tell you by email and with a red warning in your [Profile](gamifier/perfil-de-usuario.md#warnings), with the deadline. As soon as it fits again, the warning goes away; otherwise, it is unpublished on the night of the last day. With a **Luna or Mundo Plan**, the storage and the deadline belong to the Plan: if it runs out, all its Adventures are unpublished.
+:::
+
 ![Storage limit reached notice when trying to upload a file to the Media Library with the License's storage full](/img/gamifier-biblioteca-limite-espacio.png)
 
 :::info Players' photos aren't cut off abruptly
-So as not to interrupt a game in progress, Players can keep uploading photos and videos in [Upload Photo](retos/subir-foto.md) Challenges with a **grace margin** above the limit (by default, up to 150% of the storage). If the Adventure also goes over that margin, the Player sees the message "This Adventure has run out of space and doesn't accept any more photos or videos. Let the organizer know.".
+So as not to interrupt a game in progress, Players can keep uploading photos and videos in [Upload Photo](retos/subir-foto.md) Challenges with a **grace margin** above the limit (by default, up to 150% of the storage). If the Adventure also goes over that margin, the Player sees the message "This Adventure has run out of storage and cannot take more photos or videos. Let the organiser know.".
 :::
 
 Your [profile](gamifier/perfil-de-usuario.md#warnings) notifies you when an Adventure goes over 85% of its storage.

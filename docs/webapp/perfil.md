@@ -44,6 +44,8 @@ La pestaña Cuenta muestra tus datos personales con un campo editable por fila:
 3. Pulsa **Guardar**.
 4. Si la contraseña actual es incorrecta o las nuevas no coinciden (mínimo 6 caracteres), aparece un error.
 
+¿No recuerdas la actual? Mira [Recuperar la contraseña](../recuperar-la-contrasena.md).
+
 ### Cambiar el avatar
 
 1. Toca el **badge naranja de la cámara** (esquina inferior derecha de tu foto circular en el hero banner del perfil).

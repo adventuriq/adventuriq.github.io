@@ -1,8 +1,8 @@
 ---
 sidebar_position: 0
 title: 🚀 Crear una Aventura
-description: Cómo crear una nueva Aventura en AdventuriQ usando el asistente de creación paso a paso — selección de licencia, fechas, idioma, título y estructura inicial.
-keywords: [aventura, crear, nueva, asistente, wizard, licencia, plan mundo, caducidad, duplicar, gamifier, adventuriq]
+description: Cómo crear una nueva Aventura en AdventuriQ usando el asistente de creación paso a paso — selección de licencia, fechas, idioma, título y punto de partida (plantilla, asistente paso a paso o en blanco).
+keywords: [aventura, crear, nueva, asistente, wizard, plantilla, plantillas, ejemplo, licencia, plan creador, licencia gratis, plan mundo, caducidad, duplicar, gamifier, adventuriq]
 ---
 
 # 🚀 Crear una Aventura
@@ -21,11 +21,11 @@ El Gamifier tiene un **modo básico**, con lo imprescindible, y un **modo expert
 
 Para crear una Aventura necesitas:
 
-- Tener una **Licencia disponible** (sin asignar y sin caducar), o un **Plan Mundo** activo, que permite emitir la Licencia al crear la Aventura (ver [Con Plan Mundo](#-con-plan-mundo-emitir-la-licencia-al-crear-la-aventura)). Si no tienes ninguna, puedes comprarla desde el panel de resumen o desde la [Tienda de Tokens](/tokens).
-- Contar con **Tokens** suficientes para que los Players puedan acceder cuando publiques la Aventura. Los Tokens no se consumen al crear la Aventura, solo cuando los Players la inician.
+- Tener una **Licencia disponible** (sin asignar y sin caducar), o un **Plan Mundo** activo, que permite emitir la Licencia al crear la Aventura (ver [Con Plan Mundo](#-con-plan-mundo-emitir-la-licencia-al-crear-la-aventura)). Si no tienes ninguna, puedes [comprarla desde el Gamifier](../tokens.md#comprar) o empezar con la [Licencia Gratis](../licencia-gratis.md).
+- Contar con **Tokens** suficientes para que los Players puedan acceder cuando publiques la Aventura. Los Tokens no se consumen al crear la Aventura, solo cuando los Players la inician. Con la Licencia Gratis no hacen falta.
 
 :::tip ¿No tienes licencias?
-Desde el listado de Aventuras puedes ver cuántas licencias tienes disponibles en la tarjeta **Licencias Disponibles**. Cuenta las Licencias de Aventura **sin asignar y sin caducar**: exactamente las que te aparecerán al crear la Aventura. Si el número es 0, haz clic en **Comprar Licencias** para adquirir una nueva. Si tienes un **Plan Mundo**, no hace falta comprar: emite la Licencia desde el propio modal de creación.
+Desde el listado de Aventuras puedes ver cuántas licencias tienes disponibles en la tarjeta **Licencias Disponibles**. Cuenta las Licencias de Aventura **sin asignar y sin caducar**: exactamente las que te aparecerán al crear la Aventura. Si el número es 0, haz clic en **Comprar Licencias**: se abre la ventana [«Planes y Tokens»](../tokens.md#comprar) con los precios. Si tienes un **Plan Mundo**, no hace falta comprar: emite la Licencia desde el propio modal de creación.
 
 La tarjeta **Game Designers** funciona igual: cuenta las Licencias de Game Designer sin asignar que no han caducado.
 :::
@@ -47,14 +47,14 @@ Al hacer clic en **+ Nueva Aventura** se abre la ventana **«Elige la licencia d
 
 ![Modal de selección de licencia mostrando las licencias disponibles con columnas de ID, Tipo, Temporalidad y fecha de compra](/img/gamifier-crear-seleccionar-licencia.png)
 
-Cada licencia muestra su tipo y temporalidad. Existen cuatro variantes según el modo de juego y la duración:
+Cada licencia muestra su tipo y temporalidad:
 
-| Tipo | Duración | Modo de juego | Rankings disponibles |
-|---|---|---|---|
-| **Licencia de Aventura ANUAL (juego equipo)** | 12 meses desde la publicación | Equipo | Ranking individual + ranking por equipos + ranking del jugador en su equipo |
-| **Licencia de Aventura ANUAL (juego individual)** | 12 meses desde la publicación | Individual | Solo ranking individual |
-| **Licencia de Aventura MENSUAL (juego equipo)** | 30 días desde la publicación | Equipo | Ranking individual + ranking por equipos + ranking del jugador en su equipo |
-| **Licencia de Aventura MENSUAL (juego individual)** | 30 días desde la publicación | Individual | Solo ranking individual |
+| Tipo | Duración desde la publicación | Modo de juego |
+|---|---|---|
+| **Plan Creador (mensual)** | 31 días | Individual y por equipos |
+| **Plan Creador (anual)** | 12 meses | Individual y por equipos |
+| **Aventura Gratis** ([Licencia Gratis](../licencia-gratis.md)) | 10 días | Individual y por equipos |
+| **Aventura** o **Aventura Anual** (Licencias del plan anterior) | 31 días o 12 meses | Individual o equipo, según la que compraste |
 
 :::info Precios y modelo económico
 Consulta los precios de cada tipo de licencia y el funcionamiento de los Tokens en [Tokens y Licencias](/tokens).
@@ -143,41 +143,62 @@ Haz clic en **Siguiente →** para continuar.
 
 ## 🏗️ Paso 3 — Cómo construirla {#como-construirla}
 
-El último paso te hace dos preguntas: si tu Aventura usa mapas y cómo quieres construirla.
+El último paso te pregunta cómo quieres construirla y, si no partes de una plantilla, si usa mapas.
 
-![Paso 3 del asistente: ¿Tu Aventura necesita mapas?, las tres formas de construirla y el número de Misiones](/img/gamifier-crear-como-construirla.png)
-
-### ¿Tu Aventura necesita mapas y Retos geolocalizados?
-
-Elige **«Sí, con mapas»** si los Players tienen que ir a un sitio para jugar, o **«No, sin mapas»** si se juega desde cualquier lugar. Es obligatorio responder, pero [puedes cambiarlo cuando quieras](mapas-poi.md#usa-mapas).
+![Paso 3 del asistente: Partir de una plantilla, Con el asistente, paso a paso o Aventura en blanco, y debajo si la Aventura necesita mapas](/img/gamifier-crear-como-construirla.png)
 
 ### ¿Cómo quieres construirla?
 
 | Opción | Qué hace | Cuándo elegirla |
 |---|---|---|
+| **Partir de una plantilla** (lo más rápido) | Copia a tu cuenta una Aventura ya hecha, con sus Misiones, Retos e imágenes. | Quieres tener algo jugable en minutos y cambiarlo después. |
 | **Con el asistente, paso a paso** (recomendado) | Abre el [Constructor de Aventuras](constructor-de-aventuras.md), que te acompaña Misión a Misión y Reto a Reto. Solo te pide cuántas Misiones tendrá. | Es tu primera Aventura o quieres que te guíen. |
 | **Aventura en blanco** | Crea la Aventura vacía. Añades tú las Misiones y los Retos. | Ya tienes claro lo que quieres construir. |
-| **Generar estructura** | Crea de una vez Misiones y Retos con textos de ejemplo. | Quieres un punto de partida rápido o explorar la plataforma. |
 
-Con **Generar estructura** indicas cuántos elementos crear:
+### Partir de una plantilla {#plantillas}
 
-| Parámetro | Descripción |
-|---|---|
-| **Núm. Misiones** | Misiones a generar (1 de entrada, 30 como máximo). |
-| **Núm. Pregunta / Respuesta** | Retos de Pregunta / Respuesta (3 de entrada). |
-| **Núm. Llamada a la Acción** | Retos de Llamada a la Acción. |
-| **Núm. Subir Foto** | Retos de Subir Foto. |
-| **Núm. Respuesta Libre** | Retos de Respuesta Libre. |
-| **Núm. Preguntas Encadenadas** | Retos de Preguntas Encadenadas. |
-| **Núm. de preguntas en cada Preguntas Encadenadas** | Preguntas dentro de cada uno de esos Retos (50 como máximo). |
+Es la forma más rápida de empezar. Cada plantilla es una Aventura completa, en español y en inglés, que se copia entera a tu cuenta. Después le cambias lo que quieras: la plantilla original no se toca.
 
-Las cantidades de Retos son el **total de la Aventura** (99 como máximo de cada tipo): se reparten por turnos entre las Misiones y quedan ya dentro de ellas, listos para que escribas su contenido.
+![Galería de plantillas: Ruta por Barcelona y Reto de equipo, con su portada, para quién son, cuántas Misiones y Retos tienen, cuánto duran y cuánto ocupan](/img/gamifier-crear-plantillas-galeria.png)
+
+| Plantilla | Para quién | Qué es |
+|---|---|---|
+| **Ruta por Barcelona** | Guías, oficinas de turismo y alojamientos | Una ruta a pie con mapa ilustrado y cómo llegar a cada parada. Si tu ciudad es otra, [mueve los puntos en el mapa](../retos/ubicacion-del-reto.md). |
+| **Reto de equipo** | Empresas, agencias de eventos y formadores | Rompehielos, retos para pensar en equipo y una ruleta para cerrar. |
+| **¡Piratas!** (cómic) | Familias, colegios y campamentos | Una historia de piratas en 3 Misiones y 32 Retos, ilustrada como un cómic. |
+| **¡Piratas!** (3D) | Familias, colegios y campamentos | La misma historia, ilustrada como una película de animación en 3D. |
+| **Escape en el aula** | Profesores y formadores | Un escape room para clase: enigmas, lógica y repaso por equipos. |
+
+1. Elige **«Partir de una plantilla»**.
+2. Antes de decidirte, puedes conocerla mejor:
+   - **«Ver por dentro»** abre una ventana con sus Misiones y sus Retos.
+   - **«Probarla como Player»** la abre en la Webapp para jugarla. No gasta Tokens.
+
+![Ventana Ver por dentro de la plantilla Ruta por Barcelona, con la portada, el resumen y los Retos de cada Misión](/img/gamifier-crear-plantilla-ver-por-dentro.png)
+
+3. Pulsa **«Usar esta plantilla»**. En unos segundos tienes la Aventura en Borrador, con el título y las fechas que escribiste y en la Licencia que elegiste.
+4. Se abre el [Constructor de Aventuras](constructor-de-aventuras.md) con todos los pasos ya completos. Recórrelos para cambiar textos, imágenes y Retos.
+
+:::tip Repasa esto después de copiarla
+- **El título en los demás idiomas.** El que escribes solo cambia el del idioma por defecto; en el resto queda el de la plantilla (ver [Idiomas y traducciones](idiomas-traducciones.md)).
+- **El registro.** Las plantillas se juegan [sin registro](jugar-sin-registro.md), y tu copia también. Puedes cambiarlo en las Opciones de la Aventura.
+:::
+
+:::note Si algo no cuadra
+- **No cabe en tu Licencia**: el asistente te dice cuánto ocupa la plantilla y cuánto admite tu licencia. Elige otra plantilla o una licencia con más espacio.
+- **No está en tu idioma**: la tarjeta te avisa de en qué idioma se copiará.
+- **No ves la opción**: solo aparece cuando hay plantillas disponibles.
+:::
+
+### ¿Tu Aventura necesita mapas y Retos geolocalizados?
+
+Si eliges el asistente o empezar en blanco, responde también a esta pregunta: **«Sí, con mapas»** si los Players tienen que ir a un sitio para jugar, o **«No, sin mapas»** si se juega desde cualquier lugar. Es obligatorio, pero [puedes cambiarlo cuando quieras](mapas-poi.md#usa-mapas).
 
 Cuando lo tengas, haz clic en **Crear Aventura** para finalizar.
 
 ## ✅ Resultado: tu Aventura en borrador
 
-Tras hacer clic en **Crear Aventura**, si elegiste el asistente se abre el [Constructor de Aventuras](constructor-de-aventuras.md). Con las otras dos opciones se abre la ficha de la Aventura, donde la tarjeta [Siguientes pasos](constructor-de-aventuras.md#siguientes-pasos) te dice por dónde seguir.
+Tras hacer clic en **Crear Aventura**, si elegiste el asistente se abre el [Constructor de Aventuras](constructor-de-aventuras.md). Con **Aventura en blanco** se abre la ficha de la Aventura, donde la tarjeta [Siguientes pasos](constructor-de-aventuras.md#siguientes-pasos) te dice por dónde seguir.
 
 ![Editor de la Aventura recién creada mostrando el estado Draft, fechas, idioma, zona horaria y la licencia asignada](/img/gamifier-aventura-creada-draft.png)
 
@@ -268,5 +289,5 @@ Con la Aventura creada, ya puedes empezar a diseñar su contenido:
 4. **[Publicar Aventura](publicar-aventura.md)** — Cuando esté lista, publícala para que los Players puedan acceder.
 
 :::tip Prueba tu Aventura antes de publicar
-Pulsa **«Probar como Player»** en la tarjeta Siguientes pasos: puedes jugarla aunque esté en Borrador y, como Game Master o Game Designer de la Aventura, no gastas Tokens. Usa los botones **Borrar mis jugadas** y **Borrar mis Objetos** de la ficha para reiniciar tus pruebas sin afectar a otros.
+Pulsa **«Probar como Player»** en la tarjeta Siguientes pasos: puedes jugarla aunque esté en Borrador y, como Game Master o Game Designer de la Aventura, no gastas Tokens. Si la App no tiene tu sesión abierta, te pedirá que entres con tu cuenta. Usa los botones **Borrar mis jugadas** y **Borrar mis Objetos** de la ficha para reiniciar tus pruebas sin afectar a otros.
 :::

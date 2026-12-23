@@ -97,13 +97,14 @@ Lo que pasa después depende de cómo esté configurada la Aventura:
 |---|---|
 | Tiene activado [Jugar sin registro (nickname)](jugar-sin-registro.md) | La pantalla del **nickname**: escribe uno, pulsa **Jugar** y entra. |
 | Requiere iniciar sesión | El aviso **«Esta Aventura requiere iniciar sesión. Accede o crea una cuenta para jugarla.»** y vuelve a la pantalla de acceso. Al iniciar sesión o crear la cuenta, el aviso se cierra solo y entra **directamente en esa Aventura**. |
+| Todavía está en **Borrador** | La pantalla de acceso, con el aviso de que los Players aún no pueden jugarla. Quien la diseña puede [entrar con su cuenta para probarla](jugar-sin-registro.md#probar-en-borrador). |
 | No existe (GamePIN equivocado) | El aviso **«Game PIN no válido»**. |
 
 Si lo escrito no contiene ningún GamePIN, el propio campo lo indica.
 
 ![Pantalla del nickname tras pulsar Unirme en una Aventura con Jugar sin registro: nombre de la Aventura, campo Nickname y botón Jugar](/img/webapp-acceso-unirse-nickname.png)
 
-![Aviso Atención: Esta Aventura requiere iniciar sesión, con el botón Aceptar](/img/webapp-aviso-requiere-login.png)
+![Aviso Atención: Esta Aventura requiere iniciar sesión, en la parte superior de la pantalla de acceso](/img/webapp-aviso-requiere-login.png)
 
 :::tip 🖥️ Imprescindible en la App instalada en el ordenador
 La App instalada en el ordenador no tiene barra de direcciones donde pegar un enlace. Si tus Players la usan, indícales que escriban el GamePIN o peguen el enlace con el botón **«¿Tienes un GamePIN, enlace o QR?»** de la pantalla de acceso.
@@ -131,13 +132,31 @@ La Aventura se añade a tu listado y la Webapp **entra directamente en ella**. S
 
 ### Avisos y errores
 
-Los avisos y errores de estas pantallas (acceso, registro, recuperar la contraseña, unirse, nickname y «Añadir Aventura») aparecen en una **ventana con el texto completo y un botón «Aceptar»**. La ventana no se cierra sola: el Player la cierra al pulsar **Aceptar**.
+Los avisos aparecen en una **franja en la parte superior**, con el texto completo. Se cierran con la **✕**.
 
-Si el GamePIN no corresponde a ninguna Aventura disponible, el aviso es **«Game PIN no válido»**:
+| Aviso | Qué significa y qué hacer |
+|---|---|
+| **«No hay ninguna Aventura con este enlace o GamePIN. Comprueba que esté bien escrito.»** (sin haber iniciado sesión, **«Game PIN no válido»**) | El código no corresponde a ninguna Aventura. Revisa los 9 dígitos y, si persiste, pide el código a quien organiza la Aventura. |
+| **«La Aventura del enlace todavía está en Borrador: podrás jugarla cuando quien la organiza la publique.»** | Existe, pero aún no está abierta a los Players. |
+| **«La Aventura del enlace no está disponible ahora mismo. Pregunta a quien la organiza.»** | Existió, pero ya no se puede jugar; por ejemplo, porque se ha borrado. |
+| **«No hemos podido abrir la Aventura del enlace. Comprueba tu conexión y vuelve a intentarlo.»** | Ha fallado la conexión. |
 
-![Ventana de aviso Error: Game PIN no válido, con el botón Aceptar](/img/webapp-aviso-ventana-gamepin-no-valido.png)
+![Aviso Añadir Aventura: No hay ninguna Aventura con este enlace o GamePIN, sobre el listado de Aventuras](/img/webapp-anadir-aventura-gamepin-no-existe.png)
 
-Si ves este error, verifica que has escrito los 9 dígitos correctamente y, si persiste, contacta con tu Game Master para confirmar el código.
+![Aviso Error: Game PIN no válido en la pantalla de acceso, sin haber iniciado sesión](/img/webapp-aviso-gamepin-no-valido.png)
+
+### Si la Aventura ha llegado al límite de jugadores {#limite-de-jugadores}
+
+El Player ve **«No se puede jugar a esta Aventura. Ha llegado al límite de jugadores. Inténtalo más tarde.»**, con los botones **«Reintentar»** y **«Mis Aventuras»**. También le ocurre al descargarla para [jugar sin conexión](../webapp/jugar-sin-conexion.md) y en el [Modo Arena](../modo-arena/index.md).
+
+- La Aventura sigue en su listado: puede volver a intentarlo más tarde.
+- Quien ya había empezado a jugar continúa con normalidad.
+
+<!-- 📸 CAPTURA PENDIENTE: /img/webapp-aventura-limite-jugadores.png — «No se puede jugar a esta Aventura» (requiere una Aventura sin Tokens o una Licencia Gratis con 10 Players) -->
+
+:::tip 👑 Para el Game Master
+Este mensaje significa que [te has quedado sin Tokens](../tokens.md#sin-tokens) o que tu [Licencia Gratis](../licencia-gratis.md) ya tiene sus 10 Players. Tu [Perfil](../gamifier/perfil-de-usuario.md#avisos) te dice cuántos se han quedado fuera. Cuando lo resuelvas, pulsan «Reintentar» y entran.
+:::
 
 ## 📋 Acceder desde el listado
 
@@ -211,6 +230,7 @@ Siempre que sea posible, comparte el **deep link** o el **QR** en lugar del Game
 
 ## 📚 Continúa aprendiendo
 
+- [Recuperar la contraseña](../recuperar-la-contrasena.md) — si un Player no recuerda la suya.
 - [Publicar una Aventura](publicar-aventura.md) — cómo hacer que tu Aventura sea accesible para los Players.
 - [Bitácora del Player](bitacora.md) — lo que el Player ve una vez dentro de la Aventura.
 - [Tokens](../tokens.md) — el modelo de acceso y consumo de Tokens.

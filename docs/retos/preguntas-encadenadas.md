@@ -51,6 +51,13 @@ De cada Reto enlazado se usa **únicamente la mecánica** (pregunta, respuestas,
 
 Se pueden añadir tantos Retos P/R como se quiera, reordenarlos o desenlazarlos individualmente.
 
+### Las imágenes de las preguntas {#imagenes}
+
+No hace falta poner una imagen a cada pregunta. Al enlazar un Reto P/R que no tiene **imagen de listado** o **de cabecera**, toma la del Reto de Preguntas Encadenadas.
+
+- **Si la pregunta tiene una imagen propia**, la conserva.
+- **Si cambias la imagen del Reto de Preguntas Encadenadas** y guardas, las preguntas que usaban la anterior pasan a tener la nueva.
+
 :::warning Recompensas en Retos enlazados
 No tiene sentido configurar Recompensas en los Retos P/R que se van a usar dentro de Preguntas Encadenadas, ya que el Player no los jugará de forma individual. Las Recompensas deben configurarse a nivel del Reto Preguntas Encadenadas o de la Misión.
 :::

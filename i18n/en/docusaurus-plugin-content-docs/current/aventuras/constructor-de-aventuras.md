@@ -16,6 +16,7 @@ The **Game Master**, when creating the Adventure or later. The **Game Designer**
 ## 🚪 Opening the builder
 
 - **When you create the Adventure**: in the last step, choose **"With the assistant, step by step"** and say how many Missions it will have (see [Creating an Adventure](./crear-aventura.md#como-construirla)).
+- **When you start from a template**: it opens on its own, with every step completed, so you can change whatever you like (see [Start from a template](./crear-aventura.md#plantillas)).
 - **In an Adventure you already have**: open its page and, on the [Next steps](#siguientes-pasos) card, click **"Carry on building with the assistant"**.
 
 The builder works on the Adventure itself: what you save here appears on the usual pages, and what you change on those pages shows up here.
@@ -97,7 +98,7 @@ The last step tells you whether anything is still to be completed and lets you o
 ![Final step of the builder: Your Adventure is ready to test!, what is still to complete and the Test as a Player and Go to the Adventure buttons](/img/gamifier-constructor-lista-para-probar.png)
 
 :::tip Testing it doesn't use Tokens
-**"Test as a Player"** opens the Adventure in the Webapp with your own account, even while it is a **Draft**. If you are its Game Master or its Game Designer, it doesn't use Tokens.
+**"Test as a Player"** opens the Adventure in the Webapp with your own account, even while it is a **Draft**. If you are its Game Master or its Game Designer, it doesn't use Tokens. If the Webapp doesn't have your session open, it asks you to [log in with your account](./jugar-sin-registro.md#probar-en-borrador).
 :::
 
 When you are happy with the result, [check it](./comprobar-aventura.md) and [publish it](./publicar-aventura.md).
@@ -111,6 +112,10 @@ At the top of the Adventure page, the **"Next steps"** card tells you what is mi
 In [basic mode](../gamifier/modo-basico-y-experto.md) it is expanded while anything is pending. In **expert mode** it takes up a single line: click it to expand or collapse it.
 
 ![Next steps card collapsed in expert mode: 2 steps left, Add the images and Publish the Adventure](/img/gamifier-siguientes-pasos-plegada.png)
+
+If you see **"Add every Challenge to a Mission"**, there are Challenges that aren't in any Mission and Players won't see them. Click **"See Challenges"**, open them and choose their Mission, or delete them if you don't need them.
+
+![Next steps card with the Add every Challenge to a Mission step and the See Challenges button](/img/gamifier-siguientes-pasos-retos-sueltos.png)
 
 The color tells you at a glance how the Adventure is doing:
 

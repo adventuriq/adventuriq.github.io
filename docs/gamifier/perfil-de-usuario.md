@@ -71,21 +71,41 @@ La imagen se **recorta en cuadrado** (centrada) automáticamente, y la nueva fot
 
 ![Las cuatro tarjetas del perfil: Tokens, Accesos de Players, Espacio en disco y Licencias](/img/gamifier-perfil-tarjetas.png)
 
+### La tarjeta de tu plan {#tu-plan}
+
+Te dice qué plan tienes y cómo va:
+
+| Tarjeta | Qué muestra |
+|---|---|
+| **Licencia Gratis** | Players que han entrado, días que quedan y espacio usado, con el botón **«Pasar al plan Creador»**. Ver [Licencia Gratis](../licencia-gratis.md). |
+| **Plan Creador** | Tus licencias y cuántas están sin usar, cuándo caducan, Tokens y espacio. |
+| **Plan anterior** | Lo mismo, para las licencias que compraste antes del plan Creador. Funcionan igual hasta que caduquen. |
+| **Plan Luna** o **Plan Mundo** | Cuándo caduca y el espacio del Plan. Los Tokens están incluidos. |
+| **Aún no tienes ningún plan** | Un acceso para ver el plan Creador. |
+
+![Tarjeta de un Plan Mundo en el Perfil: caducidad, Tokens incluidos y espacio usado](/img/gamifier-perfil-tarjeta-plan.png)
+
+<!-- 📸 CAPTURA PENDIENTE: /img/gamifier-perfil-plan-creador.png — Perfil con la tarjeta «Plan Creador» (requiere una cuenta con licencia Creador y sin Plan Mundo) -->
+
+Los botones **«Ver el plan Creador»** y **«Comprar tokens»** abren la ventana [«Planes y Tokens»](../tokens.md#comprar), con los precios.
+
 ### Avisos
 
 El perfil te avisa automáticamente de:
 
 - **Tokens agotados o bajos** (por defecto, 5 o menos), con un enlace para comprar más (no aparece si tienes un Plan activo).
+- **Players que no han podido entrar**: cuántos, en qué Aventura y por qué, si te has [quedado sin Tokens](../tokens.md#sin-tokens) o si tu [Licencia Gratis](../licencia-gratis.md) ya tiene sus 10 Players.
 - **Licencias que caducan pronto**, tanto de Aventura como de **Game Designer**.
 - Tu **Plan Luna o Mundo**, si caduca pronto.
 - **Aventuras que superan el 85 %** de su espacio.
+- **Aventuras publicadas que han superado su espacio**: en rojo, con la **fecha límite** para solucionarlo antes de que se despubliquen (ver [Al llegar al límite de espacio](../aventuras/configuracion.md#limite-de-espacio)).
 - **Boosters sin aplicar**: Boosters comprados que todavía no has aplicado a ninguna Licencia (ver [Ampliar el espacio con Boosters](../aventuras/configuracion.md#-ampliar-el-espacio-con-boosters)).
 
 ![Avisos del perfil: una Aventura que ocupa el 88 % del espacio de su Licencia y cuatro Boosters sin aplicar](/img/gamifier-perfil-avisos-boosters.png)
 
 Los mismos avisos, con los mismos límites, te llegan también por correo: ver [Avisos por correo](../tokens.md#-avisos-por-correo).
 
-![Aviso del perfil: una Aventura que supera el espacio de su Licencia](/img/gamifier-perfil-avisos.png)
+![Aviso rojo del perfil: una Aventura ha superado su espacio y sigue publicada hasta la fecha límite, con el enlace Ir a la Aventura](/img/gamifier-perfil-aviso-espacio.png)
 
 ### Gráficos
 
@@ -125,7 +145,7 @@ La pestaña tiene cinco bloques: **Histórico Licencias**, **Copias de seguridad
 
 **Histórico Licencias** muestra tus Licencias de Aventura en tarjetas: estado, tipo de Licencia, Aventura, número de Licencia, fecha de compra, caducidad (o *Sin estrenar*) y espacio.
 
-**Histórico Tokens** muestra tus **compras** de Tokens y el botón **Comprar tokens**, que abre la tienda de AdventuriQ en otra pestaña. Las compras son solo una parte del saldo: cada suma y cada resta está en **Movimientos de tokens**.
+**Histórico Tokens** muestra tus **compras** de Tokens y el botón **Comprar tokens**, que abre la ventana [«Planes y Tokens»](../tokens.md#comprar). Las compras son solo una parte del saldo: cada suma y cada resta está en **Movimientos de tokens**.
 
 ![Pestaña Historial: Licencias de Aventura y compras de Tokens](/img/gamifier-perfil-historial.png)
 
@@ -170,7 +190,7 @@ Al llegar al final se cargan más movimientos automáticamente (o pulsa **Cargar
 El saldo del movimiento más reciente coincide siempre con tu saldo actual de Tokens.
 :::
 
-Recuerda que un Player solo consume Token la **primera vez** que entra en una Aventura, y que las Aventuras cubiertas por un Plan Luna o Mundo no consumen Tokens, así que no generan movimientos. Más detalles en [Tokens](../tokens.md).
+Recuerda que un Player solo consume Token la **primera vez** que entra en una Aventura, y que las Aventuras con la Licencia Gratis o cubiertas por un Plan Luna o Mundo no consumen Tokens, así que no generan movimientos. Más detalles en [Tokens](../tokens.md).
 
 ### Movimientos de licencias
 
@@ -178,7 +198,7 @@ Muestra lo que ha pasado con cada una de tus Licencias, tanto de Aventura como d
 
 | Tipo | Movimientos |
 |---|---|
-| **Alta** | Comprada, dada de alta, añadida por AdventuriQ, del Plan Luna, del Plan Mundo, creada al importar Game Designers |
+| **Alta** | Licencia Gratis conseguida, comprada, dada de alta, añadida por AdventuriQ, del Plan Luna, del Plan Mundo, creada al importar Game Designers |
 | **Uso** | Asignada, liberada, empieza la vigencia, caducidad modificada |
 | **Cambios de AdventuriQ** | Modificada, desactivada y eliminada por AdventuriQ |
 | **Boosters** | Booster comprado, Booster añadido por AdventuriQ, Booster aplicado a la licencia (con el límite de espacio antes y después) |
@@ -191,7 +211,7 @@ Los movimientos anteriores al 6 de noviembre de 2026 se han rehecho a partir de 
 
 ## ⚙️ Pestaña Cuenta
 
-En el bloque **Datos de la cuenta** editas tu **Nickname**, **Nombre**, **e-mail** y **Contraseña** (déjala en blanco para mantener la actual). Tu rol aparece en **Role** y no se puede cambiar. Pulsa **Guardar cambios** para aplicarlos.
+En el bloque **Datos de la cuenta** editas tu **Nickname**, **Nombre**, **e-mail** y **Contraseña** (déjala en blanco para mantener la actual). Tu rol aparece en **Role** y no se puede cambiar. Pulsa **Guardar cambios** para aplicarlos. Si no recuerdas tu contraseña, puedes [recuperarla](../recuperar-la-contrasena.md).
 
 ### Idioma preferido
 
@@ -228,14 +248,14 @@ Tu Game Master puede editar tu cuenta y tu foto, pero no cambiar tu rol. Más in
 
 ## ❓ Para leer bien los números
 
-- **Accesos de Players no es lo mismo que Tokens gastados.** Los accesos incluyen las Aventuras borradas y las cubiertas por un Plan Luna o Mundo, que no consumen Tokens.
+- **Accesos de Players no es lo mismo que Tokens gastados.** Los accesos incluyen las Aventuras borradas y las que tienen la Licencia Gratis o un Plan Luna o Mundo, que no consumen Tokens.
 - **«Último acceso» y «accesos en 30 días»** se refieren a primeros accesos de Players a cada Aventura, no a cada partida.
 - **Espacio disponible** es la suma del espacio de las Licencias de tus Aventuras activas y de tus Planes. En **Plan Mundo** el espacio es compartido entre sus Aventuras, por eso no hay barra por Aventura.
-- **Sin Tokens** no puedes publicar Aventuras, y las que ya están publicadas pueden despublicarse automáticamente (salvo las cubiertas por un Plan Luna o Mundo).
+- **Sin Tokens** no puedes publicar Aventuras. Las que ya están publicadas aguantan **7 días**: quien jugaba continúa y los Players nuevos no entran hasta que compres más. Después se despublican. No afecta a las de un Plan Luna o Mundo ni a la Licencia Gratis.
 
 <!-- REVISAR (Mike decide si se queda): saldo negativo -->
 :::warning Saldo en negativo
-Si tu saldo aparece en negativo, es que han entrado Players cuando ya no te quedaban Tokens. Compra Tokens para regularizarlo.
+El saldo ya no baja de cero cuando entran Players. Si el tuyo aparece en negativo, viene de antes del 19 de diciembre de 2026. Compra Tokens para regularizarlo: necesitas al menos 1 disponible para publicar.
 :::
 
 ## 📚 Continúa aprendiendo

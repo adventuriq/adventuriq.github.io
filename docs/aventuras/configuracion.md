@@ -39,6 +39,24 @@ En casi todas las fichas, si intentas salir con cambios a medias, la ventana **�
 
 ![Ventana Tienes cambios sin guardar con los botones Seguir editando y Salir sin guardar](/img/gamifier-cambios-sin-guardar.png)
 
+### 🔴 Si algo no se guarda {#si-algo-no-se-guarda}
+
+Cuando falla un guardado, una creación, una eliminación o una subida, aparece un **aviso rojo** que te dice qué elemento es, qué ha pasado y qué hacer.
+
+![Aviso rojo Reto: no se ha podido crear, porque el título es demasiado largo, con el código para soporte](/img/gamifier-aviso-error-titulo-largo.png)
+
+1. **No salgas de la pantalla**: lo que has escrito sigue ahí.
+2. Lee el aviso y haz lo que indica.
+3. Vuelve a guardar. Cuando se guarda, el aviso desaparece solo.
+4. Si se repite, envíanos el código que empieza por `AQ-` o una captura a [start@adventuriq.com](mailto:start@adventuriq.com).
+
+| Qué ha pasado | Qué hacer |
+|---|---|
+| Te has quedado **sin internet** o el **servidor no responde** | Espera unos segundos, o a que vuelva la conexión, e inténtalo de nuevo. |
+| Tu **sesión ya no es válida** | Copia lo que tengas sin guardar, sal y vuelve a entrar. |
+| Un título, pregunta o respuesta es **demasiado largo** | Acórtalo: el máximo son unos 250 caracteres, y las tildes y los emojis cuentan más. |
+| El elemento **ya no existe** | Se ha eliminado desde otra pestaña o lo ha hecho otra persona. Recarga la página. |
+
 :::tip Colores de los botones
 En todo el Gamifier los botones tienen un color con significado fijo: **verde** para crear o añadir, **azul** para modificar o guardar, **naranja** (y tonos violeta, gris o cian cuando hay varios juntos) para otras acciones como duplicar, ver o descargar, y **rojo** para eliminar. Las opciones de sí/no son siempre **interruptores**.
 :::
@@ -93,13 +111,27 @@ El primer apartado de la ficha, **Datos generales**, recoge los campos básicos 
 | **Estado** | **Published** (jugable por Players) o **Draft** (solo jugable por Game Masters y Game Designers asignados). Al cambiarlo, la Aventura **se guarda sola** (con el resto del formulario) y una ventana confirma el resultado. También se puede cambiar desde el listado de Aventuras. Ver [Publicar una Aventura](publicar-aventura.md). |
 | **Idioma por defecto** | Idioma principal de la Aventura. Se pueden añadir hasta 9 traducciones adicionales (10 idiomas en total). |
 | **Zona Horaria** | Zona horaria que aplica a las fechas de la Aventura. |
-| **Licencia de Aventura** | Apartado propio con la Licencia activa (tipo, fecha de compra y caducidad), los Tokens restantes, el **Espacio** ocupado frente al límite de la Licencia, los **Boosters** aplicados y los botones **Asignar licencia**, **Aplicar booster** e **Ir a la Tienda**. Ver [Ampliar el espacio con Boosters](#-ampliar-el-espacio-con-boosters). |
+| **Licencia de Aventura** | Apartado propio con la Licencia activa (tipo, fecha de compra y caducidad), los Tokens restantes, el **Espacio** ocupado frente al límite de la Licencia, los **Boosters** aplicados y los botones **Asignar licencia**, **Aplicar booster** y el de compra, que cambia según la Aventura (ver [Comprar o renovar la Licencia](#comprar-o-renovar)). |
+
+### 🛒 Comprar o renovar la Licencia {#comprar-o-renovar}
+
+El botón naranja del apartado **Licencia de Aventura** abre la ventana de compra. Su nombre depende de la Aventura:
+
+| Botón | Cuándo aparece |
+|---|---|
+| **Ver planes** | La Aventura no tiene una licencia en vigor. |
+| **Renovar licencia y Boosters** | Ya tiene una. |
+| **Pasar al plan Creador** | Tiene la [Licencia Gratis](../licencia-gratis.md). |
+
+Lo que compras ahí se aplica solo a esa Aventura. En el mismo apartado puedes ver dos avisos: **«Compra pendiente de pago»** y **«Tienes una licencia sin usar»**. Todo el proceso está en [Renovar la licencia de una Aventura](../tokens.md#renovar).
+
+![Apartado Licencia de Aventura con los botones Asignar licencia, Aplicar booster y Renovar licencia y Boosters, el aviso de una licencia sin usar y las filas Espacio y Boosters](/img/gamifier-licencia-aventura-boosters.png)
 
 ### 🎫 Asignar una Licencia
 
-Al pulsar **Asignar licencia** se abre el selector de Licencias. Cada Licencia disponible se muestra con la **imagen de su tipo**, el **nombre del tipo** (por ejemplo, «Aventura Anual (modo individual)») y la **fecha de compra**.
+Al pulsar **Asignar licencia** se abre el selector de Licencias. Cada Licencia disponible se muestra con la **imagen de su tipo**, el **nombre del tipo** (por ejemplo, «Plan Creador (anual)») y la **fecha de compra**. Las que compraste antes del plan Creador llevan la etiqueta **«Plan anterior»** y funcionan igual hasta que caduquen.
 
-![Selector de Licencia con buscador, orden por fecha y filtro por tipo con el número de Licencias de cada uno](/img/gamifier-aventura-selector-licencia.png)
+![Selector de Licencia con buscador, orden por fecha y filtro por tipo; una de las Licencias lleva la etiqueta Plan anterior](/img/gamifier-selector-licencias-plan-anterior.png)
 
 1. Si tienes muchas, usa el **filtro por tipo** (cada pastilla indica cuántas hay de ese tipo), el **orden** (más recientes, más antiguas o por tipo) o el **buscador**. Si la lista es larga, pulsa **Mostrar más** para cargar la siguiente tanda.
 2. Pulsa una Licencia para marcarla y después **Seleccionar**, o haz **doble clic** sobre ella para elegirla directamente.
@@ -114,25 +146,27 @@ Aparece en la ficha de las Aventuras que llevan meses sin Licencia ni Parking. A
 
 ### 🚀 Ampliar el espacio con Boosters
 
-Cada Licencia de Aventura tiene un límite de espacio para las imágenes, vídeos y audios de la Aventura. Si se te queda corto, puedes ampliarlo con un **Booster**: una ampliación que compras en la Tienda y aplicas a la Licencia de una Aventura. Hoy existe el Booster de espacio, que suma **+100 MB** cada vez (75 MB → 175 MB → 275 MB…), y se pueden aplicar varios a la misma Licencia.
+Cada Licencia de Aventura tiene un límite de espacio para las imágenes, vídeos y audios de la Aventura. Si se te queda corto, puedes ampliarlo con un **Booster**: una ampliación que compras y se queda en la Licencia de una Aventura. Hoy existe el Booster de espacio, que suma **+100 MB** cada vez (75 MB → 175 MB → 275 MB…), y se pueden aplicar varios a la misma Licencia.
 
 En el apartado **Licencia de Aventura** ves:
 
 - **Espacio**: lo que ocupa la Aventura frente al límite de su Licencia, con una barra que se vuelve naranja a partir del 85 % y roja al llegar al 100 %.
 - **Boosters**: cuántos Boosters tiene aplicados la Licencia, cuántos MB suman, el **límite base** de la Licencia y en qué fechas se aplicaron.
 
-![Apartado Licencia de Aventura con las filas Espacio y Boosters y los botones Asignar licencia, Aplicar booster e Ir a la Tienda](/img/gamifier-licencia-aventura-boosters.png)
+:::tip Lo más cómodo: comprarlo desde la ficha
+Pulsa **«Renovar licencia y Boosters»**, elige **«Solo Boosters»** y paga: se [aplica solo](../tokens.md#comprar-solo-boosters). Los pasos de abajo son para los Boosters que compras directamente en la Tienda.
+:::
 
 Hay un Booster de espacio para cada periodo de Licencia, y cada uno solo se aplica a una Licencia de su tipo:
 
 | Producto de la Tienda | Para qué Licencias |
 |---|---|
-| **Ampliación espacio Aventura Mensual (+100MB)** | Licencias de Aventura **mensuales** |
-| **Ampliación espacio Aventura Anual (+100MB)** | Licencias de Aventura **anuales** (modo individual o equipo) y el Parking anual |
+| **Ampliación espacio Aventura Mensual (+100MB)** | Licencias **mensuales**: plan Creador de 1 mes y las del plan anterior |
+| **Ampliación espacio Aventura Anual (+100MB)** | Licencias **anuales**: plan Creador de 1 año, las del plan anterior y el Parking anual |
 
-**Para aplicar un Booster:**
+**Para aplicar un Booster comprado en la Tienda:**
 
-1. Compra el Booster que corresponde a tu Licencia en la Tienda (botón **Ir a la Tienda** del apartado). Aparece en tu cuenta nada más completarse el pago.
+1. Compra el Booster que corresponde a tu Licencia en la Tienda. Aparece en tu cuenta nada más completarse el pago.
 2. Abre la Aventura y baja al apartado **Licencia de Aventura**.
 3. Pulsa **Aplicar booster**. Se abre la ventana **Boosters de licencia**, con la Licencia, si es **Licencia mensual** o **Licencia anual**, su límite de espacio actual y tus Boosters disponibles (tipo y fecha de compra). Los que sirven para esa Licencia aparecen primero; los del otro periodo, desactivados con el motivo «Solo para licencias mensuales» o «Solo para licencias anuales».
 4. Elige un Booster y pulsa **Aplicar booster**. Aparece la confirmación con el límite antes y después (por ejemplo, «El límite de espacio pasará de 275 MB a 375 MB»).
@@ -145,17 +179,34 @@ Hay un Booster de espacio para cada periodo de Licencia, y cada uno solo se apli
 Si no tienes ningún Booster válido para esa Licencia, la ventana te indica cuál necesitas (por ejemplo, «Esta licencia es anual y tus boosters disponibles son para licencias mensuales…») y te ofrece **Ir a la Tienda**.
 
 :::warning El Booster se queda en la Licencia
-Un Booster aplicado **no se puede deshacer** ni pasar a otra Licencia. Si más adelante la Aventura cambia de Licencia (por ejemplo, al renovarla con una Licencia nueva), la nueva vuelve a su límite base y haría falta otro Booster. Si compraste un Booster del periodo equivocado, contacta con soporte.
+Un Booster aplicado **no se puede deshacer** ni pasar a otra Licencia. Si más adelante la Aventura cambia de Licencia (por ejemplo, al renovarla con una Licencia nueva), la nueva vuelve a su límite base y haría falta otro Booster: al renovar desde la ficha, la ventana ya te lo deja añadido. Si compraste un Booster del periodo equivocado, contacta con soporte.
 :::
 
 **Cuándo no se puede aplicar un Booster.** El botón **Aplicar booster** aparece desactivado (y explica el motivo al pasar el ratón por encima) si:
 
 - no eres el **propietario de la Licencia** (un Game Designer ve el espacio y los Boosters aplicados, pero no puede aplicarlos);
 - la Licencia es de un **Plan Luna o Plan Mundo** (su límite lo marca el Plan) o no tiene límite de espacio;
+- la Aventura tiene la [Licencia Gratis](../licencia-gratis.md): hay que pasar antes al plan Creador;
 - la Licencia está caducada o desactivada;
 - acabas de elegir la Licencia y todavía **no has guardado** la Aventura: guárdala antes de aplicar el Booster.
 
 Tus Boosters, disponibles y usados, se consultan en tu [perfil](../gamifier/perfil-de-usuario.md#boosters-de-licencia), pestaña **Historial**.
+
+### 📦 Al llegar al límite de espacio {#limite-de-espacio}
+
+**Si un archivo tuyo no cabe**, no se guarda y aparece el aviso «Límite de espacio alcanzado». Borra archivos que no uses desde la [Biblioteca de Medios](../gamifier/biblioteca-de-medios.md) o añade un Booster, y vuelve a subirlo.
+
+**Si la Aventura publicada supera su espacio**, por ejemplo con las fotos de los Players, tienes **3 días** antes de que se despublique:
+
+1. Recibes un correo con la fecha límite, y tu [Perfil](../gamifier/perfil-de-usuario.md#avisos) la muestra en rojo.
+2. Borra archivos o añade un Booster.
+3. En cuanto la Aventura vuelve a caber, el aviso desaparece y sigue publicada.
+
+Si no lo solucionas, se despublica la noche del último día, y para volver a publicarla tendrás que hacer sitio. Si más adelante vuelve a pasar, empieza un plazo nuevo.
+
+:::note Los Players tienen su propio margen
+Pueden seguir subiendo fotos y vídeos hasta la mitad más de lo contratado: con 75 MB, hasta 112 MB (ver [Subir Foto](../retos/subir-foto.md)).
+:::
 
 :::warning Estado Draft vs Published
 Mientras la Aventura esté en **Draft**, solo tú y los Game Designers asignados podréis jugarla (sin gastar Tokens). Cambia a **Published** cuando esté lista para los Players.

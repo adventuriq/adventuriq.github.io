@@ -28,7 +28,7 @@ Antes de cambiar el estado a Published, asegúrate de haber completado estos pun
 | **Al menos una Misión con Retos** | Editor de Aventura → Misiones | Sin Misiones ni Retos, los Players entrarán a una Aventura vacía. |
 | **Título y descripción** | Editor de Aventura → Contenido | Es lo primero que ven los Players al acceder. |
 | **Imagen de portada** | Editor de Aventura → Imágenes | Aparece en la pantalla de inicio de la Aventura en la Webapp. |
-| **Tokens suficientes** | Panel de resumen / [Tienda de Tokens](/tokens) | Cada Player consume 1 Token al iniciar la Aventura. Si no hay Tokens, los Players no podrán jugar. |
+| **Tokens suficientes** | Panel de resumen / [Tienda de Tokens](/tokens) | Cada Player nuevo consume 1 Token al iniciar la Aventura. Sin Tokens no puedes publicar ni entran Players nuevos. No hacen falta con la [Licencia Gratis](../licencia-gratis.md) ni con un Plan Luna o Mundo. |
 | **GamePIN compartido** | Editor de Aventura → Acceso a la Aventura | Los Players necesitan el GamePIN (o el enlace directo / QR) para unirse. |
 
 :::tip Que lo revise el Gamifier por ti
@@ -36,7 +36,7 @@ Pulsa **[Comprobar Aventura](comprobar-aventura.md)** en la ficha: repasa todas 
 :::
 
 :::tip Prueba antes de publicar
-Mientras la Aventura está en Draft, puedes jugarla con tu cuenta, si eres su Game Master o su Game Designer, sin consumir Tokens: pulsa **«Probar como Player»** en la tarjeta [Siguientes pasos](constructor-de-aventuras.md#siguientes-pasos). Aprovecha para recorrer toda la experiencia y verificar que los Retos, mapas y recompensas funcionan como esperas.
+Mientras la Aventura está en Draft, puedes jugarla con tu cuenta, si eres su Game Master o su Game Designer, sin consumir Tokens: pulsa **«Probar como Player»** en la tarjeta [Siguientes pasos](constructor-de-aventuras.md#siguientes-pasos). Si la App no tiene tu sesión abierta, te lleva a la pantalla de acceso para que [entres con tu cuenta](jugar-sin-registro.md#probar-en-borrador). Aprovecha para recorrer toda la experiencia y verificar que los Retos, mapas y recompensas funcionan como esperas.
 :::
 
 ## 🚀 Cómo publicar una Aventura
@@ -72,13 +72,17 @@ Si no las cumple, aparece la ventana **«No se ha podido publicar la Aventura»*
 El guardado automático guarda **la Aventura entera**: si tenías otros cambios a medio hacer en el editor (fechas, textos…), también quedan guardados. Y si la publicación se bloquea, el estado vuelve a **draft**, pero **el resto de cambios sí se han guardado**.
 :::
 
+:::tip Publicarla al pagar
+Si compras la licencia [desde la ficha de la Aventura](../tokens.md#renovar), puede publicarse sola en cuanto se confirma el pago.
+:::
+
 ### La confirmación antes de publicar {#confirmacion}
 
 Antes de publicar, el Gamifier revisa la Aventura. Si la Licencia todavía no ha empezado a contar o hay algo pendiente, te lo enseña y te pide confirmación:
 
 ![Ventana ¿Publicar la Aventura?: aviso de que empieza a contar la Licencia, una Misión sin Retos y cuántas cosas quedan por revisar](/img/gamifier-publicar-confirmacion-avisos.png)
 
-- **La Licencia**: la primera vez, te recuerda que empieza a contar y durante cuántos días. No se puede deshacer.
+- **La Licencia**: la primera vez, te recuerda que empieza a contar y durante cuántos días. No se puede deshacer. Si la licencia va a caducar **antes de la fecha «Acaba»**, también te avisa: ese día la Aventura dejará de estar publicada.
 - **Antes de publicar, revisa esto**: Misiones sin Retos, Retos con el texto de ejemplo, Retos que no están en ninguna Misión o fechas ya pasadas.
 - **«Quedan N cosas por revisar. Comprobar Aventura →»**: te lleva a [Comprobar Aventura](comprobar-aventura.md) sin publicar.
 
@@ -95,8 +99,8 @@ Para pasar de **Draft** a **Published**, la Aventura tiene que cumplir estas con
 | Condición | Mensaje si no se cumple | Cómo solucionarlo |
 |---|---|---|
 | Tener una Licencia asignada | «No tiene ninguna Licencia asignada.» | Asigna una Licencia en el apartado **Licencia de Aventura** del editor. |
-| Que la Licencia no haya caducado | «Su Licencia ha caducado.» | Asigna una Licencia nueva (ver [Tokens y Licencias](/tokens)). |
-| Que su propietario tenga Tokens disponibles (no aplica con Plan Luna o Plan Mundo) | «Su propietario no tiene Tokens disponibles.» | Compra Tokens en la [Tienda](/tokens). |
+| Que la Licencia no haya caducado | «Su Licencia ha caducado.» | [Renueva la Licencia](../tokens.md#renovar) desde la ficha de la Aventura. |
+| Que su propietario tenga Tokens disponibles (no aplica con Plan Luna, Plan Mundo ni Licencia Gratis) | «Su propietario no tiene Tokens disponibles.» | [Compra Tokens](../tokens.md#comprar). |
 | No ocupar más espacio del que permite su Licencia | «Ocupa más espacio del que permite su Licencia.» | Borra archivos que no uses desde la [Biblioteca de Medios](../gamifier/biblioteca-de-medios.md) o amplía el espacio con un [Booster](configuracion.md#-ampliar-el-espacio-con-boosters). |
 | No estar aparcada con un Parking | «Está aparcada con un Parking: asígnale una licencia de Aventura para poder publicarla.» | Asigna una Licencia de Aventura (ver [Licencia Parking](../tokens.md#-licencia-parking-aparcar-una-aventura)). |
 
@@ -112,14 +116,17 @@ Cuando cambias el estado a **published**, se producen varios efectos:
 
 ### La caducidad de la licencia arranca
 
-Al publicar por primera vez, la licencia asignada a la Aventura comienza su periodo de validez. Lo mismo ocurre si asignas una licencia nueva (por ejemplo, al renovar) a una Aventura que **ya está publicada**: empieza a contar en ese momento. Puedes ver la fecha de caducidad en el apartado **Licencia de Aventura** del editor, donde aparece el campo **Caduca en** con la fecha exacta de expiración.
+Al publicar por primera vez, la licencia asignada a la Aventura comienza su periodo de validez. Si la Aventura **ya está publicada** cuando le aplicas la licencia, empieza a contar en ese momento; al renovar, se suman los días que te quedaban. Puedes ver la fecha de caducidad en el apartado **Licencia de Aventura** del editor, donde aparece el campo **Caduca en** con la fecha exacta de expiración.
 
 | Tipo de licencia | Duración desde la publicación |
 |---|---|
-| Licencia ANUAL | 12 meses |
-| Licencia MENSUAL | 30 días |
+| Plan Creador, 1 año | 12 meses |
+| Plan Creador, 1 mes | 31 días |
+| [Licencia Gratis](../licencia-gratis.md) | 10 días |
+| Plan anterior, anual | 12 meses |
+| Plan anterior, mensual | 31 días |
 
-Esto aplica a las cuatro variantes de licencia (individual y equipo). Consulta los detalles y precios en [Tokens y Licencias](/tokens).
+Consulta los detalles y precios en [Tokens y Licencias](/tokens).
 
 :::danger La caducidad es irreversible
 Una vez que publicas la Aventura, el contador de la licencia comienza y **no se detiene**. Aunque vuelvas a poner la Aventura en Draft, la fecha de caducidad sigue corriendo. Planifica bien el momento de la primera publicación.
@@ -135,7 +142,13 @@ Si la fecha actual está dentro del intervalo configurado en **Empieza** y **Aca
 
 ### Se consumen Tokens
 
-Cada Player que pulse **Adelante** en la pantalla de inicio de la Aventura consumirá **1 Token** de tu saldo, también si entra por código de acceso, QR o Token de acceso único. Asegúrate de tener suficientes Tokens antes de compartir el GamePIN. Si tu Aventura está cubierta por un **Plan Luna o Plan Mundo**, no consume Tokens y el bloqueo por falta de Tokens no te afecta.
+Cada Player que pulse **Adelante** en la pantalla de inicio de la Aventura consumirá **1 Token** de tu saldo, también si entra por código de acceso, QR o Token de acceso único. Asegúrate de tener suficientes Tokens antes de compartir el GamePIN. Si tu Aventura está cubierta por un **Plan Luna o Plan Mundo**, o tiene la **Licencia Gratis**, no consume Tokens y el bloqueo por falta de Tokens no te afecta.
+
+Si se te acaban con la Aventura publicada, quien ya jugaba continúa y los Players nuevos esperan a que compres más. Tienes 7 días antes de que se despublique (ver [¿Qué pasa si me quedo sin Tokens?](../tokens.md#sin-tokens)).
+
+### Si después supera su espacio
+
+Las fotos y los vídeos de los Players también ocupan. Si la Aventura supera el espacio de su Licencia, **sigue publicada 3 días** para que lo soluciones (ver [Al llegar al límite de espacio](configuracion.md#limite-de-espacio)).
 
 ## 🔄 Despublicar una Aventura (volver a Draft)
 

@@ -30,6 +30,8 @@ Dependiendo de lo que necesites hacer, usarás AdventuriQ con uno de estos roles
 Si acabas de llegar, lo más probable es que seas **Game Master** (creas tus propias Aventuras) o **Player** (juegas Aventuras que otros han creado).
 :::
 
+¿Quieres probarlo? Con la **[Licencia Gratis](licencia-gratis.md)** creas tu cuenta de Game Master y una Aventura para 10 Players, sin tarjeta.
+
 ## Las dos partes de AdventuriQ
 
 AdventuriQ se compone de dos aplicaciones web:

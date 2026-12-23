@@ -28,13 +28,15 @@ Para subir archivos a la Biblioteca:
 3. Se pueden subir varios archivos a la vez.
 4. Los archivos aparecen en la galería a medida que se completa la subida.
 
-:::warning Nombres de archivo válidos
-El nombre de cada archivo solo puede tener **letras sin tildes, números, guiones (`-`), guiones bajos (`_`) y puntos**: sin espacios, sin tildes ni «ñ», sin apóstrofes, comas, paréntesis ni letras de otros alfabetos. Si un archivo no cumple la regla, **no se sube** y aparece el aviso **«Nombre de archivo no válido»**, que indica qué archivo es. Renómbralo en tu ordenador (por ejemplo, de `Foto portada.jpg` a `Foto_portada.jpg`) y vuelve a subirlo. Si subes varios a la vez, los válidos se suben con normalidad.
-
-La comprobación se hace en la Biblioteca de Medios y en la ventana **Media Library** que se abre desde los campos de imagen o vídeo.
+:::note Sube los archivos con el nombre que tengan
+Si el nombre lleva espacios, tildes, «ñ», paréntesis u otros símbolos, el Gamifier **lo corrige solo**. Por ejemplo, `Foto del niño (2).jpg` se guarda como `Foto-del-nino-2-1s8tmn2.jpg`: el final son unas letras y números distintos para cada archivo. Vale para imágenes, audios y vídeos, aquí y en cualquier ficha.
 :::
 
-![Aviso Nombre de archivo no válido al intentar subir «Foto portada.jpg» a la Biblioteca de Medios](/img/gamifier-biblioteca-medios-nombre-no-valido.png)
+![Biblioteca de Medios en vista de lista con el archivo Foto-del-nino-2-1s8tmn2.jpg, ya con el nombre corregido, y sus propiedades](/img/gamifier-biblioteca-medios-nombre-corregido.png)
+
+:::warning Dos archivos con el mismo nombre
+Si el nombre **no** lleva símbolos, no cambia. Por eso, si subes `portada.jpg` y en la misma Aventura ya hay otro `portada.jpg`, el nuevo **sustituye** al anterior sin preguntar.
+:::
 
 Los formatos soportados incluyen imágenes (JPG, PNG, GIF, WebP), vídeos (MP4, WebM) y audios (MP3, OGG, WAV).
 
@@ -65,7 +67,7 @@ Desde el panel de propiedades o la galería, el GM puede realizar las siguientes
 
 | Acción | Descripción |
 |---|---|
-| **Renombrar** | Cambia el nombre del archivo. El nombre nuevo debe cumplir la misma regla que al subir (letras sin tildes, números, `-`, `_` y puntos, sin espacios). Sirve también para **corregir el nombre de archivos antiguos** que se subieron con espacios o caracteres especiales (por ejemplo, de `Plaza Neri web.mp3` a `Plaza_Neri_web.mp3`). |
+| **Renombrar** | Cambia el nombre del archivo. Aquí el nombre no se corrige solo: el nuevo solo puede llevar letras sin tildes, números, `-`, `_` y puntos, sin espacios. Sirve también para **corregir el nombre de archivos antiguos** que se subieron con espacios o caracteres especiales (por ejemplo, de `Plaza Neri web.mp3` a `Plaza_Neri_web.mp3`). |
 | **Eliminar** | Borra el archivo con confirmación previa para evitar borrados accidentales. Funciona con **cualquier archivo** de la Biblioteca, sea cual sea su nombre, y libera su espacio. Si un archivo no se puede eliminar, el aviso explica el motivo. |
 | **Copiar URL** | Copia al portapapeles la URL del archivo con un clic. Útil para pegarla en editores de texto enriquecido (descripciones de Retos, Misiones, etc.). |
 
@@ -77,7 +79,7 @@ Si la Aventura tiene Retos de tipo Compartir Foto donde los Players ya han subid
 
 En la cabecera de la Biblioteca se muestra el **espacio total ocupado** por la Aventura, calculado recursivamente (incluyendo la subcarpeta `player_images/`). Este indicador ayuda al GM a controlar el consumo de su Licencia.
 
-Cada Aventura tiene un límite de almacenamiento asociado a su Licencia, y se aplica **siempre**: al llegar al 100 %, cualquier intento de subida desde la Biblioteca (o desde cualquier formulario de la Aventura) muestra el aviso **«Límite de espacio alcanzado»**. Para seguir subiendo, el GM puede eliminar archivos antiguos o ampliar el espacio de la Licencia con un [Booster](../aventuras/configuracion.md#-ampliar-el-espacio-con-boosters) (+100 MB cada uno).
+Cada Aventura tiene un límite de almacenamiento asociado a su Licencia, y se aplica **siempre**: si un archivo no cabe, **no se guarda**, ni desde la Biblioteca ni desde ningún formulario de la Aventura, y aparece el aviso **«Límite de espacio alcanzado»**. Para seguir subiendo, el GM puede eliminar archivos antiguos o ampliar el espacio de la Licencia con un [Booster](../aventuras/configuracion.md#-ampliar-el-espacio-con-boosters) (+100 MB cada uno). Más detalles en [Al llegar al límite de espacio](../aventuras/configuracion.md#limite-de-espacio).
 
 :::tip 👑 Para el Game Master
 Usa la Biblioteca de Medios para centralizar todos los assets multimedia de tu Aventura. En lugar de subir la misma imagen varias veces en distintos Retos, súbela una vez a la Biblioteca y copia su URL para reutilizarla. Esto ahorra espacio y facilita la gestión.

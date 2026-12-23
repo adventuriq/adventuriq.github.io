@@ -97,13 +97,14 @@ What happens next depends on how the Adventure is set up:
 |---|---|
 | Has [Play without sign-up (nickname)](jugar-sin-registro.md) turned on | The **nickname** screen: they type one, tap **Play** and they are in. |
 | Requires logging in | The message **"This Adventure requires you to log in. Log in or create an account to play it."** and they return to the login screen. When they log in or create the account, the message closes on its own and they go **straight into that Adventure**. |
+| Is still a **Draft** | The login screen, with a notice that Players cannot play it yet. Whoever designs it can [log in with their account to test it](jugar-sin-registro.md#probar-en-borrador). |
 | Does not exist (wrong GamePIN) | The message **"Game PIN not valid"**. |
 
 If what was typed contains no GamePIN, the field itself says so.
 
 ![Nickname screen after tapping Join on an Adventure with Play without sign-up: Adventure name, Nickname field and Play button](/img/webapp-acceso-unirse-nickname.png)
 
-![Warning: This Adventure requires you to log in, with the Accept button](/img/webapp-aviso-requiere-login.png)
+![Notice: This Adventure requires you to log in, at the top of the login screen](/img/webapp-aviso-requiere-login.png)
 
 :::tip 🖥️ Essential in the App installed on a computer
 The App installed on a computer has no address bar to paste a link into. If your Players use it, tell them to type the GamePIN or paste the link using the **"Got a GamePIN, link or QR?"** button on the login screen.
@@ -131,13 +132,31 @@ The Adventure is added to your list and the Webapp **goes straight into it**. If
 
 ### Messages and errors
 
-Messages and errors on these screens (login, sign-up, password recovery, joining, nickname and "Add Adventure") appear in a **window with the full text and an "Accept" button**. The window does not close on its own: the Player closes it by tapping **Accept**.
+Messages appear in a **banner at the top of the screen**, with the full text. They are closed with the **✕**.
 
-If the GamePIN does not match any available Adventure, the message is **"Game PIN not valid"**:
+| Message | What it means and what to do |
+|---|---|
+| **"There is no Adventure with this link or GamePIN. Check that it is typed correctly."** (without logging in, **"Game PIN not valid"**) | The code does not match any Adventure. Check the 9 digits and, if it persists, ask the Adventure's organizer for the code. |
+| **"The Adventure in the link is still a Draft: you will be able to play it once its organiser publishes it."** | It exists, but it isn't open to Players yet. |
+| **"The Adventure in the link is not available right now. Ask its organiser."** | It existed, but it can no longer be played; for example, because it has been deleted. |
+| **"We could not open the Adventure from the link. Check your connection and try again."** | The connection failed. |
 
-![Error message window: Game PIN not valid, with the Accept button](/img/webapp-aviso-ventana-gamepin-no-valido.png)
+![Add Adventure message: There is no Adventure with this link or GamePIN, over the Adventures list](/img/webapp-anadir-aventura-gamepin-no-existe.png)
 
-If you see this error, check that you have typed all 9 digits correctly and, if it persists, contact your Game Master to confirm the code.
+![Error message Game PIN not valid on the login screen, without logging in](/img/webapp-aviso-gamepin-no-valido.png)
+
+### If the Adventure has reached its player limit {#limite-de-jugadores}
+
+The Player sees **"You can't play this Adventure. It has reached its player limit. Try again later."**, with a button to retry and another to go to their Adventures. It also happens when downloading it to [play offline](../webapp/jugar-sin-conexion.md) and in [Arena mode](../modo-arena/index.md).
+
+- The Adventure stays in their list: they can try again later.
+- Anyone who had already started playing carries on as normal.
+
+<!-- 📸 CAPTURA PENDIENTE: /img/webapp-aventura-limite-jugadores.png — «No se puede jugar a esta Aventura» (requiere una Aventura sin Tokens o una Licencia Gratis con 10 Players) -->
+
+:::tip 👑 For the Game Master
+This message means [you have run out of Tokens](../tokens.md#sin-tokens) or your [Free License](../licencia-gratis.md) already has its 10 Players. Your [Profile](../gamifier/perfil-de-usuario.md#warnings) tells you how many were left out. Once you sort it out, they retry and get in.
+:::
 
 ## 📋 Accessing from the list
 
@@ -211,6 +230,7 @@ Whenever possible, share the **deep link** or the **QR** instead of the GamePIN.
 
 ## 📚 Keep learning
 
+- [Resetting your password](../recuperar-la-contrasena.md) — if a Player can't remember theirs.
 - [Publishing an Adventure](publicar-aventura.md) — how to make your Adventure accessible to Players.
 - [The Player's Logbook](bitacora.md) — what the Player sees once inside the Adventure.
 - [Tokens](../tokens.md) — the access model and how Tokens are used.

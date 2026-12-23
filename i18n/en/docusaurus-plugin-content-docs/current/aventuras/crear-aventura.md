@@ -1,8 +1,8 @@
 ---
 sidebar_position: 0
 title: 🚀 Creating an Adventure
-description: How to create a new Adventure in AdventuriQ with the step-by-step creation wizard — license selection, dates, language, title and initial structure.
-keywords: [adventure, create, new, assistant, wizard, license, mundo plan, expiry, duplicate, gamifier, adventuriq]
+description: How to create a new Adventure in AdventuriQ with the step-by-step creation wizard — license selection, dates, language, title and starting point (template, step-by-step assistant or blank).
+keywords: [adventure, create, new, assistant, wizard, template, templates, example, license, creator plan, free license, mundo plan, expiry, duplicate, gamifier, adventuriq]
 ---
 
 # 🚀 Creating an Adventure
@@ -21,11 +21,11 @@ The Gamifier has a **basic mode**, with what you need to get going, and an **exp
 
 To create an Adventure you need:
 
-- An **available License** (unassigned and not expired), or an active **Mundo Plan**, which lets you issue the License as you create the Adventure (see [With a Mundo Plan](#-with-a-mundo-plan-issuing-the-license-as-you-create-the-adventure)). If you do not have one, you can buy it from the summary panel or from the [Token Store](/tokens).
-- Enough **Tokens** for Players to get in once you publish the Adventure. Tokens are not used up when you create the Adventure, only when Players start it.
+- An **available License** (unassigned and not expired), or an active **Mundo Plan**, which lets you issue the License as you create the Adventure (see [With a Mundo Plan](#-with-a-mundo-plan-issuing-the-license-as-you-create-the-adventure)). If you do not have one, you can [buy it from the Gamifier](../tokens.md#comprar) or start with the [Free License](../licencia-gratis.md).
+- Enough **Tokens** for Players to get in once you publish the Adventure. Tokens are not used up when you create the Adventure, only when Players start it. With the Free License you don't need any.
 
 :::tip No licenses?
-In the Adventure list you can see how many licenses you have available on the **Available Licenses** card. It counts the Adventure Licenses that are **unassigned and not expired**: exactly the ones you will see when you create the Adventure. If the number is 0, click **Buy Licenses** to get a new one. If you have a **Mundo Plan**, there is no need to buy: issue the License from the creation dialog itself.
+In the Adventure list you can see how many licenses you have available on the **Available Licenses** card. It counts the Adventure Licenses that are **unassigned and not expired**: exactly the ones you will see when you create the Adventure. If the number is 0, click **Buy Licenses**: the ["Plans and Tokens"](../tokens.md#comprar) window opens with the prices. If you have a **Mundo Plan**, there is no need to buy: issue the License from the creation dialog itself.
 
 The **Game Designers** card works the same way: it counts the unassigned Game Designer Licenses that have not expired.
 :::
@@ -47,14 +47,14 @@ When you click **+ New Adventure**, the **"Choose the licence for your Adventure
 
 ![License selection dialog showing the available licenses with ID, Type, Billing Period and purchase date columns](/img/gamifier-crear-seleccionar-licencia.png)
 
-Each license shows its type and billing period. There are four variants, depending on game mode and duration:
+Each license shows its type and billing period:
 
-| Type | Duration | Game mode | Rankings available |
-|---|---|---|---|
-| **YEARLY Adventure License (team play)** | 12 months from publication | Team | Individual ranking + team ranking + player's ranking within their team |
-| **YEARLY Adventure License (individual play)** | 12 months from publication | Individual | Individual ranking only |
-| **MONTHLY Adventure License (team play)** | 30 days from publication | Team | Individual ranking + team ranking + player's ranking within their team |
-| **MONTHLY Adventure License (individual play)** | 30 days from publication | Individual | Individual ranking only |
+| Type | Duration from publication | Game mode |
+|---|---|---|
+| **Creator plan (monthly)** | 31 days | Individual and team |
+| **Creator plan (annual)** | 12 months | Individual and team |
+| **Free Adventure** ([Free License](../licencia-gratis.md)) | 10 days | Individual and team |
+| **Adventure** or **Annual Adventure** (Licenses from the previous plan) | 31 days or 12 months | Individual or team, depending on the one you bought |
 
 :::info Prices and pricing model
 See the prices of each license type and how Tokens work in [Tokens and Licenses](/tokens).
@@ -143,41 +143,62 @@ Click **Next →** to continue.
 
 ## 🏗️ Step 3 — How to build it {#como-construirla}
 
-The last step asks you two questions: whether your Adventure uses maps and how you want to build it.
+The last step asks how you want to build it and, unless you start from a template, whether it uses maps.
 
-![Wizard step 3: Does your Adventure need maps?, the three ways to build it and the number of Missions](/img/gamifier-crear-como-construirla.png)
-
-### Does your Adventure need maps and geolocated Challenges?
-
-Choose **"Yes, with maps"** if Players have to go to a place to play, or **"No, without maps"** if it is played from anywhere. You have to answer, but [you can change it whenever you want](mapas-poi.md#usa-mapas).
+![Wizard step 3: Start from a template, With the assistant, step by step or Blank Adventure, and below, whether the Adventure needs maps](/img/gamifier-crear-como-construirla.png)
 
 ### How do you want to build it?
 
 | Option | What it does | When to choose it |
 |---|---|---|
+| **Start from a template** (the fastest way) | Copies a ready-made Adventure to your account, with its Missions, Challenges and images. | You want something playable in minutes and will change it afterwards. |
 | **With the assistant, step by step** (recommended) | Opens the [Adventure builder](constructor-de-aventuras.md), which guides you Mission by Mission and Challenge by Challenge. It only asks how many Missions there will be. | It is your first Adventure or you want to be guided. |
 | **Blank Adventure** | Creates an empty Adventure. You add the Missions and Challenges yourself. | You already know what you want to build. |
-| **Generate structure** | Creates Missions and Challenges with sample texts in one go. | You want a quick starting point or to explore the platform. |
 
-With **Generate structure** you say how many items to create:
+### Start from a template {#plantillas}
 
-| Parameter | Description |
-|---|---|
-| **No. of Missions** | Missions to generate (1 by default, 30 at most). |
-| **No. of Q&A** | Question / Answer Challenges (3 by default). |
-| **No. of Call to Action** | Call to Action Challenges. |
-| **No. of Upload Photo** | Upload Photo Challenges. |
-| **No. of Free Response** | Open Response Challenges. |
-| **No. of Linked Questions** | Linked Questions Challenges. |
-| **No. of questions in each Linked Questions** | Questions inside each of those Challenges (50 at most). |
+This is the fastest way to begin. Each template is a complete Adventure, in Spanish and English, that is copied in full to your account. Then you change whatever you like: the original template stays as it is.
 
-The numbers of Challenges are the **total for the Adventure** (99 at most of each type): they are shared out in turns among the Missions and are already inside them, ready for you to write their content.
+![Template gallery: Ruta por Barcelona and Reto de equipo, with their cover, who they are for, how many Missions and Challenges they have, how long they last and how much space they take up](/img/gamifier-crear-plantillas-galeria.png)
+
+| Template | Who it's for | What it is |
+|---|---|---|
+| **Barcelona city trail** | Guides, tourist offices and accommodation | A walking route with an illustrated map and directions to each stop. If yours is another city, [move the points on the map](../retos/ubicacion-del-reto.md). |
+| **Team challenge** | Companies, event agencies and trainers | Icebreakers, challenges to think as a team and a wheel to finish. |
+| **Pirates!** (comic) | Families, schools and camps | A pirate story in 3 Missions and 32 Challenges, illustrated like a comic. |
+| **Pirates!** (3D) | Families, schools and camps | The same story, illustrated like a 3D animated film. |
+| **Classroom escape** | Teachers and trainers | An escape room for class: riddles, logic and team revision. |
+
+1. Choose **"Start from a template"**.
+2. Before you decide, you can get to know it better:
+   - **"Look inside"** opens a window with its Missions and Challenges.
+   - **"Try it as a Player"** opens it in the Webapp so you can play it. It doesn't use Tokens.
+
+![Look inside window of the Ruta por Barcelona template, with the cover, the summary and the Challenges in each Mission](/img/gamifier-crear-plantilla-ver-por-dentro.png)
+
+3. Click **"Use this template"**. In a few seconds you have the Adventure as a Draft, with the title and dates you entered and in the License you chose.
+4. The [Adventure builder](constructor-de-aventuras.md) opens with every step already completed. Go through them to change texts, images and Challenges.
+
+:::tip Check this after copying it
+- **The title in the other languages.** The one you type only changes the default language; the rest keep the template's title (see [Languages and translations](idiomas-traducciones.md)).
+- **Sign-up.** Templates are played [without sign-up](jugar-sin-registro.md), and so is your copy. You can change this in the Adventure Options.
+:::
+
+:::note If something doesn't fit
+- **It doesn't fit in your License**: the wizard tells you how much space the template takes up and how much your license allows. Pick another template or a license with more space.
+- **It isn't in your language**: the card tells you which language it will be copied in.
+- **You can't see the option**: it only appears when there are templates available.
+:::
+
+### Does your Adventure need maps and geolocated Challenges?
+
+If you choose the assistant or a blank Adventure, answer this question too: **"Yes, with maps"** if Players have to go to a place to play, or **"No, without maps"** if it is played from anywhere. You have to answer, but [you can change it whenever you want](mapas-poi.md#usa-mapas).
 
 When you are done, click **Create Adventure** to finish.
 
 ## ✅ Result: your Adventure as a draft
 
-After you click **Create Adventure**, if you chose the assistant the [Adventure builder](constructor-de-aventuras.md) opens. With the other two options the Adventure page opens, where the [Next steps](constructor-de-aventuras.md#siguientes-pasos) card tells you how to carry on.
+After you click **Create Adventure**, if you chose the assistant the [Adventure builder](constructor-de-aventuras.md) opens. With **Blank Adventure** the Adventure page opens, where the [Next steps](constructor-de-aventuras.md#siguientes-pasos) card tells you how to carry on.
 
 ![Editor of the newly created Adventure showing the Draft status, dates, language, time zone and the assigned license](/img/gamifier-aventura-creada-draft.png)
 
@@ -268,5 +289,5 @@ With the Adventure created, you can start designing its content:
 4. **[Publishing an Adventure](publicar-aventura.md)** — When it is ready, publish it so Players can get in.
 
 :::tip Test your Adventure before publishing
-Click **"Test as Player"** on the Next steps card: you can play it even while it is a Draft and, as the Adventure's Game Master or Game Designer, you don't use Tokens. Use the **Delete my plays** and **Delete my Items** buttons on the page to reset your tests without affecting anyone else.
+Click **"Test as Player"** on the Next steps card: you can play it even while it is a Draft and, as the Adventure's Game Master or Game Designer, you don't use Tokens. If the App doesn't have your session open, it will ask you to log in with your account. Use the **Delete my plays** and **Delete my Items** buttons on the page to reset your tests without affecting anyone else.
 :::

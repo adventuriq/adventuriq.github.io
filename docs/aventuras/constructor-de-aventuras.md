@@ -16,6 +16,7 @@ El **Game Master**, al crear la Aventura o después. El **Game Designer**, en la
 ## 🚪 Abrir el Constructor
 
 - **Al crear la Aventura**: en el último paso, elige **«Con el asistente, paso a paso»** e indica cuántas Misiones tendrá (ver [Crear una Aventura](./crear-aventura.md#como-construirla)).
+- **Al partir de una plantilla**: se abre solo, con todos los pasos completos, para que cambies lo que quieras (ver [Partir de una plantilla](./crear-aventura.md#plantillas)).
 - **En una Aventura que ya tienes**: abre su ficha y, en la tarjeta [Siguientes pasos](#siguientes-pasos), pulsa **«Seguir construyendo con el asistente»**.
 
 El Constructor trabaja sobre la propia Aventura: lo que guardas aquí aparece en las fichas de siempre, y lo que cambias en las fichas se ve aquí.
@@ -97,7 +98,7 @@ El último paso te dice si queda algo por completar y te deja abrir la Aventura 
 ![Paso final del Constructor: ¡Tu Aventura está lista para probar!, lo que queda por completar y los botones Probar como Player e Ir a la Aventura](/img/gamifier-constructor-lista-para-probar.png)
 
 :::tip Probarla no gasta Tokens
-**«Probar como Player»** abre la Aventura en la Webapp con tu propia cuenta, aunque esté en **Borrador**. Si eres su Game Master o su Game Designer, no gasta Tokens.
+**«Probar como Player»** abre la Aventura en la Webapp con tu propia cuenta, aunque esté en **Borrador**. Si eres su Game Master o su Game Designer, no gasta Tokens. Si la Webapp no tiene tu sesión abierta, te pide que [entres con tu cuenta](./jugar-sin-registro.md#probar-en-borrador).
 :::
 
 Cuando te guste el resultado, [compruébala](./comprobar-aventura.md) y [publícala](./publicar-aventura.md).
@@ -111,6 +112,10 @@ Arriba de la ficha de la Aventura, la tarjeta **«Siguientes pasos»** te dice q
 En [modo básico](../gamifier/modo-basico-y-experto.md) la ves desplegada mientras quede algo pendiente. En **modo experto** ocupa una sola línea: pulsa sobre ella para desplegarla o plegarla.
 
 ![Tarjeta Siguientes pasos plegada en modo experto: Faltan 2 pasos, Pon las imágenes y Publica la Aventura](/img/gamifier-siguientes-pasos-plegada.png)
+
+Si ves **«Pon cada Reto en una Misión»**, hay Retos que no están en ninguna y los Players no los verán. Pulsa **«Ver Retos»**, ábrelos y elige su Misión, o bórralos si no los necesitas.
+
+![Tarjeta Siguientes pasos con el paso Pon cada Reto en una Misión y el botón Ver Retos](/img/gamifier-siguientes-pasos-retos-sueltos.png)
 
 El color te dice cómo está la Aventura de un vistazo:
 

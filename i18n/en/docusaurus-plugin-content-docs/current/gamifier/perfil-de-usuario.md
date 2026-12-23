@@ -71,21 +71,41 @@ The image is **cropped to a square** (centered) automatically, and the new photo
 
 ![The four profile cards: Tokens, Player access, Disk space and Licenses](/img/gamifier-perfil-tarjetas.png)
 
+### Your plan card {#tu-plan}
+
+It tells you which plan you have and how it's going:
+
+| Card | What it shows |
+|---|---|
+| **Free License** | Players who have joined, days left and space used, with the **"Move to the Creator plan"** button. See [Free License](../licencia-gratis.md). |
+| **Creator plan** | Your licenses and how many are unused, when they expire, Tokens and space. |
+| **Previous plan** | The same, for the licenses you bought before the Creator plan. They work the same way until they expire. |
+| **Luna plan** or **Mundo plan** | When it expires and the Plan's space. Tokens are included. |
+| **You do not have a plan yet** | A shortcut to see the Creator plan. |
+
+![Mundo Plan card in the Profile: expiry date, Tokens included and space used](/img/gamifier-perfil-tarjeta-plan.png)
+
+<!-- 📸 CAPTURA PENDIENTE: /img/gamifier-perfil-plan-creador.png — Perfil con la tarjeta «Plan Creador» (requiere una cuenta con licencia Creador y sin Plan Mundo) -->
+
+The **"See the Creator plan"** and **"Buy tokens"** buttons open the ["Plans and Tokens"](../tokens.md#comprar) window, with the prices.
+
 ### Warnings
 
 The profile automatically warns you about:
 
 - **Tokens running out or low** (by default, 5 or fewer), with a link to buy more (it doesn't appear if you have an active Plan).
+- **Players who could not join**: how many, in which Adventure and why, whether you have [run out of Tokens](../tokens.md#sin-tokens) or your [Free License](../licencia-gratis.md) already has its 10 Players.
 - **Licenses expiring soon**, both Adventure Licenses and **Game Designer** Licenses.
 - Your **Luna or Mundo Plan**, if it is expiring soon.
 - **Adventures over 85%** of their storage space.
+- **Published Adventures that have gone over their storage**: in red, with the **deadline** to fix it before they are unpublished (see [When you reach the storage limit](../aventuras/configuracion.md#limite-de-espacio)).
 - **Boosters not applied**: Boosters you have bought but not yet applied to any License (see [Adding space with Boosters](../aventuras/configuracion.md#-expanding-storage-with-boosters)).
 
 ![Profile warnings: an Adventure using 88% of its License's space and four Boosters not applied](/img/gamifier-perfil-avisos-boosters.png)
 
 You also get the same warnings, with the same thresholds, by email: see [Email warnings](../tokens.md#-email-notifications).
 
-![Profile warning: an Adventure that exceeds its License's space](/img/gamifier-perfil-avisos.png)
+![Red profile warning: an Adventure has exceeded its storage and stays published until the deadline, with the Go to the Adventure link](/img/gamifier-perfil-aviso-espacio.png)
 
 ### Charts
 
@@ -125,7 +145,7 @@ The tab has five blocks: **License History**, **Backups**, **Token History**, **
 
 **License History** shows your Adventure Licenses as cards: status, License type, Adventure, License number, purchase date, expiry date (or *Not started*) and space.
 
-**Token History** shows your Token **purchases** and the **Buy tokens** button, which opens the AdventuriQ store in a new tab. Purchases are only part of your balance: every addition and deduction is in **Token movements**.
+**Token History** shows your Token **purchases** and the **Buy tokens** button, which opens the ["Plans and Tokens"](../tokens.md#comprar) window. Purchases are only part of your balance: every addition and deduction is in **Token movements**.
 
 ![History tab: Adventure Licenses and Token purchases](/img/gamifier-perfil-historial.png)
 
@@ -170,7 +190,7 @@ More movements load automatically when you reach the end (or click **Load more**
 The balance of the most recent movement always matches your current Token balance.
 :::
 
-Remember that a Player only uses a Token the **first time** they enter an Adventure, and that Adventures covered by a Luna or Mundo Plan don't use Tokens, so they don't generate movements. More details in [Tokens](../tokens.md).
+Remember that a Player only uses a Token the **first time** they enter an Adventure, and that Adventures with the Free License or covered by a Luna or Mundo Plan don't use Tokens, so they don't generate movements. More details in [Tokens](../tokens.md).
 
 ### License movements
 
@@ -178,7 +198,7 @@ Shows what has happened to each of your Licenses, both Adventure and Game Design
 
 | Type | Movements |
 |---|---|
-| **New** | Purchased, registered, added by AdventuriQ, from the Luna Plan, from the Mundo Plan, created when importing Game Designers |
+| **New** | Free License obtained, purchased, registered, added by AdventuriQ, from the Luna Plan, from the Mundo Plan, created when importing Game Designers |
 | **Usage** | Assigned, released, validity starts, expiry date changed |
 | **Changes by AdventuriQ** | Modified, deactivated and deleted by AdventuriQ |
 | **Boosters** | Booster purchased, Booster added by AdventuriQ, Booster applied to the license (with the storage limit before and after) |
@@ -191,7 +211,7 @@ Movements from before 6 November 2026 have been rebuilt from the stored data and
 
 ## ⚙️ Account tab
 
-In the **Account details** block you can edit your **Nickname**, **Name**, **e-mail** and **Password** (leave it blank to keep your current one). Your role appears under **Role** and can't be changed. Click **Save changes** to apply them.
+In the **Account details** block you can edit your **Nickname**, **Name**, **e-mail** and **Password** (leave it blank to keep your current one). Your role appears under **Role** and can't be changed. Click **Save changes** to apply them. If you can't remember your password, you can [reset it](../recuperar-la-contrasena.md).
 
 ### Preferred language
 
@@ -228,14 +248,14 @@ Your Game Master can edit your account and your photo, but can't change your rol
 
 ## ❓ Reading the numbers correctly
 
-- **Player accesses are not the same as Tokens spent.** Accesses include deleted Adventures and those covered by a Luna or Mundo Plan, which don't use Tokens.
+- **Player accesses are not the same as Tokens spent.** Accesses include deleted Adventures and those with the Free License or a Luna or Mundo Plan, which don't use Tokens.
 - **«Latest access» and «accesses in 30 days»** refer to Players' first accesses to each Adventure, not to every game session.
 - **Available space** is the sum of the space of your active Adventures' Licenses and of your Plans. In the **Mundo Plan**, space is shared among its Adventures, which is why there is no per-Adventure bar.
-- **With no tokens left** you can't publish Adventures, and those already published may be unpublished automatically (except those covered by a Luna or Mundo Plan).
+- **With no tokens left** you can't publish Adventures. Those already published hold on for **7 days**: anyone playing carries on and new Players can't join until you buy more. After that they are unpublished. This doesn't affect Adventures under a Luna or Mundo Plan or the Free License.
 
 <!-- REVISAR (Mike decide si se queda): saldo negativo -->
 :::warning Negative balance
-If your balance shows as negative, it means Players joined when you had no Tokens left. Buy Tokens to settle it.
+The balance no longer drops below zero when Players join. If yours shows as negative, it dates from before 19 December 2026. Buy Tokens to settle it: you need at least 1 available to publish.
 :::
 
 ## 📚 Keep learning

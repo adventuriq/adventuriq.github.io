@@ -39,6 +39,24 @@ On almost every page, if you try to leave with unfinished changes, the **"You ha
 
 ![You have unsaved changes window with the Keep editing and Leave without saving buttons](/img/gamifier-cambios-sin-guardar.png)
 
+### 🔴 If something isn't saved {#si-algo-no-se-guarda}
+
+When saving, creating, deleting or uploading something fails, a **red notice** appears telling you which item it is, what happened and what to do.
+
+![Red notice Challenge: it could not be created, because the title is too long, with the support code](/img/gamifier-aviso-error-titulo-largo.png)
+
+1. **Don't leave the screen**: what you have written is still there.
+2. Read the notice and do what it says.
+3. Save again. Once it is saved, the notice goes away on its own.
+4. If it happens again, send us the code starting with `AQ-` or a screenshot at [start@adventuriq.com](mailto:start@adventuriq.com).
+
+| What happened | What to do |
+|---|---|
+| You are **offline** or the **server isn't responding** | Wait a few seconds, or until the connection is back, and try again. |
+| Your **session is no longer valid** | Copy anything you haven't saved, sign out and sign in again. |
+| A title, question or answer is **too long** | Shorten it: the maximum is about 250 characters, and accents and emojis count more. |
+| The item **no longer exists** | It was deleted from another tab or by someone else. Reload the page. |
+
 :::tip Button colors
 Throughout the Gamifier, button colors have a fixed meaning: **green** to create or add, **blue** to modify or save, **orange** (and shades of violet, gray or cyan when there are several together) for other actions such as duplicating, viewing or downloading, and **red** to delete. Yes/no options are always **toggles**.
 :::
@@ -93,13 +111,27 @@ The first section of the page, **General details**, holds the Adventure's basic 
 | **Status** | **Published** (playable by Players) or **Draft** (playable only by Game Masters and assigned Game Designers). When you change it, the Adventure **saves itself** (along with the rest of the form) and a window confirms the result. You can also change it from the Adventure list. See [Publishing an Adventure](publicar-aventura.md). |
 | **Default language** | The Adventure's main language. You can add up to 9 additional translations (10 languages in total). |
 | **Time Zone** | Time zone that applies to the Adventure's dates. |
-| **Adventure License** | A section of its own with the active License (type, purchase date and expiry), the remaining Tokens, the **Storage** used against the License's limit, the **Boosters** applied and the **Assign license**, **Apply booster** and **Go to the Store** buttons. See [Expanding storage with Boosters](#-expanding-storage-with-boosters). |
+| **Adventure License** | A section of its own with the active License (type, purchase date and expiry), the remaining Tokens, the **Storage** used against the License's limit, the **Boosters** applied and the **Assign license**, **Apply booster** and purchase buttons; the last one changes depending on the Adventure (see [Buying or renewing the License](#comprar-o-renovar)). |
+
+### 🛒 Buying or renewing the License {#comprar-o-renovar}
+
+The orange button in the **Adventure License** section opens the purchase window. Its name depends on the Adventure:
+
+| Button | When it appears |
+|---|---|
+| **See plans** | The Adventure has no valid license. |
+| **Renew license and Boosters** | It already has one. |
+| **Move to the Creator plan** | It has the [Free License](../licencia-gratis.md). |
+
+What you buy there is applied to that Adventure automatically. In the same section you may see two notices: **"Purchase awaiting payment"** and **"You have an unused license"**. The whole process is in [Renewing an Adventure's license](../tokens.md#renovar).
+
+![Adventure License section with the Assign license, Apply booster and Renew license and Boosters buttons, the unused license notice and the Storage and Boosters rows](/img/gamifier-licencia-aventura-boosters.png)
 
 ### 🎫 Assigning a License
 
-When you click **Assign license**, the License picker opens. Each available License is shown with the **image of its type**, the **type name** (for example, "Annual Adventure (individual mode)") and the **purchase date**.
+When you click **Assign license**, the License picker opens. Each available License is shown with the **image of its type**, the **type name** (for example, "Creator plan (annual)") and the **purchase date**. The ones you bought before the Creator plan carry the **"Previous plan"** tag and work the same way until they expire.
 
-![License picker with search, sorting by date and a type filter showing how many Licenses of each type there are](/img/gamifier-aventura-selector-licencia.png)
+![License picker with search, sorting by date and a type filter; one of the Licenses carries the Previous plan tag](/img/gamifier-selector-licencias-plan-anterior.png)
 
 1. If you have many, use the **type filter** (each pill shows how many there are of that type), the **sort order** (newest, oldest or by type) or the **search** box. If the list is long, click **Show more** to load the next batch.
 2. Click a License to mark it and then **Select**, or **double-click** it to choose it straight away.
@@ -114,25 +146,27 @@ It appears on the page of Adventures that have gone months without a License or 
 
 ### 🚀 Expanding storage with Boosters
 
-Every Adventure License has a storage limit for the Adventure's images, videos and audio. If it falls short, you can expand it with a **Booster**: an expansion you buy in the Store and apply to an Adventure's License. Today there is the storage Booster, which adds **+100 MB** each time (75 MB → 175 MB → 275 MB…), and you can apply several to the same License.
+Every Adventure License has a storage limit for the Adventure's images, videos and audio. If it falls short, you can expand it with a **Booster**: an expansion you buy that stays with an Adventure's License. Today there is the storage Booster, which adds **+100 MB** each time (75 MB → 175 MB → 275 MB…), and you can apply several to the same License.
 
 In the **Adventure License** section you see:
 
 - **Storage**: how much the Adventure takes up against its License's limit, with a bar that turns orange from 85 % and red when it reaches 100 %.
 - **Boosters**: how many Boosters the License has applied, how many MB they add up to, the License's **Base limit** and the dates they were applied.
 
-![Adventure License section with the Storage and Boosters rows and the Assign license, Apply booster and Go to the Store buttons](/img/gamifier-licencia-aventura-boosters.png)
+:::tip The easiest way: buy it from the Adventure page
+Click **"Renew license and Boosters"**, choose **"Boosters only"** and pay: it is [applied automatically](../tokens.md#buying-only-boosters). The steps below are for Boosters you buy directly in the Store.
+:::
 
 There is a storage Booster for each License period, and each one can only be applied to a License of its type:
 
 | Store product | For which Licenses |
 |---|---|
-| **Monthly Adventure storage expansion (+100MB)** | **Monthly** Adventure Licenses |
-| **Annual Adventure storage expansion (+100MB)** | **Yearly** Adventure Licenses (individual or team mode) and the yearly Parking |
+| **Monthly Adventure storage expansion (+100MB)** | **Monthly** Licenses: the 1-month Creator plan and those from the previous plan |
+| **Annual Adventure storage expansion (+100MB)** | **Yearly** Licenses: the 1-year Creator plan, those from the previous plan and the yearly Parking |
 
-**To apply a Booster:**
+**To apply a Booster bought in the Store:**
 
-1. Buy the Booster that matches your License in the Store (the section's **Go to the Store** button). It shows up in your account as soon as the payment goes through.
+1. Buy the Booster that matches your License in the Store. It shows up in your account as soon as the payment goes through.
 2. Open the Adventure and scroll down to the **Adventure License** section.
 3. Click **Apply booster**. The **License boosters** window opens, with the License, whether it is a **Monthly license** or a **Yearly license**, its current storage limit and your available Boosters (type and purchase date). The ones that work for that License appear first; those for the other period are disabled with the reason "Monthly licenses only" or "Yearly licenses only".
 4. Choose a Booster and click **Apply booster**. A confirmation appears with the limit before and after (for example, "The storage limit will go from 275 MB to 375 MB").
@@ -145,17 +179,34 @@ There is a storage Booster for each License period, and each one can only be app
 If you do not have any valid Booster for that License, the window tells you which one you need (for example, "This is a yearly license and your available boosters are for monthly licenses…") and offers you **Go to the Store**.
 
 :::warning The Booster stays with the License
-An applied Booster **cannot be undone** or moved to another License. If the Adventure later changes License (for example, when you renew it with a new License), the new one goes back to its base limit and you would need another Booster. If you bought a Booster for the wrong period, contact support.
+An applied Booster **cannot be undone** or moved to another License. If the Adventure later changes License (for example, when you renew it with a new License), the new one goes back to its base limit and you would need another Booster: when you renew from the Adventure page, the window already adds it for you. If you bought a Booster for the wrong period, contact support.
 :::
 
 **When you cannot apply a Booster.** The **Apply booster** button appears disabled (and explains why when you hover over it) if:
 
 - you are not the **License owner** (a Game Designer sees the storage and the Boosters applied, but cannot apply them);
 - the License belongs to a **Luna Plan or Mundo Plan** (its limit is set by the Plan) or has no storage limit;
+- the Adventure has the [Free License](../licencia-gratis.md): you have to move to the Creator plan first;
 - the License has expired or been deactivated;
 - you have just chosen the License and **have not saved** the Adventure yet: save it before applying the Booster.
 
 You can see your Boosters, available and used, in your [profile](../gamifier/perfil-de-usuario.md#license-boosters), on the **History** tab.
+
+### 📦 When you reach the storage limit {#limite-de-espacio}
+
+**If one of your files doesn't fit**, it isn't saved and the "Storage limit reached" notice appears. Delete files you don't use from the [Media Library](../gamifier/biblioteca-de-medios.md) or add a Booster, and upload it again.
+
+**If the published Adventure goes over its storage**, for example with the Players' photos, you have **3 days** before it is unpublished:
+
+1. You get an email with the deadline, and your [Profile](../gamifier/perfil-de-usuario.md#warnings) shows it in red.
+2. Delete files or add a Booster.
+3. As soon as the Adventure fits again, the warning goes away and it stays published.
+
+If you don't fix it, it is unpublished on the night of the last day, and you will have to make room before you can publish it again. If it happens again later on, a new period starts.
+
+:::note Players have their own margin
+They can keep uploading photos and videos up to half as much again as you have contracted: with 75 MB, up to 112 MB (see [Upload Photo](../retos/subir-foto.md)).
+:::
 
 :::warning Draft vs Published status
 While the Adventure is in **Draft**, only you and the assigned Game Designers can play it (without spending Tokens). Switch to **Published** when it is ready for Players.

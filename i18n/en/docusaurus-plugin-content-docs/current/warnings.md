@@ -25,18 +25,21 @@ Each section of a page (Adventure, Mission, Challenge, Location…) has its own 
 
 On almost every page, if you leave with unfinished changes, the **"You have unsaved changes"** window tells you which parts are missing and lets you **Keep editing** or **Leave without saving**. If you close or reload the tab, the browser asks you. But not every page has that notice, so don't rely on it alone.
 
+If something couldn't be saved, you will see a **red notice** with the reason: don't leave the screen (see [If something isn't saved](aventuras/configuracion.md#si-algo-no-se-guarda)).
+
 Some things **save themselves**: an image when you upload it, the Adventure's status when you change it and each step of the [Adventure builder](aventuras/constructor-de-aventuras.md) when you click **Next**.
 
 ### A different name for each file
 
 - If you upload a file with the **same name** as another one in **the same Adventure**, the new one **replaces** the old one **without asking**, everywhere it was used. This doesn't happen between different Adventures.
-- The name can only contain **unaccented letters, numbers, hyphens (`-`), underscores (`_`) and periods**, with no spaces. Otherwise, the file isn't uploaded and you will see "Invalid file name".
 
 In the [Media Library](gamifier/biblioteca-de-medios.md) you can see which names your Adventure already uses and **Rename** files.
 
 ### The Adventure's storage has a limit
 
 Each Adventure has storage space for its images, videos and audio files, which depends on its License. Once it reaches **100%** you **can't upload anything else** and "Storage limit reached" appears.
+
+If a **published** Adventure goes over it, for example with the Players' photos, you have **3 days** to fix it before it is unpublished. We tell you by email and in your Profile.
 
 To carry on, delete files you don't use or expand the storage with a [Booster](aventuras/configuracion.md#-expanding-storage-with-boosters). More details in [Storage per Adventure](tokens.md#-storage-per-adventure).
 
@@ -48,7 +51,8 @@ Each Player spends **one Token** the **first time** they start playing an Advent
 
 - **Players without an account also spend one**: one per Player. If the same person comes back from another device, they count as a new one. See [Play without sign-up](aventuras/jugar-sin-registro.md).
 - **After a Raze**, if the Player plays again, they spend a new Token. The exception is Adventures with a [single-use access Token](tokens-acceso-unico.md): the Token is spent when the code is redeemed, and playing again after a Raze doesn't spend another one.
-- **With an active Luna Plan or Mundo Plan** no Tokens are spent.
+- **With an active Luna Plan or Mundo Plan**, or with the **[Free License](licencia-gratis.md)**, no Tokens are spent.
+- **If you run out of Tokens**, anyone already playing carries on, but new Players can't join. You have 7 days to buy more before your Adventures are unpublished (see [what happens without Tokens](tokens.md#sin-tokens)).
 
 :::info Who doesn't spend Tokens when testing
 Only two accounts: the Adventure's **owner** and its **creator**, that is, whoever created it or the [Game Designer](game-designer.md) you have assigned it to. They can test it even as a Draft. **Any other account spends a Token**, even if it belongs to a Game Master or a Game Designer.

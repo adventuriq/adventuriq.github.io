@@ -51,6 +51,13 @@ From each linked Challenge, **only the mechanic** is used (question, answers, po
 
 You can add as many Q/A Challenges as you like, reorder them or unlink them one by one.
 
+### The questions' images {#imagenes}
+
+You don't need to add an image to every question. When you link a Q/A Challenge that has no **list image** or **header image**, it takes the one from the Linked Questions Challenge.
+
+- **If the question has its own image**, it keeps it.
+- **If you change the Linked Questions Challenge's image** and save, the questions that were using the previous one switch to the new one.
+
 :::warning Rewards in linked Challenges
 There is no point in setting up Rewards in the Q/A Challenges you are going to use inside Linked Questions, because the Player will not play them individually. Rewards should be set up at the level of the Linked Questions Challenge or of the Mission.
 :::

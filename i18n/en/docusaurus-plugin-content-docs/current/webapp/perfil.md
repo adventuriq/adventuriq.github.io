@@ -44,6 +44,8 @@ The Account tab shows your personal details, with one editable field per row:
 3. Tap **Save**.
 4. If your current password is wrong or the new ones don't match (at least 6 characters), an error appears.
 
+Can't remember the current one? See [Resetting your password](../recuperar-la-contrasena.md).
+
 ### Changing your avatar
 
 1. Tap the **orange camera badge** (bottom right corner of your round photo in the profile's hero banner).
