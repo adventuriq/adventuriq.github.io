@@ -1,8 +1,8 @@
 ---
 sidebar_position: 1.5
 title: 🕹️ Playing and getting around the Adventure
-description: How an Adventure is played in the AdventuriQ Webapp — moving to the next Challenge, picking up where you left off, leaving a Challenge halfway, receiving Digital Objects, sounds and what to do if a Challenge can't be played.
-keywords: [play, next challenge, keep playing, leave the challenge, animation, skip, sounds, digital objects, missions for now, webapp, player, adventuriq]
+description: How an Adventure is played in the AdventuriQ Webapp — moving to the next Challenge, picking up where you left off, leaving a Challenge halfway, playing with a countdown, receiving Digital Objects, sounds and what to do if a Challenge can't be played.
+keywords: [play, next challenge, keep playing, leave the challenge, countdown, timer, time's up, animation, skip, sounds, digital objects, missions for now, webapp, player, adventuriq]
 ---
 
 # 🕹️ Playing and getting around the Adventure
@@ -50,10 +50,54 @@ If you try to leave a Challenge you have started (with the back arrow, the menu,
 - **Exit** closes the Challenge without sending any answer. It stays pending and you can come back to it.
 
 :::warning The clock doesn't stop
-If the Challenge has a countdown, it keeps running while you look at the question.
+If the Challenge, the Mission or the Adventure has a countdown, it keeps running while you look at the question.
 :::
 
 On **iPhone and iPad** you can also go back to the previous screen by swiping from the left edge. That is why, on those devices, the side menu opens with its button (☰) and not by swiping.
+
+## ⏱️ Playing with a countdown {#cuenta-atras}
+
+Some Adventures and Missions have a time limit. When they do, you see **the time you have left in the top bar**, on every screen:
+
+| Icon | Which time it shows |
+|---|---|
+| **Stopwatch** | The Adventure's. It starts when you enter it with **"Go"**. |
+| **Rocket** | The Mission's. It starts when you tap **"Start"**. |
+
+![Top bar with both clocks: the Adventure's stopwatch and the Mission's rocket](/img/webapp-cuenta-atras-dos-relojes.png)
+
+The color warns you that the end is near:
+
+| Color | When |
+|---|---|
+| **Amber** | In the last 5 minutes. If the total time is short, in the last half. |
+| **Red** | In the last minute. If the total time is very short, in the last quarter. |
+
+In the **last 5 seconds** the figures are shown in large type in the center. They don't stop you from answering. If your phone has the **reduce motion** option turned on, you only see the clock in the bar.
+
+![Final count inside a Challenge: a large 4 in the center and the clock in red](/img/webapp-cuenta-atras-cuenta-final.png)
+
+:::warning The clock doesn't stop
+It keeps running even if you leave the Adventure, close the app or go offline.
+:::
+
+### Starting a timed Mission
+
+When you tap the Mission, a notice tells you how much time you have:
+
+- **"Start"** opens the Mission and starts the clock. If the Mission asks for a code, you have to get it right first.
+- **"Not now"** leaves you where you were, without using up any time.
+
+Until that Mission ends **you can't enter another one**. If you try, you see **"Finish “(Mission name)” first"**. If you complete all its Challenges, the Mission ends without waiting for the clock.
+
+![The Finish El Barrio Gótico first notice when tapping another Mission](/img/webapp-cuenta-atras-mision-bloqueada.png)
+
+### When time runs out
+
+The **"Time's up!"** notice appears and the Mission or the Adventure ends at that moment. If you were in a Challenge, it closes **without scoring**. Then you see the usual ending, with any Digital Objects you have earned.
+
+- If the **Mission's** time has run out, you can carry on with the others.
+- If the **Adventure's** has run out and the Game Master allows replays, you can start again with the full time from your [Logbook](../aventuras/bitacora.md#play-again), with **"Play again"**.
 
 ## 🎁 Receiving Digital Objects
 

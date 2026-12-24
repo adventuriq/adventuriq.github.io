@@ -101,6 +101,17 @@ Con una Llave conseguida sin conexión **ves y abres** las Misiones y los Retos 
 
 Más información sobre las Llaves en [Llaves Digitales](../aventuras/llaves-digitales.md).
 
+### Aventuras y Misiones con cuenta atrás {#cuenta-atras}
+
+Si la Aventura o la Misión tienen [tiempo límite](./jugar-y-moverse-por-la-aventura.md#cuenta-atras), **el reloj sigue corriendo sin conexión**. Al agotarse:
+
+- Ya no puedes abrir los Retos de esa Misión o, si era el tiempo de la Aventura, ningún Reto más.
+- Un aviso te dice que verás el resultado de la Misión, o el final de la Aventura, cuando recuperes la conexión.
+
+:::caution Empieza la Misión con conexión
+Una Misión con tiempo límite **no se puede empezar sin conexión**. Una vez empezada, sí puedes seguir sin cobertura. Descargar la Aventura no pone en marcha el tiempo de ninguna Misión.
+:::
+
 ## 🔄 Sincronizar
 
 No tienes que hacer nada: **al volver la conexión, la app envía sola tus jugadas**, en el orden en que las hiciste. También se sincroniza al abrir la Clasificación, el Baúl o el Llavero.
@@ -138,7 +149,7 @@ Las jugadas pendientes siguen en el dispositivo aunque cierres el navegador o el
 :::
 
 - **Si hay conexión pero el servidor falla o no responde**, tus jugadas también se guardan en el dispositivo y se envían solas después. Más en [Avisos de la app y problemas de conexión](./avisos-y-problemas-de-conexion.md).
-- **Qué necesita conexión siempre:** el Modo Arena (en directo), las votaciones, la Galería y el Muro, unirse a un Clan, canjear un Token, aceptar los Términos y Condiciones, los mapas geoposicionados (el ilustrado y el clásico de Google), las rutas de «Cómo llegar» y los vídeos de YouTube o contenidos incrustados de otras webs (Genially, Wordwall…).
+- **Qué necesita conexión siempre:** el Modo Arena (en directo), las votaciones, la Galería y el Muro, unirse a un Clan, empezar una Misión con tiempo límite, canjear un Token, aceptar los Términos y Condiciones, los mapas geoposicionados (el ilustrado y el clásico de Google), las rutas de «Cómo llegar» y los vídeos de YouTube o contenidos incrustados de otras webs (Genially, Wordwall…).
 - **Si juegas sin registro**, no puedes cerrar sesión mientras tengas jugadas pendientes. Si lo hicieras, solo podrías recuperarlas entrando con el mismo apodo en el mismo dispositivo. Más en [Jugar sin registro](../aventuras/jugar-sin-registro.md).
 - **Si juegas el mismo Reto en dos dispositivos**, vale la última jugada que se sincroniza.
 - **Si ya tenías la Aventura descargada antes del 30 de octubre de 2026**, bórrala en «Descargas» y vuelve a entrar para poder conseguir Llaves sin conexión.

@@ -101,6 +101,17 @@ With a Key earned offline, you **can see and open** the hidden Missions and Chal
 
 More about Keys in [Digital Keys](../aventuras/llaves-digitales.md).
 
+### Adventures and Missions with a countdown {#cuenta-atras}
+
+If the Adventure or the Mission has a [time limit](./jugar-y-moverse-por-la-aventura.md#cuenta-atras), **the clock keeps running offline**. When it runs out:
+
+- You can no longer open that Mission's Challenges or, if it was the Adventure's time, any Challenge at all.
+- A notice tells you that you'll see the Mission's result, or the Adventure's ending, when you're back online.
+
+:::caution Start the Mission with a connection
+A Mission with a time limit **can't be started offline**. Once it has started, you can carry on without a signal. Downloading the Adventure doesn't start the clock of any Mission.
+:::
+
 ## 🔄 Syncing
 
 You don't need to do anything: **when the connection comes back, the app sends your plays automatically**, in the order you made them. It also syncs when you open the Ranking, the Chest or the Keychain.
@@ -138,7 +149,7 @@ Pending plays stay on the device even if you close the browser or your phone die
 :::
 
 - **If you're online but the server fails or doesn't respond**, your plays are also saved on the device and sent automatically later. More in [App notices and connection problems](./avisos-y-problemas-de-conexion.md).
-- **What always needs a connection:** Arena mode (live), voting, the Gallery and the Wall, joining a Clan, redeeming a Token, accepting the Terms and Conditions, geolocated maps (both the illustrated one and the classic Google one), «Directions» routes and YouTube videos or content embedded from other websites (Genially, Wordwall…).
+- **What always needs a connection:** Arena mode (live), voting, the Gallery and the Wall, joining a Clan, starting a Mission with a time limit, redeeming a Token, accepting the Terms and Conditions, geolocated maps (both the illustrated one and the classic Google one), «Directions» routes and YouTube videos or content embedded from other websites (Genially, Wordwall…).
 - **If you play without signing up**, you can't log out while you have pending plays. If you did, you could only get them back by signing in with the same nickname on the same device. More in [Playing without signing up](../aventuras/jugar-sin-registro.md).
 - **If you play the same Challenge on two devices**, the last play to sync is the one that counts.
 - **If you'd already downloaded the Adventure before 30 October 2026**, delete it in «Downloads» and go back in so you can earn Keys offline.

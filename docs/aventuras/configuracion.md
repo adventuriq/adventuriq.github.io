@@ -301,16 +301,16 @@ En la Webapp, el mapa geoposicionado se muestra por defecto como **mapa ilustrad
 
 ## 🏁 Condiciones de finalización
 
-La Aventura finaliza automáticamente para cada Player cuando se cumple alguna de las condiciones configuradas. AdventuriQ ofrece **6 tipos de condición**:
+La Aventura finaliza automáticamente para cada Player cuando se cumple alguna de las condiciones configuradas. Estas son las más habituales:
 
 1. Si ha finalizado **todas las Misiones** (por defecto).
 2. Si ha finalizado **las Misiones seleccionadas** (por ID).
 3. Si ha finalizado **un número determinado** de Misiones.
-4. Si han transcurrido **un número de segundos** desde el inicio.
+4. Si han transcurrido **un número de segundos** desde el inicio. El Player ve una [cuenta atrás](condiciones-finalizacion.md#cuenta-atras).
 5. Si el Player ha conseguido un total de **Puntos igual o mayor** a X.
 6. Si el **Clan** ha conseguido un total de Puntos igual o mayor a X.
 
-Se pueden programar **múltiples condiciones simultáneamente**. La primera que se cumpla finaliza la Aventura para ese Player.
+Se pueden programar **varias condiciones a la vez**, organizadas en Grupos: dentro de un Grupo tienen que cumplirse todas; entre Grupos, basta con uno.
 
 > Ver detalle en [Condiciones de finalización](condiciones-finalizacion.md).
 
@@ -357,7 +357,7 @@ Cada aspecto de la configuración tiene su página dedicada con explicación det
 | [Vídeo de portada](video-portada.md) | Vídeo propio por idioma y portada a pantalla completa |
 | [Idiomas y traducciones](idiomas-traducciones.md) | Contenido multiidioma y campos traducibles |
 | [Contenido y descripción](contenido-descripcion.md) | Textos enriquecidos de la Aventura |
-| [Condiciones de finalización](condiciones-finalizacion.md) | Las 6 condiciones de fin de Aventura |
+| [Condiciones de finalización](condiciones-finalizacion.md) | Las condiciones de fin de Aventura, los Grupos AND/OR y la cuenta atrás |
 | [Mapas y POI](mapas-poi.md) | Geolocalización, mapas imagen y Puntos de Interés |
 | [Equipos (Clanes)](equipos-clanes.md) | Modo Individual vs Por Equipos |
 | [Retos de la Aventura](retos-aventura.md) | Listado y gestión de Retos |

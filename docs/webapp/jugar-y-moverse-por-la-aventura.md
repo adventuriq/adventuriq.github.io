@@ -1,8 +1,8 @@
 ---
 sidebar_position: 1.5
 title: 🕹️ Jugar y moverse por la Aventura
-description: Cómo se juega una Aventura en la Webapp de AdventuriQ — pasar al siguiente Reto, retomar la partida, salir de un Reto a medias, recibir Objetos Digitales, sonidos y qué hacer si un Reto no se puede jugar.
-keywords: [jugar, siguiente reto, seguir jugando, salir del reto, animación, saltar, sonidos, objetos digitales, misiones por ahora, webapp, player, adventuriq]
+description: Cómo se juega una Aventura en la Webapp de AdventuriQ — pasar al siguiente Reto, retomar la partida, salir de un Reto a medias, jugar con cuenta atrás, recibir Objetos Digitales, sonidos y qué hacer si un Reto no se puede jugar.
+keywords: [jugar, siguiente reto, seguir jugando, salir del reto, cuenta atrás, cronómetro, tiempo agotado, animación, saltar, sonidos, objetos digitales, misiones por ahora, webapp, player, adventuriq]
 ---
 
 # 🕹️ Jugar y moverse por la Aventura
@@ -50,10 +50,54 @@ Si intentas salir de un Reto que has empezado (con la flecha de volver, el menú
 - **Salir** cierra el Reto sin enviar ninguna respuesta. Sigue pendiente y puedes volver a entrar.
 
 :::warning El tiempo no se detiene
-Si el Reto tiene cuenta atrás, sigue corriendo mientras ves la pregunta.
+Si el Reto, la Misión o la Aventura tienen cuenta atrás, sigue corriendo mientras ves la pregunta.
 :::
 
 En **iPhone y iPad** también puedes volver a la pantalla anterior deslizando el dedo desde el borde izquierdo. Por eso, en esos dispositivos el menú lateral se abre con su botón (☰), no deslizando.
+
+## ⏱️ Jugar con cuenta atrás {#cuenta-atras}
+
+Algunas Aventuras y Misiones tienen tiempo límite. Cuando es así, ves **el tiempo que te queda en la barra superior**, en todas las pantallas:
+
+| Icono | Qué tiempo marca |
+|---|---|
+| **Cronómetro** | El de la Aventura. Empieza cuando entras en ella con **«Adelante»**. |
+| **Cohete** | El de la Misión. Empieza cuando pulsas **«Empezar»**. |
+
+![Barra superior con los dos relojes: el cronómetro de la Aventura y el cohete de la Misión](/img/webapp-cuenta-atras-dos-relojes.png)
+
+El color te avisa de que se acerca el final:
+
+| Color | Cuándo |
+|---|---|
+| **Ámbar** | En los últimos 5 minutos. Si el tiempo total es corto, en la última mitad. |
+| **Rojo** | En el último minuto. Si el tiempo total es muy corto, en el último cuarto. |
+
+En los **últimos 5 segundos** las cifras salen en grande en el centro. No te impiden seguir contestando. Si tienes activada en tu móvil la opción **reducir movimiento**, solo verás el reloj de la barra.
+
+![Cuenta final dentro de un Reto: un 4 en grande en el centro y el reloj en rojo](/img/webapp-cuenta-atras-cuenta-final.png)
+
+:::warning El reloj no se detiene
+Sigue corriendo aunque salgas de la Aventura, cierres la app o te quedes sin conexión.
+:::
+
+### Empezar una Misión con tiempo
+
+Al tocar la Misión, un aviso te dice de cuánto tiempo dispones:
+
+- **«Empezar»** abre la Misión y pone el reloj en marcha. Si la Misión pide un código, primero tendrás que acertarlo.
+- **«Ahora no»** te deja donde estabas, sin gastar tiempo.
+
+Hasta que esa Misión termine **no puedes entrar en otra**. Si lo intentas, verás **«Termina primero «(nombre de la Misión)»»**. Si completas todos sus Retos, la Misión termina sin esperar al reloj.
+
+![Aviso Termina primero El Barrio Gótico al tocar otra Misión](/img/webapp-cuenta-atras-mision-bloqueada.png)
+
+### Cuando se acaba el tiempo
+
+Sale el aviso **«¡Tiempo agotado!»** y la Misión o la Aventura termina en ese momento. Si estabas dentro de un Reto, se cierra **sin puntuar**. Después ves el final de siempre, con los Objetos Digitales que hayas ganado.
+
+- Si se ha acabado el tiempo de la **Misión**, puedes seguir con las demás.
+- Si se ha acabado el de la **Aventura** y el Game Master permite repetirla, puedes empezar otra vez con el tiempo entero desde tu [Bitácora](../aventuras/bitacora.md#volver-a-jugar), con **«Volver a Jugar»**.
 
 ## 🎁 Recibir Objetos Digitales
 

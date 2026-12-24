@@ -301,16 +301,16 @@ In the Webapp, the geolocated map is shown by default as an **illustrated day ma
 
 ## 🏁 End Conditions
 
-The Adventure ends automatically for each Player when any of the configured conditions is met. AdventuriQ offers **6 types of condition**:
+The Adventure ends automatically for each Player when any of the configured conditions is met. These are the most common ones:
 
 1. If they have finished **all Missions** (default).
 2. If they have finished **the selected Missions** (by ID).
 3. If they have finished **a given number** of Missions.
-4. If **a number of seconds** has passed since the start.
+4. If **a number of seconds** has passed since the start. The Player sees a [countdown](condiciones-finalizacion.md#cuenta-atras).
 5. If the Player has earned a total of **Points equal to or greater than** X.
 6. If the **Clan** has earned a total of Points equal to or greater than X.
 
-You can set **several conditions at the same time**. The first one met ends the Adventure for that Player.
+You can set **several conditions at the same time**, organized into Groups: within a Group all of them must be met; between Groups, one is enough.
 
 > See the details in [End Conditions](condiciones-finalizacion.md).
 
@@ -357,7 +357,7 @@ Each aspect of the settings has its own page with a detailed explanation:
 | [Cover video](video-portada.md) | Your own video per language and full-screen cover |
 | [Languages and translations](idiomas-traducciones.md) | Multilingual content and translatable fields |
 | [Content and description](contenido-descripcion.md) | The Adventure's rich texts |
-| [End Conditions](condiciones-finalizacion.md) | The 6 Adventure end conditions |
+| [End Conditions](condiciones-finalizacion.md) | The Adventure's end conditions, AND/OR Groups and the countdown |
 | [Maps and POIs](mapas-poi.md) | Geolocation, image maps and Points of Interest |
 | [Teams (Clans)](equipos-clanes.md) | Individual vs Team mode |
 | [Adventure Challenges](retos-aventura.md) | Listing and managing Challenges |
